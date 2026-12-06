@@ -1,0 +1,25 @@
+# Deploy on Render (https://render.com) straight from your GitHub repository.
+# Render > New > Blueprint > pick this repo > Apply. Free plan, no card needed.
+#
+# FREE PLAN NOTES
+# - The site sleeps after 15 minutes without visitors; the next visit takes about a minute to wake it.
+# - The database is reset whenever the site restarts or redeploys (test orders and bookings disappear;
+#   products, workshops and the schedule come back automatically from the data/ files).
+# - Payments run in the clearly labelled TEST MODE. For a real shop: paid plan + disk + Tap keys (see README).
+services:
+  - type: web
+    name: mosaic-house
+    runtime: node
+    plan: free
+    buildCommand: npm run check
+    startCommand: npm start
+    healthCheckPath: /api/site
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ALLOW_TEST_PAYMENTS
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_TOKEN
+        generateValue: true

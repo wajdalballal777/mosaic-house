@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Shop · Mosaic House Bahrain</title>
+  <meta name="description" content="Shop handmade mosaics, DIY mosaic kits, tiles, tools and supplies from Mosaic House in Bahrain. Prices in BHD with delivery across Bahrain or studio collection.">
+  <link rel="canonical" href="/shop">
+  <!-- @include head -->
+</head>
+<body data-page="shop" data-title-key="shop.metaTitle">
+<!-- @include header -->
+<main id="main" style="--accent:var(--turquoise)">
+
+  <!-- Listing view -->
+  <div data-view="list">
+    <section class="page-hero shop-hero">
+      <div class="container shop-hero__grid">
+        <div>
+          <span class="eyebrow" data-i18n="shop.eyebrow">The shop</span>
+          <h1 data-i18n-html="shop.title">Mosaics, kits & <em>supplies</em></h1>
+          <p class="lede" data-i18n="shop.lede">Handmade pieces from the studio, kits to make at home and everything you need to keep creating. Delivered across Bahrain or collected from the studio.</p>
+        </div>
+        <form class="search" role="search" data-search>
+          <label class="visually-hidden" for="shop-q" data-i18n="shop.search">Search the shop</label>
+          <svg aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="shop-q" name="q" type="search" autocomplete="off" data-i18n-attr="placeholder:shop.searchPlaceholder" placeholder="Search mosaics, kits, tools…">
+        </form>
+      </div>
+      <div class="container">
+        <div class="category-nav" role="tablist" data-i18n-attr="aria-label:shop.categories" aria-label="Categories" data-categories></div>
+      </div>
+    </section>
+
+    <section class="section section--tight shop-body">
+      <div class="container shop-layout">
+        <aside class="filters" id="filters" data-filters aria-labelledby="filters-title">
+          <div class="filters__head">
+            <h2 id="filters-title" class="filters__title" data-i18n="shop.filters">Filters</h2>
+            <button class="icon-btn filters__close" type="button" data-filters-close data-i18n-attr="aria-label:common.close" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+          </div>
+          <fieldset class="filter-group"><legend data-i18n="shop.filter.size">Size</legend><div class="filter-chips" data-filter="size"></div></fieldset>
+          <fieldset class="filter-group"><legend data-i18n="shop.filter.theme">Theme</legend><div class="filter-chips" data-filter="theme"></div></fieldset>
+          <fieldset class="filter-group"><legend data-i18n="shop.filter.colour">Colour</legend><div class="filter-chips" data-filter="colour"></div></fieldset>
+          <fieldset class="filter-group"><legend data-i18n="shop.filter.price">Price</legend><div class="filter-chips" data-filter="price"></div></fieldset>
+          <fieldset class="filter-group">
+            <legend class="visually-hidden" data-i18n="shop.filter.availability">Availability</legend>
+            <label class="check"><input type="checkbox" data-filter-instock><span data-i18n="shop.filter.inStock">In stock only</span></label>
+          </fieldset>
+          <div class="filters__foot">
+            <button class="btn btn--ghost btn--sm" type="button" data-clear-filters data-i18n="shop.clear">Clear all</button>
+            <button class="btn btn--shop btn--sm filters__apply" type="button" data-filters-close data-i18n="shop.showResults">Show results</button>
+          </div>
+        </aside>
+
+        <div class="shop-results">
+          <div class="shop-toolbar">
+            <button class="btn btn--ghost btn--sm filters-toggle" type="button" data-filters-open aria-controls="filters"><svg width="18" height="18"><use href="#i-sliders"/></svg><span data-i18n="shop.filters">Filters</span><span class="badge badge--navy" data-active-count hidden></span></button>
+            <p class="shop-toolbar__count" aria-live="polite" data-count></p>
+            <label class="sort">
+              <span data-i18n="shop.sort.label">Sort</span>
+              <select class="select" data-sort>
+                <option value="featured" data-i18n="shop.sort.featured">Featured</option>
+                <option value="price-asc" data-i18n="shop.sort.priceAsc">Price: low to high</option>
+                <option value="price-desc" data-i18n="shop.sort.priceDesc">Price: high to low</option>
+                <option value="name" data-i18n="shop.sort.name">Name A–Z</option>
+              </select>
+            </label>
+          </div>
+          <div class="active-filters" data-active-filters></div>
+          <div class="product-grid" data-grid aria-live="polite">
+            <div class="skeleton" style="aspect-ratio:4/5"></div><div class="skeleton" style="aspect-ratio:4/5"></div><div class="skeleton" style="aspect-ratio:4/5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="make-your-own">
+      <div class="container make-your-own__inner">
+        <span class="make-your-own__tiles" aria-hidden="true"></span>
+        <div>
+          <h2 data-i18n-html="shop.make.title">Can’t find it? <em>Make your own.</em></h2>
+          <p data-i18n="shop.make.text">Book a table at the studio, choose your project and colours, and leave with a piece that is completely yours.</p>
+        </div>
+        <a class="btn btn--book" href="/bookings#table" data-i18n="shop.make.cta">Book a Table</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Product detail view (same page, ?product=slug) -->
+  <div data-view="product" hidden>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/shop" data-back><svg class="flip-rtl" width="16" height="16"><use href="#i-back"/></svg><span data-i18n="shop.back">Back to shop</span></a>
+        <span aria-hidden="true">/</span><span data-crumb-category></span>
+      </nav>
+    </div>
+    <div data-product-detail></div>
+  </div>
+</main>
+
+<dialog class="modal" data-room-modal aria-labelledby="room-title">
+  <div class="modal__head"><h3 id="room-title" data-i18n="product.room.title">View in your room</h3><button class="icon-btn" type="button" data-close-modal data-i18n-attr="aria-label:common.close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <div class="modal__body">
+    <p class="notice notice--warn small"><svg width="18" height="18" style="flex:none"><use href="#i-info"/></svg><span data-i18n="product.room.prototype">Prototype: a scale preview against a standard 200 cm sofa. Augmented-reality “View in Your Room” is planned as a future enhancement and is not live yet.</span></p>
+    <div class="room-preview" data-room-preview></div>
+  </div>
+</dialog>
+<!-- @include footer -->
+<script type="module" src="/assets/js/pages/shop.js"></script>
+</body>
+</html>

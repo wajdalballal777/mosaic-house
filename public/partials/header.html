@@ -1,0 +1,38 @@
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<!-- @include icons -->
+<header class="site-header" id="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Mosaic House — home">
+      <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand__name"><span data-i18n="brand.name">Mosaic House</span><small data-i18n="brand.place">Bahrain</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="/" data-nav="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="/about" data-nav="about" data-i18n="nav.about">About</a></li>
+        <li><a href="/shop" data-nav="shop" data-i18n="nav.shop">Shop</a></li>
+        <li><a href="/bookings" data-nav="bookings" data-i18n="nav.bookings">Bookings</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span lang="ar">عربي</span></button>
+      <a class="icon-btn" href="/cart" data-i18n-attr="aria-label:nav.cart" aria-label="Cart">
+        <svg><use href="#i-cart"/></svg>
+        <span class="cart-count" data-cart-count data-count="0">0</span>
+      </a>
+      <a class="btn btn--book btn--sm" href="/bookings" data-i18n="cta.bookNow">Book Now</a>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle data-i18n-attr="aria-label:nav.menu" aria-label="Menu">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile">
+  <a class="mobile-nav__link" href="/"><span class="tile-icon tile-icon--sm" style="--accent:var(--terracotta)"><svg><use href="#i-tile"/></svg></span><span data-i18n="nav.home">Home</span></a>
+  <a class="mobile-nav__link" href="/about"><span class="tile-icon tile-icon--sm" style="--accent:var(--gold)"><svg><use href="#i-star"/></svg></span><span data-i18n="nav.about">About</span></a>
+  <a class="mobile-nav__link" href="/shop"><span class="tile-icon tile-icon--sm" style="--accent:var(--turquoise)"><svg><use href="#i-search"/></svg></span><span data-i18n="nav.shop">Shop</span></a>
+  <a class="mobile-nav__link" href="/bookings"><span class="tile-icon tile-icon--sm tile-icon--saffron" style="--accent:var(--saffron)"><svg><use href="#i-clock"/></svg></span><span data-i18n="nav.bookings">Bookings</span></a>
+  <a class="mobile-nav__link" href="/cart"><span class="tile-icon tile-icon--sm tile-icon--pink" style="--accent:var(--pink)"><svg><use href="#i-cart"/></svg></span><span data-i18n="nav.cart">Cart</span></a>
+  <a class="btn btn--book btn--block" href="/bookings" data-i18n="cta.bookNow">Book Now</a>
+</nav>
+<div class="toasts" aria-live="polite" data-toasts></div>

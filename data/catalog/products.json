@@ -1,0 +1,1160 @@
+{
+  "_note": "Editable catalogue. Prices in BHD. 'sample': true = fictional placeholder product; 'source' = taken from the current Mosaic House site and must be confirmed. Images are keyed in public/assets/js/data/images.js.",
+  "currency": "BHD",
+  "products": [
+    {
+      "id": "tide-of-muharraq",
+      "slug": "tide-of-muharraq",
+      "category": "large",
+      "size": "large",
+      "name": {
+        "en": "Tide of Muharraq",
+        "ar": "مدّ المحرق"
+      },
+      "short": {
+        "en": "Hand-cut glass and stone in the blues of an evening shoreline.",
+        "ar": "زجاج وحجر مقطوع يدوياً بألوان زرقة الشاطئ عند المساء."
+      },
+      "description": {
+        "en": "A large wall piece built tessera by tessera from smalti glass and natural stone. Deep navy fades into turquoise shallows, finished with a hand-polished surface. Ready to hang.",
+        "ar": "قطعة جدارية كبيرة مصنوعة قطعةً قطعة من زجاج السمالتي والحجر الطبيعي. يتدرّج الكحلي العميق إلى فيروزي المياه الضحلة، بسطح مصقول يدوياً. جاهزة للتعليق."
+      },
+      "price": 285.0,
+      "dimensions": "90 × 60 cm",
+      "theme": "seascape",
+      "colours": [
+        "blue",
+        "turquoise"
+      ],
+      "stock": 1,
+      "featured": true,
+      "image": "product.tide-of-muharraq",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "finish",
+          "values": [
+            {
+              "id": "natural",
+              "label": {
+                "en": "Natural grout",
+                "ar": "ترويب طبيعي"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "charcoal",
+              "label": {
+                "en": "Charcoal grout",
+                "ar": "ترويب فحمي"
+              },
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "key": "frame",
+          "values": [
+            {
+              "id": "unframed",
+              "label": {
+                "en": "Unframed",
+                "ar": "بدون إطار"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "oak",
+              "label": {
+                "en": "Oak frame",
+                "ar": "إطار خشب البلوط"
+              },
+              "priceDelta": 12.0
+            }
+          ]
+        }
+      ],
+      "related": [
+        "kit-arabic-calligraphy",
+        "small-mosaic-workshop"
+      ]
+    },
+    {
+      "id": "date-palm-courtyard",
+      "slug": "date-palm-courtyard",
+      "category": "large",
+      "size": "large",
+      "name": {
+        "en": "Date Palm Courtyard",
+        "ar": "فناء النخيل"
+      },
+      "short": {
+        "en": "Gold-leaf glass palms over a terracotta courtyard floor.",
+        "ar": "نخيل من زجاج بورق الذهب فوق أرضية فناء بلون الطين."
+      },
+      "description": {
+        "en": "Gold-leaf glass palms over a terracotta courtyard floor.",
+        "ar": "نخيل من زجاج بورق الذهب فوق أرضية فناء بلون الطين."
+      },
+      "price": 320.0,
+      "dimensions": "100 × 70 cm",
+      "theme": "heritage",
+      "colours": [
+        "gold",
+        "red"
+      ],
+      "stock": 1,
+      "featured": false,
+      "image": "product.date-palm-courtyard",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "finish",
+          "values": [
+            {
+              "id": "natural",
+              "label": {
+                "en": "Natural grout",
+                "ar": "ترويب طبيعي"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "charcoal",
+              "label": {
+                "en": "Charcoal grout",
+                "ar": "ترويب فحمي"
+              },
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "key": "frame",
+          "values": [
+            {
+              "id": "unframed",
+              "label": {
+                "en": "Unframed",
+                "ar": "بدون إطار"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "oak",
+              "label": {
+                "en": "Oak frame",
+                "ar": "إطار خشب البلوط"
+              },
+              "priceDelta": 12.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saffron-geometry",
+      "slug": "saffron-geometry",
+      "category": "large",
+      "size": "large",
+      "name": {
+        "en": "Saffron Geometry",
+        "ar": "هندسة الزعفران"
+      },
+      "short": {
+        "en": "An eight-point star pattern in saffron, cream and deep navy.",
+        "ar": "نقش النجمة الثمانية بالزعفراني والكريمي والكحلي."
+      },
+      "description": {
+        "en": "An eight-point star pattern in saffron, cream and deep navy.",
+        "ar": "نقش النجمة الثمانية بالزعفراني والكريمي والكحلي."
+      },
+      "price": 240.0,
+      "dimensions": "80 × 80 cm",
+      "theme": "geometric",
+      "colours": [
+        "gold",
+        "blue"
+      ],
+      "stock": 2,
+      "featured": true,
+      "image": "product.saffron-geometry",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "finish",
+          "values": [
+            {
+              "id": "natural",
+              "label": {
+                "en": "Natural grout",
+                "ar": "ترويب طبيعي"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "charcoal",
+              "label": {
+                "en": "Charcoal grout",
+                "ar": "ترويب فحمي"
+              },
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pearl-diver",
+      "slug": "pearl-diver",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "Pearl Diver",
+        "ar": "غوّاص اللؤلؤ"
+      },
+      "short": {
+        "en": "A tribute to Bahrain's pearling heritage in mother-of-pearl and glass.",
+        "ar": "تحية لتراث الغوص على اللؤلؤ في البحرين بالصدف والزجاج."
+      },
+      "description": {
+        "en": "A tribute to Bahrain's pearling heritage in mother-of-pearl and glass.",
+        "ar": "تحية لتراث الغوص على اللؤلؤ في البحرين بالصدف والزجاج."
+      },
+      "price": 135.0,
+      "dimensions": "50 × 40 cm",
+      "theme": "heritage",
+      "colours": [
+        "blue",
+        "neutral"
+      ],
+      "stock": 2,
+      "featured": true,
+      "image": "product.pearl-diver",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "frame",
+          "values": [
+            {
+              "id": "unframed",
+              "label": {
+                "en": "Unframed",
+                "ar": "بدون إطار"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "oak",
+              "label": {
+                "en": "Oak frame",
+                "ar": "إطار خشب البلوط"
+              },
+              "priceDelta": 12.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bougainvillea-wall",
+      "slug": "bougainvillea-wall",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "Bougainvillea Wall",
+        "ar": "جدار الجهنمية"
+      },
+      "short": {
+        "en": "Pink blossoms tumbling over a whitewashed wall.",
+        "ar": "أزهار وردية تتدلّى على جدار أبيض."
+      },
+      "description": {
+        "en": "Pink blossoms tumbling over a whitewashed wall.",
+        "ar": "أزهار وردية تتدلّى على جدار أبيض."
+      },
+      "price": 98.0,
+      "dimensions": "45 × 35 cm",
+      "theme": "floral",
+      "colours": [
+        "pink",
+        "neutral"
+      ],
+      "stock": 3,
+      "featured": false,
+      "image": "product.bougainvillea-wall",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "frame",
+          "values": [
+            {
+              "id": "unframed",
+              "label": {
+                "en": "Unframed",
+                "ar": "بدون إطار"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "oak",
+              "label": {
+                "en": "Oak frame",
+                "ar": "إطار خشب البلوط"
+              },
+              "priceDelta": 12.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blue-door",
+      "slug": "blue-door",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "The Blue Door",
+        "ar": "الباب الأزرق"
+      },
+      "short": {
+        "en": "A carved old-town door rendered in blues and weathered gold.",
+        "ar": "باب قديم منقوش بدرجات الأزرق والذهبي العتيق."
+      },
+      "description": {
+        "en": "A carved old-town door rendered in blues and weathered gold.",
+        "ar": "باب قديم منقوش بدرجات الأزرق والذهبي العتيق."
+      },
+      "price": 115.0,
+      "dimensions": "55 × 35 cm",
+      "theme": "heritage",
+      "colours": [
+        "blue",
+        "gold"
+      ],
+      "stock": 2,
+      "featured": false,
+      "image": "product.blue-door",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "frame",
+          "values": [
+            {
+              "id": "unframed",
+              "label": {
+                "en": "Unframed",
+                "ar": "بدون إطار"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "oak",
+              "label": {
+                "en": "Oak frame",
+                "ar": "إطار خشب البلوط"
+              },
+              "priceDelta": 12.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terracotta-bloom",
+      "slug": "terracotta-bloom",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "Terracotta Bloom",
+        "ar": "زهرة الطين"
+      },
+      "short": {
+        "en": "A single oversized flower in burnt orange and rose.",
+        "ar": "زهرة واحدة كبيرة بالبرتقالي المحروق والوردي."
+      },
+      "description": {
+        "en": "A single oversized flower in burnt orange and rose.",
+        "ar": "زهرة واحدة كبيرة بالبرتقالي المحروق والوردي."
+      },
+      "price": 72.0,
+      "dimensions": "40 × 40 cm",
+      "theme": "floral",
+      "colours": [
+        "red",
+        "pink"
+      ],
+      "stock": 4,
+      "featured": false,
+      "image": "product.terracotta-bloom",
+      "sample": true,
+      "source": null,
+      "options": [
+        {
+          "key": "finish",
+          "values": [
+            {
+              "id": "natural",
+              "label": {
+                "en": "Natural grout",
+                "ar": "ترويب طبيعي"
+              },
+              "priceDelta": 0
+            },
+            {
+              "id": "charcoal",
+              "label": {
+                "en": "Charcoal grout",
+                "ar": "ترويب فحمي"
+              },
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "little-dhow",
+      "slug": "little-dhow",
+      "category": "small",
+      "size": "small",
+      "name": {
+        "en": "Little Dhow",
+        "ar": "السفينة الصغيرة"
+      },
+      "short": {
+        "en": "A small sailing dhow on a turquoise sea — a lovely gift.",
+        "ar": "مركب شراعي صغير على بحر فيروزي — هدية جميلة."
+      },
+      "description": {
+        "en": "A small sailing dhow on a turquoise sea — a lovely gift.",
+        "ar": "مركب شراعي صغير على بحر فيروزي — هدية جميلة."
+      },
+      "price": 32.0,
+      "dimensions": "20 × 20 cm",
+      "theme": "seascape",
+      "colours": [
+        "turquoise",
+        "blue"
+      ],
+      "stock": 6,
+      "featured": true,
+      "image": "product.little-dhow",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "star-coaster-set",
+      "slug": "star-coaster-set",
+      "category": "small",
+      "size": "small",
+      "name": {
+        "en": "Star Coaster Set (4)",
+        "ar": "طقم قواعد النجمة (٤)"
+      },
+      "short": {
+        "en": "Four mosaic coasters with cork backing.",
+        "ar": "أربع قواعد أكواب من الفسيفساء بظهر من الفلّين."
+      },
+      "description": {
+        "en": "Four mosaic coasters with cork backing.",
+        "ar": "أربع قواعد أكواب من الفسيفساء بظهر من الفلّين."
+      },
+      "price": 24.0,
+      "dimensions": "10 × 10 cm each",
+      "theme": "geometric",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": 10,
+      "featured": false,
+      "image": "product.star-coaster-set",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "hamsa-tile",
+      "slug": "hamsa-tile",
+      "category": "small",
+      "size": "small",
+      "name": {
+        "en": "Hamsa Tile",
+        "ar": "بلاطة الخمسة"
+      },
+      "short": {
+        "en": "A hand-shaped wall tile in gold and turquoise.",
+        "ar": "بلاطة جدارية على شكل كفّ بالذهبي والفيروزي."
+      },
+      "description": {
+        "en": "A hand-shaped wall tile in gold and turquoise.",
+        "ar": "بلاطة جدارية على شكل كفّ بالذهبي والفيروزي."
+      },
+      "price": 18.5,
+      "dimensions": "15 × 12 cm",
+      "theme": "heritage",
+      "colours": [
+        "gold",
+        "turquoise"
+      ],
+      "stock": 8,
+      "featured": false,
+      "image": "product.hamsa-tile",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "rose-mirror",
+      "slug": "rose-mirror",
+      "category": "small",
+      "size": "small",
+      "name": {
+        "en": "Rose Mirror",
+        "ar": "مرآة الورد"
+      },
+      "short": {
+        "en": "A round mirror framed in pink and cream tesserae.",
+        "ar": "مرآة دائرية بإطار من قطع وردية وكريمية."
+      },
+      "description": {
+        "en": "A round mirror framed in pink and cream tesserae.",
+        "ar": "مرآة دائرية بإطار من قطع وردية وكريمية."
+      },
+      "price": 45.0,
+      "dimensions": "Ø 30 cm",
+      "theme": "floral",
+      "colours": [
+        "pink",
+        "neutral"
+      ],
+      "stock": 3,
+      "featured": false,
+      "image": "product.rose-mirror",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "kit-arabic-calligraphy",
+      "slug": "kit-arabic-calligraphy",
+      "category": "kits",
+      "size": "large",
+      "name": {
+        "en": "Arabic Calligraphy Mosaic Kit",
+        "ar": "طقم فسيفساء الخط العربي"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 49.5,
+      "dimensions": null,
+      "theme": "calligraphy",
+      "colours": [
+        "gold",
+        "blue"
+      ],
+      "stock": null,
+      "featured": true,
+      "image": "product.kit-arabic-calligraphy",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-sofa-table",
+      "slug": "kit-sofa-table",
+      "category": "kits",
+      "size": "large",
+      "name": {
+        "en": "Sofa Table Mosaic Kit",
+        "ar": "طقم فسيفساء طاولة جانبية"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 49.5,
+      "dimensions": null,
+      "theme": "geometric",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-sofa-table",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-cake-stand",
+      "slug": "kit-cake-stand",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Cake Stand Mosaic Kit",
+        "ar": "طقم فسيفساء حامل الكيك"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 38.5,
+      "dimensions": null,
+      "theme": "floral",
+      "colours": [
+        "pink",
+        "neutral"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-cake-stand",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-key-hanger",
+      "slug": "kit-key-hanger",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Coat / Key Hanger Mosaic Kit",
+        "ar": "طقم فسيفساء علّاقة المفاتيح"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 38.5,
+      "dimensions": null,
+      "theme": "geometric",
+      "colours": [
+        "turquoise",
+        "gold"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-key-hanger",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-dutch-houses",
+      "slug": "kit-dutch-houses",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Mosaic Dutch Houses Kit",
+        "ar": "طقم فسيفساء البيوت الهولندية"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 27.5,
+      "dimensions": null,
+      "theme": "heritage",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-dutch-houses",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-houses",
+      "slug": "kit-houses",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Mosaic Houses Kit",
+        "ar": "طقم فسيفساء البيوت"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 27.5,
+      "dimensions": null,
+      "theme": "heritage",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-houses",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-cats-large",
+      "slug": "kit-cats-large",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Mosaic Cats Kit (Large)",
+        "ar": "طقم فسيفساء القطط (كبير)"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 27.5,
+      "dimensions": null,
+      "theme": "animals",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-cats-large",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "all"
+    },
+    {
+      "id": "kit-cheese-board",
+      "slug": "kit-cheese-board",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Cheese Board Mosaic Kit",
+        "ar": "طقم فسيفساء لوح الأجبان"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 22.0,
+      "dimensions": null,
+      "theme": "geometric",
+      "colours": [
+        "neutral",
+        "blue"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-cheese-board",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "adults"
+    },
+    {
+      "id": "kit-unicorn",
+      "slug": "kit-unicorn",
+      "category": "kits",
+      "size": "small",
+      "name": {
+        "en": "Unicorn Mosaic Kit",
+        "ar": "طقم فسيفساء وحيد القرن"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 8.8,
+      "dimensions": null,
+      "theme": "animals",
+      "colours": [
+        "pink",
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": true,
+      "image": "product.kit-unicorn",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "kids"
+    },
+    {
+      "id": "kit-turtle",
+      "slug": "kit-turtle",
+      "category": "kits",
+      "size": "small",
+      "name": {
+        "en": "Turtle Mosaic Kit",
+        "ar": "طقم فسيفساء السلحفاة"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 8.8,
+      "dimensions": null,
+      "theme": "animals",
+      "colours": [
+        "turquoise"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-turtle",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "kids"
+    },
+    {
+      "id": "kit-owl",
+      "slug": "kit-owl",
+      "category": "kits",
+      "size": "small",
+      "name": {
+        "en": "Owl Mosaic Kit",
+        "ar": "طقم فسيفساء البومة"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 8.8,
+      "dimensions": null,
+      "theme": "animals",
+      "colours": [
+        "gold"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-owl",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "kids"
+    },
+    {
+      "id": "kit-hummingbird",
+      "slug": "kit-hummingbird",
+      "category": "kits",
+      "size": "small",
+      "name": {
+        "en": "Hummingbird Mosaic Kit",
+        "ar": "طقم فسيفساء الطائر الطنّان"
+      },
+      "short": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "description": {
+        "en": "Everything you need to make it at home: pre-cut tiles, base, adhesive, grout and step-by-step guide.",
+        "ar": "كل ما تحتاجه لصنعها في المنزل: بلاطات مقطوعة مسبقاً، قاعدة، لاصق، ترويب ودليل خطوة بخطوة."
+      },
+      "price": 8.8,
+      "dimensions": null,
+      "theme": "animals",
+      "colours": [
+        "turquoise",
+        "pink"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-hummingbird",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "kitAge": "kids"
+    },
+    {
+      "id": "mini-mosaic-tiles",
+      "slug": "mini-mosaic-tiles",
+      "category": "tiles",
+      "size": null,
+      "name": {
+        "en": "Mini Mosaic Tiles",
+        "ar": "بلاطات فسيفساء صغيرة"
+      },
+      "short": {
+        "en": "A bag of small vitreous glass tiles in assorted colours.",
+        "ar": "كيس من بلاطات الزجاج الصغيرة بألوان متنوعة."
+      },
+      "description": {
+        "en": "A bag of small vitreous glass tiles in assorted colours.",
+        "ar": "كيس من بلاطات الزجاج الصغيرة بألوان متنوعة."
+      },
+      "price": 1.65,
+      "dimensions": "approx. 1 × 1 cm",
+      "theme": "abstract",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": 120,
+      "featured": false,
+      "image": "product.mini-mosaic-tiles",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch"
+    },
+    {
+      "id": "smalti-gold-pack",
+      "slug": "smalti-gold-pack",
+      "category": "tiles",
+      "size": null,
+      "name": {
+        "en": "Gold Smalti Pack",
+        "ar": "عبوة سمالتي ذهبية"
+      },
+      "short": {
+        "en": "Hand-cut gold-leaf smalti for highlights (100 g).",
+        "ar": "سمالتي بورق الذهب مقطوع يدوياً للّمسات المضيئة (١٠٠ غ)."
+      },
+      "description": {
+        "en": "Hand-cut gold-leaf smalti for highlights (100 g).",
+        "ar": "سمالتي بورق الذهب مقطوع يدوياً للّمسات المضيئة (١٠٠ غ)."
+      },
+      "price": 12.5,
+      "dimensions": "100 g",
+      "theme": "abstract",
+      "colours": [
+        "gold"
+      ],
+      "stock": 30,
+      "featured": false,
+      "image": "product.smalti-gold-pack",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "turquoise-glass-sheet",
+      "slug": "turquoise-glass-sheet",
+      "category": "tiles",
+      "size": null,
+      "name": {
+        "en": "Turquoise Glass Sheet",
+        "ar": "لوح زجاج فيروزي"
+      },
+      "short": {
+        "en": "A mesh-backed sheet of 2 cm turquoise glass tiles.",
+        "ar": "لوح من بلاطات زجاج فيروزية ٢ سم على شبكة."
+      },
+      "description": {
+        "en": "A mesh-backed sheet of 2 cm turquoise glass tiles.",
+        "ar": "لوح من بلاطات زجاج فيروزية ٢ سم على شبكة."
+      },
+      "price": 3.9,
+      "dimensions": "30 × 30 cm sheet",
+      "theme": "abstract",
+      "colours": [
+        "turquoise"
+      ],
+      "stock": 50,
+      "featured": false,
+      "image": "product.turquoise-glass-sheet",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "ceramic-tile-mix",
+      "slug": "ceramic-tile-mix",
+      "category": "tiles",
+      "size": null,
+      "name": {
+        "en": "Ceramic Tile Mix (1 kg)",
+        "ar": "خليط بلاط سيراميك (١ كغ)"
+      },
+      "short": {
+        "en": "Unglazed ceramic pieces in earthy terracotta tones.",
+        "ar": "قطع سيراميك غير مزجّجة بدرجات الطين الدافئة."
+      },
+      "description": {
+        "en": "Unglazed ceramic pieces in earthy terracotta tones.",
+        "ar": "قطع سيراميك غير مزجّجة بدرجات الطين الدافئة."
+      },
+      "price": 6.5,
+      "dimensions": "1 kg",
+      "theme": "abstract",
+      "colours": [
+        "red",
+        "neutral"
+      ],
+      "stock": 40,
+      "featured": false,
+      "image": "product.ceramic-tile-mix",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "tile-nipper",
+      "slug": "tile-nipper",
+      "category": "tools",
+      "size": null,
+      "name": {
+        "en": "Mosaic Tile Nipper",
+        "ar": "قطّاعة بلاط الفسيفساء"
+      },
+      "short": {
+        "en": "Compound-action nipper for shaping ceramic and glass.",
+        "ar": "قطّاعة لتشكيل السيراميك والزجاج."
+      },
+      "description": {
+        "en": "Compound-action nipper for shaping ceramic and glass.",
+        "ar": "قطّاعة لتشكيل السيراميك والزجاج."
+      },
+      "price": 8.8,
+      "dimensions": null,
+      "theme": null,
+      "colours": [],
+      "stock": 25,
+      "featured": false,
+      "image": "product.tile-nipper",
+      "sample": false,
+      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch"
+    },
+    {
+      "id": "wheeled-glass-cutter",
+      "slug": "wheeled-glass-cutter",
+      "category": "tools",
+      "size": null,
+      "name": {
+        "en": "Wheeled Glass Nipper",
+        "ar": "قطّاعة زجاج بعجلات"
+      },
+      "short": {
+        "en": "Twin carbide wheels for clean cuts on glass tiles.",
+        "ar": "عجلتان من الكربيد لقطع نظيف لبلاطات الزجاج."
+      },
+      "description": {
+        "en": "Twin carbide wheels for clean cuts on glass tiles.",
+        "ar": "عجلتان من الكربيد لقطع نظيف لبلاطات الزجاج."
+      },
+      "price": 14.5,
+      "dimensions": null,
+      "theme": null,
+      "colours": [],
+      "stock": 15,
+      "featured": false,
+      "image": "product.wheeled-glass-cutter",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "grout-kit",
+      "slug": "grout-kit",
+      "category": "tools",
+      "size": null,
+      "name": {
+        "en": "Grout & Sponge Kit",
+        "ar": "طقم الترويب والإسفنج"
+      },
+      "short": {
+        "en": "Sanded grout (1 kg), float and sponge.",
+        "ar": "ترويب رملي (١ كغ) ومسطرين وإسفنجة."
+      },
+      "description": {
+        "en": "Sanded grout (1 kg), float and sponge.",
+        "ar": "ترويب رملي (١ كغ) ومسطرين وإسفنجة."
+      },
+      "price": 5.5,
+      "dimensions": null,
+      "theme": null,
+      "colours": [],
+      "stock": 30,
+      "featured": false,
+      "image": "product.grout-kit",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "mosaic-adhesive",
+      "slug": "mosaic-adhesive",
+      "category": "tools",
+      "size": null,
+      "name": {
+        "en": "Clear Mosaic Adhesive",
+        "ar": "لاصق فسيفساء شفاف"
+      },
+      "short": {
+        "en": "Water-based, dries clear — safe for workshops.",
+        "ar": "لاصق مائي يجفّ شفافاً — آمن للورش."
+      },
+      "description": {
+        "en": "Water-based, dries clear — safe for workshops.",
+        "ar": "لاصق مائي يجفّ شفافاً — آمن للورش."
+      },
+      "price": 3.2,
+      "dimensions": "250 ml",
+      "theme": null,
+      "colours": [],
+      "stock": 60,
+      "featured": false,
+      "image": "product.mosaic-adhesive",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "tweezers-set",
+      "slug": "tweezers-set",
+      "category": "tools",
+      "size": null,
+      "name": {
+        "en": "Precision Tweezers Set",
+        "ar": "طقم ملاقط دقيقة"
+      },
+      "short": {
+        "en": "Two angled tweezers for placing small tesserae.",
+        "ar": "ملقطان مائلان لوضع القطع الصغيرة."
+      },
+      "description": {
+        "en": "Two angled tweezers for placing small tesserae.",
+        "ar": "ملقطان مائلان لوضع القطع الصغيرة."
+      },
+      "price": 2.75,
+      "dimensions": null,
+      "theme": null,
+      "colours": [],
+      "stock": 40,
+      "featured": false,
+      "image": "product.tweezers-set",
+      "sample": true,
+      "source": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mosaic-house-bahrain",
+  "version": "1.0.0",
+  "description": "Mosaic House Bahrain — shop, studio bookings, events and checkout in one website.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js",
+    "check": "node --disable-warning=ExperimentalWarning scripts/check-translations.js",
+    "reset-db": "node --disable-warning=ExperimentalWarning scripts/reset-db.js"
+  },
+  "license": "UNLICENSED"
+}

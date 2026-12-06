@@ -1,0 +1,23 @@
+{
+  "_note": "Event packages (sample — prices are 'starting from' and every event is confirmed by the team before any payment).",
+  "occasions": [
+    { "id": "birthday",  "icon": "cake",      "name": { "en": "Birthday parties", "ar": "حفلات أعياد الميلاد" }, "text": { "en": "A creative party where every guest takes home their own piece.", "ar": "حفلة إبداعية يأخذ فيها كل ضيف قطعته الخاصة." } },
+    { "id": "bridal",    "icon": "sparkle",   "name": { "en": "Bridal showers",   "ar": "حفلات ما قبل الزفاف" }, "text": { "en": "A relaxed, beautiful afternoon for the bride and her friends.", "ar": "أمسية هادئة وجميلة للعروس وصديقاتها." } },
+    { "id": "corporate", "icon": "briefcase", "name": { "en": "Corporate events", "ar": "فعاليات الشركات" }, "text": { "en": "Team-building that ends with something to hang in the office.", "ar": "نشاط لبناء الفريق ينتهي بقطعة تُعلّق في المكتب." } },
+    { "id": "school",    "icon": "school",    "name": { "en": "School activities", "ar": "أنشطة مدرسية" }, "text": { "en": "Hands-on art sessions for classes, at the studio or your school.", "ar": "جلسات فنية تطبيقية للفصول، في الاستوديو أو في مدرستك." } }
+  ],
+  "packages": [
+    { "id": "little-pieces", "name": { "en": "Little Pieces", "ar": "قطع صغيرة" }, "fromPrice": 95.0, "guests": { "min": 6, "max": 10 }, "durationMinutes": 90,
+      "includes": { "en": ["Small mosaic project for every guest", "All materials and aprons", "Dedicated host", "Table setting in studio colours"], "ar": ["مشروع فسيفساء صغير لكل ضيف", "جميع المواد والمرايل", "مضيفة مخصصة", "تنسيق الطاولة بألوان الاستوديو"] },
+      "activities": { "en": "Coasters, animal tiles or name plaques", "ar": "قواعد أكواب أو بلاطات حيوانات أو لوحات أسماء" },
+      "locations": ["studio"], "popular": false },
+    { "id": "piece-by-piece", "name": { "en": "Piece by Piece", "ar": "قطعة بقطعة" }, "fromPrice": 165.0, "guests": { "min": 10, "max": 16 }, "durationMinutes": 120,
+      "includes": { "en": ["Choice of medium project for every guest", "Private use of the studio", "Welcome drinks", "Gift-wrapped pieces to take home", "Photos of the group at work"], "ar": ["مشروع متوسط من اختيار كل ضيف", "استخدام خاص للاستوديو", "مشروبات ترحيبية", "تغليف القطع كهدايا", "صور للمجموعة أثناء العمل"] },
+      "activities": { "en": "Trays, mirrors or calligraphy panels", "ar": "صوانٍ أو مرايا أو لوحات خط عربي" },
+      "locations": ["studio", "external"], "popular": true },
+    { "id": "grand-mosaic", "name": { "en": "The Grand Mosaic", "ar": "الفسيفساء الكبرى" }, "fromPrice": 320.0, "guests": { "min": 16, "max": 40 }, "durationMinutes": 180,
+      "includes": { "en": ["A shared large artwork created by the whole group", "Two artists hosting", "Set-up at the studio or your venue", "Framing of the finished piece", "Optional individual keepsakes"], "ar": ["عمل فني كبير مشترك تصنعه المجموعة كاملة", "فنانتان للإشراف", "التجهيز في الاستوديو أو في موقعك", "تأطير القطعة النهائية", "تذكارات فردية اختيارية"] },
+      "activities": { "en": "Collaborative wall piece for offices, schools or celebrations", "ar": "قطعة جدارية جماعية للمكاتب أو المدارس أو المناسبات" },
+      "locations": ["studio", "external"], "popular": false }
+  ]
+}

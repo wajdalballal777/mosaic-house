@@ -1,0 +1,57 @@
+/* Mosaic House design tokens — "Piece by Piece"
+   Palette taken from the concept presentation (slide 20). Cream = grout. */
+:root {
+  --navy: #16233F;
+  --cream: #F6F0E4;
+  --turquoise: #1C8C89;
+  --saffron: #E9A93A;
+  --terracotta: #D4572F;
+  --pink: #E7A0A6;
+  --gold: #B8913A;
+
+  /* derived tints (kept within the palette family) */
+  --cream-deep: #EDE4D2;
+  --cream-light: #FBF7EE;
+  --paper: #FFFDF8;
+  --navy-80: #2E3A55;
+  --ink-muted: #5B6378;
+  --line: #DCCFB8;
+  --line-soft: #E8DFCD;
+  --turquoise-dark: #156F6C;
+  --saffron-dark: #C98B1F;
+  --terracotta-dark: #B4441F;
+  --success: #1C8C89;
+  --danger: #B4441F;
+
+  /* section accents: each service is its own tile colour */
+  --accent-shop: var(--turquoise);
+  --accent-workshops: var(--terracotta);
+  --accent-table: var(--saffron);
+  --accent-events: var(--pink);
+  --accent-about: var(--gold);
+
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+
+  --step--1: clamp(0.82rem, 0.8rem + 0.1vw, 0.88rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.08rem);
+  --step-1: clamp(1.15rem, 1.08rem + 0.35vw, 1.35rem);
+  --step-2: clamp(1.4rem, 1.25rem + 0.7vw, 1.85rem);
+  --step-3: clamp(1.8rem, 1.5rem + 1.4vw, 2.7rem);
+  --step-4: clamp(2.3rem, 1.8rem + 2.6vw, 4.1rem);
+  --step-5: clamp(2.8rem, 2rem + 4vw, 5.4rem);
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem; --space-8: 4.5rem; --space-9: 7rem;
+
+  --radius-tile: 6px;
+  --radius-card: 10px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 1px 0 rgba(22, 35, 63, 0.04), 0 10px 30px -18px rgba(22, 35, 63, 0.35);
+  --shadow-lift: 0 18px 40px -22px rgba(22, 35, 63, 0.45);
+  --container: 1240px;
+  --gutter: clamp(1.1rem, 4vw, 2.5rem);
+  --header-h: 76px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

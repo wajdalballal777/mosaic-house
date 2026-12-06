@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Bookings · Mosaic House Bahrain</title>
+  <meta name="description" content="Book a mosaic workshop, reserve a studio table for yourself or a group, or plan a birthday, bridal shower, corporate or school event at Mosaic House Bahrain.">
+  <link rel="canonical" href="/bookings">
+  <!-- @include head -->
+</head>
+<body data-page="bookings" data-title-key="bookings.metaTitle">
+<!-- @include header -->
+<main id="main">
+  <section class="page-hero bookings-hero" style="--accent:var(--saffron)">
+    <div class="container">
+      <div class="bookings-hero__head">
+        <div>
+          <span class="eyebrow" style="--accent:var(--terracotta)" data-i18n="bookings.eyebrow">Bookings</span>
+          <h1 data-i18n-html="bookings.title">Come and <em>create</em> with us</h1>
+        </div>
+        <p class="lede" data-i18n="bookings.lede">Choose how you would like to visit. Workshops and tables are booked and paid online; events start with a quick enquiry so we can plan it with you.</p>
+      </div>
+      <div class="booking-types" role="tablist" data-i18n-attr="aria-label:bookings.choose" aria-label="Choose a booking type">
+        <button class="booking-type" role="tab" type="button" id="tab-workshops" aria-controls="panel-workshops" data-type="workshops" style="--accent:var(--terracotta)">
+          <span class="tile-icon"><svg><use href="#i-clock"/></svg></span>
+          <span class="booking-type__text"><b data-i18n="bookings.types.workshops.title">Workshops</b><span data-i18n="bookings.types.workshops.text">Guided sessions on set dates. Reserve seats for you and friends.</span></span>
+          <span class="booking-type__cta"><span data-i18n="bookings.types.workshops.cta">View dates</span><svg class="flip-rtl" width="18" height="18"><use href="#i-arrow"/></svg></span>
+        </button>
+        <button class="booking-type" role="tab" type="button" id="tab-table" aria-controls="panel-table" data-type="table" style="--accent:var(--saffron)">
+          <span class="tile-icon tile-icon--saffron"><svg><use href="#i-table"/></svg></span>
+          <span class="booking-type__text"><b data-i18n="bookings.types.table.title">Book a Table</b><span data-i18n="bookings.types.table.text">Visit the studio alone or with friends and make a project at your own pace.</span></span>
+          <span class="booking-type__cta"><span data-i18n="bookings.types.table.cta">Pick a time</span><svg class="flip-rtl" width="18" height="18"><use href="#i-arrow"/></svg></span>
+        </button>
+        <button class="booking-type" role="tab" type="button" id="tab-events" aria-controls="panel-events" data-type="events" style="--accent:var(--pink)">
+          <span class="tile-icon tile-icon--pink"><svg><use href="#i-sparkle"/></svg></span>
+          <span class="booking-type__text"><b data-i18n="bookings.types.events.title">Events & Parties</b><span data-i18n="bookings.types.events.text">Birthdays, bridal showers, corporate and school events — here or at your venue.</span></span>
+          <span class="booking-type__cta"><span data-i18n="bookings.types.events.cta">Plan an event</span><svg class="flip-rtl" width="18" height="18"><use href="#i-arrow"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORKSHOPS ============ -->
+  <section class="booking-panel" id="panel-workshops" role="tabpanel" aria-labelledby="tab-workshops" data-panel="workshops" hidden style="--accent:var(--terracotta)">
+    <div class="mosaic-rule" aria-hidden="true"></div>
+    <div class="container section--tight">
+      <div class="panel-head">
+        <div><span class="eyebrow" data-i18n="workshops.eyebrow">Workshop schedule</span><h2 data-i18n-html="workshops.title">Choose a <em>date</em></h2></div>
+        <div class="chip-row" data-workshop-filter></div>
+      </div>
+      <div class="date-bar" data-date-bar role="listbox" data-i18n-attr="aria-label:workshops.dates" aria-label="Available dates"></div>
+      <div class="booking-layout">
+        <div class="session-cards" data-session-cards aria-live="polite"></div>
+        <aside class="summary-card booking-summary" data-ws-summary aria-live="polite"></aside>
+      </div>
+
+      <div class="private-faq">
+        <div class="private-card">
+          <span class="tile-icon tile-icon--pink" style="--accent:var(--pink)"><svg><use href="#i-users"/></svg></span>
+          <div>
+            <h3 data-i18n="workshops.private.title">Private workshops for your group</h3>
+            <p data-i18n="workshops.private.text">Want a workshop just for your family, friends, team or class? We can run any workshop privately on a date that suits you.</p>
+          </div>
+          <a class="btn btn--book btn--sm" href="#events" data-goto="events" data-i18n="workshops.private.cta">Send an enquiry</a>
+        </div>
+        <div class="accordion faq">
+          <h3 data-i18n="faq.title">Frequently asked questions</h3>
+          <details><summary data-i18n="faq.q1">Do I need any experience?</summary><p data-i18n="faq.a1">Most workshops are for complete beginners. Each workshop shows its level and whether previous experience is needed.</p></details>
+          <details><summary data-i18n="faq.q2">What is included in the price?</summary><p data-i18n="faq.a2">All materials, tools and an apron are included, plus what each workshop lists under “Included”.</p></details>
+          <details><summary data-i18n="faq.q3">Can children join?</summary><p data-i18n="faq.a3">Yes — each workshop shows a minimum age. The Kids’ Animal Mosaic is designed for ages 5 and up.</p></details>
+          <details><summary data-i18n="faq.q4">When can I take my piece home?</summary><p data-i18n="faq.a4">Small pieces go home the same day. Larger pieces may need to set overnight; we will message you when they are ready to collect.</p></details>
+          <details><summary data-i18n="faq.q5">What if I need to cancel?</summary><p data-cancel-policy>Free cancellation up to 24 hours before your session.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOK A TABLE ============ -->
+  <section class="booking-panel" id="panel-table" role="tabpanel" aria-labelledby="tab-table" data-panel="table" hidden style="--accent:var(--saffron)">
+    <div class="mosaic-rule" aria-hidden="true"></div>
+    <div class="container section--tight">
+      <div class="panel-head">
+        <div><span class="eyebrow" style="--accent:var(--terracotta)" data-i18n="table.eyebrow">Book a table</span><h2 data-i18n-html="table.title">Your table, <em>your pace</em></h2></div>
+        <p class="muted" data-i18n="table.text">Four quick steps. Come on your own or bring friends — everyone makes their own piece.</p>
+      </div>
+      <ol class="stepper-track" data-step-track>
+        <li data-step-ind="1"><span>1</span><b data-i18n="table.steps.guests">Guests</b></li>
+        <li data-step-ind="2"><span>2</span><b data-i18n="table.steps.project">Project</b></li>
+        <li data-step-ind="3"><span>3</span><b data-i18n="table.steps.date">Date</b></li>
+        <li data-step-ind="4"><span>4</span><b data-i18n="table.steps.time">Time</b></li>
+      </ol>
+      <div class="booking-layout">
+        <div class="table-steps">
+          <fieldset class="table-step" data-step="1">
+            <legend><span class="step-no">1</span><span data-i18n="table.s1.title">How many guests?</span></legend>
+            <div class="guest-modes">
+              <label class="choice"><input type="radio" name="mode" value="solo" checked><span class="choice__body"><span class="tile-icon tile-icon--sm tile-icon--saffron" style="--accent:var(--saffron)"><svg><use href="#i-user"/></svg></span><span><b data-i18n="table.s1.solo">Just me</b><br><small class="muted" data-i18n="table.s1.soloText">A calm creative session for one</small></span><span class="choice__radio"></span></span></label>
+              <label class="choice"><input type="radio" name="mode" value="group"><span class="choice__body"><span class="tile-icon tile-icon--sm" style="--accent:var(--turquoise)"><svg><use href="#i-users"/></svg></span><span><b data-i18n="table.s1.group">With friends</b><br><small class="muted" data-i18n="table.s1.groupText">Up to 8 guests at one booking</small></span><span class="choice__radio"></span></span></label>
+            </div>
+            <div class="guest-count" data-guest-count hidden>
+              <span data-i18n="table.s1.howMany">Number of guests</span>
+              <div class="stepper"><button type="button" data-guests="-1" data-i18n-attr="aria-label:cart.decrease" aria-label="Decrease">−</button><output data-guests-out>2</output><button type="button" data-guests="1" data-i18n-attr="aria-label:cart.increase" aria-label="Increase">+</button></div>
+              <small class="muted" data-max-guests-note></small>
+            </div>
+          </fieldset>
+          <fieldset class="table-step" data-step="2">
+            <legend><span class="step-no">2</span><span data-i18n="table.s2.title">Choose a project</span></legend>
+            <div class="project-grid" data-projects></div>
+          </fieldset>
+          <fieldset class="table-step" data-step="3">
+            <legend><span class="step-no">3</span><span data-i18n="table.s3.title">Select a date</span></legend>
+            <div class="date-bar date-bar--wrap" data-table-dates role="listbox" data-i18n-attr="aria-label:table.s3.title" aria-label="Select a date"></div>
+          </fieldset>
+          <fieldset class="table-step" data-step="4">
+            <legend><span class="step-no">4</span><span data-i18n="table.s4.title">Select an available time</span></legend>
+            <div class="slot-grid" data-table-slots aria-live="polite"><p class="muted" data-i18n="table.s4.pickDate">Choose a date to see available times.</p></div>
+          </fieldset>
+        </div>
+        <aside class="summary-card booking-summary" data-table-summary aria-live="polite"></aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EVENTS & PARTIES ============ -->
+  <section class="booking-panel" id="panel-events" role="tabpanel" aria-labelledby="tab-events" data-panel="events" hidden style="--accent:var(--pink)">
+    <div class="mosaic-rule" aria-hidden="true"></div>
+    <div class="events-banner">
+      <div class="container events-banner__inner">
+        <div>
+          <span class="eyebrow" style="--accent:var(--saffron)" data-i18n="events.eyebrow">Events & parties</span>
+          <h2 data-i18n-html="events.title">Plan an event that people <em>take home</em></h2>
+          <p data-i18n="events.text">Tell us about your occasion and we will put together the right package — at the Mosaic House studio or at your chosen location.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--book" href="#event-enquiry" data-i18n="events.plan">Plan My Event</a>
+            <a class="btn btn--light" href="#" data-biz-link="whatsapp" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-whatsapp"/></svg><span data-i18n="home.events.whatsapp">Ask on WhatsApp</span></a>
+          </div>
+        </div>
+        <div data-media="bookings.events.hero" data-accent="pink" data-label-key="ph.event"></div>
+      </div>
+    </div>
+    <div class="container section--tight">
+      <div class="occasions" data-occasions></div>
+
+      <div class="panel-head" style="margin-top:3rem"><div><span class="eyebrow" data-i18n="events.packages.eyebrow">Packages</span><h2 data-i18n-html="events.packages.title">Three ways to <em>celebrate</em></h2></div>
+        <p class="muted" data-i18n="events.packages.note">Prices are starting prices. The final quote depends on your date, guest numbers and location, and is confirmed by our team before anything is paid.</p></div>
+      <div class="packages" data-packages></div>
+
+      <div class="enquiry-wrap" id="event-enquiry">
+        <div class="enquiry-intro">
+          <span class="eyebrow" style="--accent:var(--terracotta)" data-i18n="events.form.eyebrow">Event enquiry</span>
+          <h2 data-i18n-html="events.form.title">Tell us about your <em>event</em></h2>
+          <p data-i18n="events.form.text">We reply on WhatsApp or email, usually within one working day, to confirm availability and your final price. Sending an enquiry is free and does not charge you anything.</p>
+          <ul class="tick-list">
+            <li><span class="tile-icon tile-icon--sm" style="--accent:var(--turquoise)"><svg><use href="#i-store"/></svg></span><span data-i18n="events.form.studio">At the studio: we prepare the tables, materials and decoration.</span></li>
+            <li><span class="tile-icon tile-icon--sm" style="--accent:var(--terracotta)"><svg><use href="#i-pin"/></svg></span><span data-i18n="events.form.external">At your venue: we bring everything and set up on site.</span></li>
+          </ul>
+        </div>
+        <form class="enquiry-form" data-enquiry-form novalidate>
+          <div class="form-grid">
+            <div class="field" data-field="name"><label for="ev-name" data-i18n="form.name">Full name</label><input class="input" id="ev-name" name="name" autocomplete="name" required minlength="2" maxlength="80"><p class="field__error"></p></div>
+            <div class="field" data-field="email"><label for="ev-email" data-i18n="form.email">Email</label><input class="input" id="ev-email" name="email" type="email" autocomplete="email" required><p class="field__error"></p></div>
+            <div class="field" data-field="phone"><label for="ev-phone" data-i18n="form.phone">Phone number</label><input class="input" id="ev-phone" name="phone" type="tel" autocomplete="tel" required dir="ltr" placeholder="+973 3xxx xxxx"><p class="field__error"></p></div>
+            <div class="field" data-field="eventType"><label for="ev-type" data-i18n="events.form.type">Event type</label><select class="select" id="ev-type" name="eventType" required></select><p class="field__error"></p></div>
+            <div class="field" data-field="packageId"><label for="ev-package" data-i18n="events.form.package">Package (optional)</label><select class="select" id="ev-package" name="packageId"></select><p class="field__error"></p></div>
+            <div class="field" data-field="preferredDate"><label for="ev-date" data-i18n="events.form.date">Preferred date</label><input class="input" id="ev-date" name="preferredDate" type="date" required><p class="field__error"></p></div>
+            <div class="field" data-field="guests"><label for="ev-guests" data-i18n="events.form.guests">Number of guests</label><input class="input" id="ev-guests" name="guests" type="number" min="2" max="200" inputmode="numeric" required><p class="field__error"></p></div>
+            <div class="field" data-field="location"><span class="label" data-i18n="events.form.location">Preferred location</span>
+              <div class="seg">
+                <label><input type="radio" name="location" value="studio" checked><span data-i18n="events.location.studio">Mosaic House studio</span></label>
+                <label><input type="radio" name="location" value="external"><span data-i18n="events.location.external">External location</span></label>
+              </div><p class="field__error"></p></div>
+            <div class="field span-2" data-field="locationDetails" hidden><label for="ev-locdetails" data-i18n="events.form.locationDetails">Venue / area</label><input class="input" id="ev-locdetails" name="locationDetails" maxlength="160" required minlength="3"><p class="field__error"></p></div>
+            <div class="field span-2" data-field="requirements"><label for="ev-req" data-i18n="events.form.requirements">Additional requirements</label><textarea class="textarea" id="ev-req" name="requirements" maxlength="1500" data-i18n-attr="placeholder:events.form.requirementsPlaceholder" placeholder="Ages, themes, colours, timings, dietary notes…"></textarea><p class="field__error"></p></div>
+            <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="span-2 enquiry-submit">
+              <button class="btn btn--book" type="submit" data-i18n="events.form.submit">Send enquiry</button>
+              <span class="small muted" data-i18n="events.form.noCharge">No payment is taken for enquiries.</span>
+            </div>
+          </div>
+        </form>
+        <div class="enquiry-success" data-enquiry-success hidden></div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+<script type="module" src="/assets/js/pages/bookings.js"></script>
+</body>
+</html>

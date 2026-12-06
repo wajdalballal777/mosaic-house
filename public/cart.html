@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Cart & checkout · Mosaic House Bahrain</title>
+  <meta name="description" content="Your Mosaic House cart: products, DIY kits and studio bookings in one place, with delivery, VAT and the full price shown before payment.">
+  <meta name="robots" content="noindex">
+  <!-- @include head -->
+</head>
+<body data-page="cart" data-title-key="cart.metaTitle">
+<!-- @include header -->
+<main id="main" class="cart-page" style="--accent:var(--turquoise)">
+  <div class="container">
+    <ol class="flow-steps" data-flow-steps aria-label="Checkout progress">
+      <li data-flow="cart"><span>1</span><b data-i18n="flow.cart">Cart</b></li>
+      <li data-flow="checkout"><span>2</span><b data-i18n="flow.details">Details</b></li>
+      <li data-flow="payment"><span>3</span><b data-i18n="flow.payment">Payment</b></li>
+      <li data-flow="confirmation"><span>4</span><b data-i18n="flow.confirmation">Confirmation</b></li>
+    </ol>
+  </div>
+
+  <!-- CART -->
+  <section class="container cart-view" data-view="cart" hidden>
+    <div class="cart-head">
+      <h1 data-i18n-html="cart.title">Your <em>cart</em></h1>
+      <a class="link-arrow" href="/shop"><span data-i18n="cart.continue">Continue shopping</span><svg class="flip-rtl" width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="checkout-layout">
+      <div data-cart-lines aria-live="polite"><div class="skeleton" style="height:140px"></div></div>
+      <aside class="summary-card" data-cart-summary></aside>
+    </div>
+  </section>
+
+  <!-- CHECKOUT -->
+  <section class="container checkout-view" data-view="checkout" hidden>
+    <div class="cart-head">
+      <h1 data-i18n-html="checkout.title">Check<em>out</em></h1>
+      <a class="link-arrow" href="/cart" data-to-cart><svg class="flip-rtl" width="18" height="18"><use href="#i-back"/></svg><span data-i18n="checkout.backToCart">Back to cart</span></a>
+    </div>
+    <div class="checkout-layout">
+      <form class="checkout-form" data-checkout-form novalidate>
+        <div class="notice notice--test" data-test-notice hidden><svg width="20" height="20" style="flex:none"><use href="#i-info"/></svg><span data-i18n="checkout.testMode">TEST MODE — payments are simulated on a clearly labelled test page. No money is charged. Connect Tap Payments to take real payments.</span></div>
+
+        <section class="checkout-block">
+          <h2 class="checkout-block__title"><span class="step-no">1</span><span data-i18n="checkout.account.title">How would you like to check out?</span></h2>
+          <div data-account-signed-in hidden class="notice notice--success"></div>
+          <div data-account-options>
+            <div class="seg seg--3" role="radiogroup">
+              <label><input type="radio" name="account" value="guest" checked><span data-i18n="checkout.account.guest">Continue as guest</span></label>
+              <label><input type="radio" name="account" value="login"><span data-i18n="checkout.account.login">Sign in</span></label>
+              <label><input type="radio" name="account" value="register"><span data-i18n="checkout.account.register">Create account</span></label>
+            </div>
+            <p class="small muted" data-account-hint data-i18n="checkout.account.guestHint">No account needed — we will email your confirmation.</p>
+            <div class="form-grid" data-login-fields hidden>
+              <div class="field" data-field="loginEmail"><label for="li-email" data-i18n="form.email">Email</label><input class="input" id="li-email" type="email" autocomplete="email"><p class="field__error"></p></div>
+              <div class="field" data-field="loginPassword"><label for="li-pass" data-i18n="form.password">Password</label><input class="input" id="li-pass" type="password" autocomplete="current-password"><p class="field__error"></p></div>
+              <div class="span-2"><button class="btn btn--ghost btn--sm" type="button" data-login data-i18n="checkout.account.login">Sign in</button></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="checkout-block">
+          <h2 class="checkout-block__title"><span class="step-no">2</span><span data-i18n="checkout.details.title">Your details</span></h2>
+          <div class="form-grid">
+            <div class="field span-2" data-field="name"><label for="co-name" data-i18n="form.name">Full name</label><input class="input" id="co-name" name="name" autocomplete="name" required minlength="2" maxlength="80"><p class="field__error"></p></div>
+            <div class="field" data-field="email"><label for="co-email" data-i18n="form.email">Email</label><input class="input" id="co-email" name="email" type="email" autocomplete="email" required><p class="field__error"></p></div>
+            <div class="field" data-field="phone"><label for="co-phone" data-i18n="form.phone">Phone number</label><input class="input" id="co-phone" name="phone" type="tel" autocomplete="tel" required dir="ltr" placeholder="+973 3xxx xxxx"><p class="field__error"></p></div>
+            <div class="field span-2" data-field="password" data-register-only hidden><label for="co-pass" data-i18n="form.createPassword">Create a password (8+ characters)</label><input class="input" id="co-pass" name="password" type="password" autocomplete="new-password" minlength="8"><p class="field__error"></p></div>
+          </div>
+        </section>
+
+        <section class="checkout-block" data-fulfilment-block>
+          <h2 class="checkout-block__title"><span class="step-no">3</span><span data-i18n="checkout.fulfilment.title">Delivery or collection</span></h2>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="fulfilment" value="delivery"><span class="choice__body"><span class="tile-icon tile-icon--sm" style="--accent:var(--turquoise)"><svg><use href="#i-truck"/></svg></span><span><b data-i18n="checkout.fulfilment.delivery">Home delivery</b><br><small class="muted" data-delivery-note></small></span><span class="choice__radio"></span></span></label>
+            <label class="choice"><input type="radio" name="fulfilment" value="collection"><span class="choice__body"><span class="tile-icon tile-icon--sm tile-icon--saffron" style="--accent:var(--saffron)"><svg><use href="#i-store"/></svg></span><span><b data-i18n="checkout.fulfilment.collection">Collect from the studio</b><br><small class="muted" data-i18n="checkout.fulfilment.free">Free</small></span><span class="choice__radio"></span></span></label>
+          </div>
+          <div class="form-grid address-fields" data-address-fields>
+            <div class="field span-2" data-field="address.line1"><label for="ad-line1" data-i18n="checkout.address.line1">Address (house / flat, road, building)</label><input class="input" id="ad-line1" name="line1" autocomplete="street-address" required minlength="3" maxlength="120"><p class="field__error"></p></div>
+            <div class="field" data-field="address.area"><label for="ad-area" data-i18n="checkout.address.area">Area</label><input class="input" id="ad-area" name="area" autocomplete="address-level2" required minlength="2" maxlength="60" data-i18n-attr="placeholder:checkout.address.areaPlaceholder" placeholder="e.g. Saar, Juffair, Riffa"><p class="field__error"></p></div>
+            <div class="field" data-field="address.block"><label for="ad-block" data-i18n="checkout.address.block">Block (optional)</label><input class="input" id="ad-block" name="block" maxlength="20" inputmode="numeric"><p class="field__error"></p></div>
+            <div class="field span-2" data-field="address.instructions"><label for="ad-notes" data-i18n="checkout.address.instructions">Delivery instructions (optional)</label><textarea class="textarea" id="ad-notes" name="instructions" maxlength="300" style="min-height:84px"></textarea><p class="field__error"></p></div>
+          </div>
+          <p class="small muted" data-collection-note hidden></p>
+        </section>
+
+        <section class="checkout-block">
+          <h2 class="checkout-block__title"><span class="step-no" data-pay-step-no>4</span><span data-i18n="checkout.payment.title">Payment method</span></h2>
+          <div class="choice-grid choice-grid--3" data-field="paymentMethod">
+            <label class="choice"><input type="radio" name="paymentMethod" value="card" checked><span class="choice__body pay-option"><svg class="pay-ico"><use href="#i-card"/></svg><span><b data-i18n="checkout.payment.card">Credit / debit card</b><br><small class="muted">Visa · Mastercard</small></span><span class="choice__radio"></span></span></label>
+            <label class="choice"><input type="radio" name="paymentMethod" value="applepay"><span class="choice__body pay-option"><svg class="pay-ico"><use href="#i-apple"/></svg><span><b>Apple Pay</b><br><small class="muted" data-i18n="checkout.payment.appleHint">On Safari & Apple devices</small></span><span class="choice__radio"></span></span></label>
+            <label class="choice"><input type="radio" name="paymentMethod" value="benefitpay"><span class="choice__body pay-option"><svg class="pay-ico"><use href="#i-wallet"/></svg><span><b>BenefitPay</b><br><small class="muted" data-i18n="checkout.payment.benefitHint">Bahraini debit cards</small></span><span class="choice__radio"></span></span></label>
+            <p class="field__error"></p>
+          </div>
+          <p class="secure-note small"><svg width="16" height="16"><use href="#i-lock"/></svg><span data-i18n="checkout.payment.secure">You will complete payment on our payment provider’s secure page. Mosaic House never sees or stores your card details.</span></p>
+        </section>
+
+        <div class="checkout-submit">
+          <button class="btn btn--shop btn--block checkout-pay" type="submit" data-pay><span data-i18n="checkout.pay">Pay securely</span></button>
+          <p class="small muted" data-i18n="checkout.terms">By paying you agree to our delivery, returns and booking cancellation policies.</p>
+        </div>
+      </form>
+      <aside class="summary-card" data-checkout-summary></aside>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION / PAYMENT RESULT -->
+  <section class="container confirm-view" data-view="confirmation" hidden aria-live="polite">
+    <div data-confirmation></div>
+  </section>
+</main>
+<!-- @include footer -->
+<script type="module" src="/assets/js/pages/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+{
+  "_note": "Workshop templates. 'schedule' generates bookable sessions automatically (weekday 0 = Sunday … 6 = Saturday). Extra one-off sessions, capacity changes and cancellations are managed in /admin.html. All workshop details are SAMPLE content — replace with the studio's real programme.",
+  "horizonDays": 42,
+  "workshops": [
+    {
+      "id": "small-mosaic-workshop",
+      "category": "beginner",
+      "name": { "en": "Small Mosaic Workshop", "ar": "ورشة الفسيفساء الصغيرة" },
+      "description": { "en": "Design and finish your own small mosaic piece from a tray of hand-cut glass. A relaxed introduction to cutting, placing and grouting.", "ar": "صمّم وأنهِ قطعة فسيفساء صغيرة خاصة بك من صينية زجاج مقطوع يدوياً. مقدمة هادئة للقص والتركيب والترويب." },
+      "makes": { "en": "A 20 × 20 cm mosaic tile to take home", "ar": "بلاطة فسيفساء ٢٠ × ٢٠ سم تأخذها معك" },
+      "includes": { "en": "All materials, tools, apron and a drink", "ar": "جميع المواد والأدوات ومريلة ومشروب" },
+      "price": 18.0,
+      "durationMinutes": 120,
+      "capacity": 10,
+      "difficulty": "beginner",
+      "experienceRequired": false,
+      "minAge": 8,
+      "image": "workshop.small-mosaic",
+      "schedule": [ { "weekday": 6, "times": ["10:00", "15:00"] }, { "weekday": 2, "times": ["18:00"] } ]
+    },
+    {
+      "id": "calligraphy-mosaic",
+      "category": "intermediate",
+      "name": { "en": "Arabic Calligraphy in Mosaic", "ar": "الخط العربي بالفسيفساء" },
+      "description": { "en": "Translate a word or name in Arabic calligraphy into glass and gold smalti, guided step by step.", "ar": "حوّل كلمة أو اسماً بالخط العربي إلى زجاج وسمالتي ذهبي، مع إرشاد خطوة بخطوة." },
+      "makes": { "en": "A framed 30 × 20 cm calligraphy panel", "ar": "لوحة خط عربي مؤطرة ٣٠ × ٢٠ سم" },
+      "includes": { "en": "Pre-drawn base, smalti, frame and refreshments", "ar": "قاعدة مرسومة مسبقاً وسمالتي وإطار ومرطبات" },
+      "price": 32.0,
+      "durationMinutes": 180,
+      "capacity": 8,
+      "difficulty": "intermediate",
+      "experienceRequired": false,
+      "minAge": 14,
+      "image": "workshop.calligraphy",
+      "schedule": [ { "weekday": 4, "times": ["17:30"] } ]
+    },
+    {
+      "id": "kids-animal-mosaic",
+      "category": "kids",
+      "name": { "en": "Kids' Animal Mosaic", "ar": "فسيفساء الحيوانات للأطفال" },
+      "description": { "en": "A playful session where children choose an animal shape and fill it with bright tiles. Parents are welcome to stay.", "ar": "جلسة مرحة يختار فيها الأطفال شكل حيوان ويملؤونه ببلاطات ملونة. يمكن للأهل البقاء." },
+      "makes": { "en": "An animal mosaic to take home the same day", "ar": "فسيفساء حيوان تأخذها في نفس اليوم" },
+      "includes": { "en": "Child-safe materials, apron and juice", "ar": "مواد آمنة للأطفال ومريلة وعصير" },
+      "price": 12.0,
+      "durationMinutes": 90,
+      "capacity": 12,
+      "difficulty": "beginner",
+      "experienceRequired": false,
+      "minAge": 5,
+      "image": "workshop.kids-animal",
+      "schedule": [ { "weekday": 5, "times": ["10:30"] }, { "weekday": 6, "times": ["12:30"] } ]
+    },
+    {
+      "id": "mosaic-mirror",
+      "category": "intermediate",
+      "name": { "en": "Mosaic Mirror Masterclass", "ar": "ورشة مرآة الفسيفساء المتقدمة" },
+      "description": { "en": "Plan a colour story, cut curves and grout a round mirror frame with a professional finish.", "ar": "خطّط لتدرّج الألوان، واقطع المنحنيات، وروّب إطار مرآة دائرية بلمسة احترافية." },
+      "makes": { "en": "A 40 cm round mirror", "ar": "مرآة دائرية ٤٠ سم" },
+      "includes": { "en": "Mirror base, glass and ceramic tiles, grout, refreshments", "ar": "قاعدة المرآة وبلاطات زجاج وسيراميك وترويب ومرطبات" },
+      "price": 38.5,
+      "durationMinutes": 210,
+      "capacity": 6,
+      "difficulty": "advanced",
+      "experienceRequired": true,
+      "minAge": 16,
+      "image": "workshop.mirror",
+      "schedule": [ { "weekday": 0, "times": ["16:00"] } ]
+    }
+  ]
+}

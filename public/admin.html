@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Studio admin · Mosaic House</title>
+  <meta name="robots" content="noindex, nofollow">
+  <!-- @include head -->
+</head>
+<body data-page="admin">
+<!-- @include icons -->
+<main class="container admin" id="main">
+  <a class="brand" href="/"><span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand__name">Mosaic House<small>Studio admin</small></span></a>
+  <form class="inline-form" data-login style="margin-top:2rem">
+    <div class="field"><label for="tok">Admin token</label><input class="input" id="tok" type="password" autocomplete="off" required></div>
+    <button class="btn btn--shop" type="submit">Open dashboard</button>
+    <p class="small muted" style="flex-basis:100%">Uses the ADMIN_TOKEN from the server’s .env file. The token is kept only for this browser tab.</p>
+  </form>
+  <div data-dashboard hidden>
+    <div class="admin-tabs">
+      <button class="chip is-active" data-tab="bookings">Upcoming bookings</button>
+      <button class="chip" data-tab="sessions">Workshop sessions</button>
+      <button class="chip" data-tab="orders">Orders</button>
+      <button class="chip" data-tab="enquiries">Event enquiries</button>
+      <button class="chip" data-tab="dates">Blocked dates</button>
+      <button class="chip" data-tab="reviews">Reviews</button>
+      <button class="chip" data-logout>Sign out</button>
+    </div>
+    <div data-panel></div>
+  </div>
+  <div class="toasts" data-toasts aria-live="polite"></div>
+</main>
+<script type="module" src="/assets/js/pages/admin.js"></script>
+</body>
+</html>

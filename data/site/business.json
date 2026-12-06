@@ -1,0 +1,12 @@
+{
+  "_note": "Business facts. Phone and WhatsApp numbers and the tagline come from mosaichousebahrain.com (Dec 2026). Fields marked TODO need the client's real details.",
+  "name": { "en": "Mosaic House", "ar": "موزاييك هاوس" },
+  "tagline": { "en": "Creative, educational, relaxing!", "ar": "إبداعية، تعليمية، مريحة!" },
+  "phone": "+973 3925 3943",
+  "whatsapp": "+97336305554",
+  "email": "TODO@mosaichousebahrain.com",
+  "address": { "en": "Studio address — to be confirmed, Kingdom of Bahrain", "ar": "عنوان الاستوديو — سيُضاف لاحقاً، مملكة البحرين" },
+  "mapUrl": "",
+  "instagram": "https://www.instagram.com/",
+  "hours": { "en": "Opening hours to be confirmed", "ar": "ساعات العمل ستُضاف لاحقاً" }
+}

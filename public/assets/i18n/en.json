@@ -1,0 +1,730 @@
+{
+  "a11y": {
+    "skip": "Skip to content"
+  },
+  "about": {
+    "cta": {
+      "title": "Ready to make <em>something</em>?"
+    },
+    "experience": {
+      "eyebrow": "At the studio",
+      "s1": {
+        "text": "Pick a project and your colours from trays of glass and ceramic.",
+        "title": "Choose"
+      },
+      "s2": {
+        "text": "Learn to shape tiles safely with nippers — we show you how.",
+        "title": "Cut"
+      },
+      "s3": {
+        "text": "Build your design piece by piece. There is no wrong way to start.",
+        "title": "Place"
+      },
+      "s4": {
+        "text": "We finish the grout with you, or prepare the piece for collection.",
+        "title": "Grout & take home"
+      },
+      "text": "You choose a project, we set the table with everything you need, and you work at your own pace with help whenever you want it. Most visits take one to three hours.",
+      "title": "How a visit <em>feels</em>"
+    },
+    "eyebrow": "About Mosaic House",
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Inside the <em>studio</em>"
+    },
+    "heroCard": "“Creative, educational, relaxing!” — the three words we keep coming back to.",
+    "lede": "We are a mosaic art studio in the Kingdom of Bahrain — a shop for handmade pieces and supplies, and a creative space where anyone can sit down and make something of their own.",
+    "metaTitle": "About",
+    "offer": {
+      "art": {
+        "text": "Large, medium and small mosaics, ready to hang or to give.",
+        "title": "Handmade artwork"
+      },
+      "eyebrow": "What we offer",
+      "kits": {
+        "text": "From small animal kits to a full sofa table — BD 8.800 to BD 49.500.",
+        "title": "DIY kits"
+      },
+      "studio": {
+        "text": "Workshops, tables for one or a group, and private events.",
+        "title": "Studio experiences"
+      },
+      "text": "Five shop categories plus DIY kits for adults and children — and a studio that is open for you to create in.",
+      "tiles": {
+        "text": "Glass, ceramic and smalti, nippers, grout and adhesive.",
+        "title": "Tiles, tools & supplies"
+      },
+      "title": "To buy, to <em>make</em>, to give"
+    },
+    "story": {
+      "eyebrow": "Our story",
+      "note": "[Sample copy — replace with Mosaic House’s own story, founding year and founder details.]",
+      "p1": "Mosaic House began with a simple idea: mosaic art should be something you can own, give and make yourself. The studio brings together finished artwork, carefully prepared kits and the materials to keep creating at home.",
+      "p2": "Over time it has become a place to slow down — where children try their first tiles, friends spend an afternoon side by side, and experienced makers come for the glass, the tools and the company.",
+      "title": "Small pieces, <em>brought together</em>"
+    },
+    "title": "Every piece has its <em>place</em>",
+    "unique": {
+      "eyebrow": "What makes us different",
+      "title": "Shop, studio and celebrations — <em>in one place</em>",
+      "u1": {
+        "text": "Finished art, kits and professional supplies under one roof.",
+        "title": "Everything mosaic"
+      },
+      "u2": {
+        "text": "Kits and sessions designed for children, adults and groups.",
+        "title": "For every age"
+      },
+      "u3": {
+        "text": "Every visit and every event ends with a piece to keep.",
+        "title": "Made to remember"
+      }
+    },
+    "visit": {
+      "eyebrow": "Visit us in Bahrain",
+      "map": "Map will appear here once the studio address is added",
+      "title": "Come and <em>see</em> the studio"
+    }
+  },
+  "bookings": {
+    "addToCart": "Add to cart",
+    "added": "Booking added to your cart",
+    "cancellation": "Cancellation policy",
+    "choose": "Choose a booking type",
+    "editing": "Editing a booking from your cart",
+    "eyebrow": "Bookings",
+    "lede": "Choose how you would like to visit. Workshops and tables are booked and paid online; events start with a quick enquiry so we can plan it with you.",
+    "metaTitle": "Bookings",
+    "payNow": "Book & pay now",
+    "policyFallback": "Free cancellation up to 24 hours before your session.",
+    "saveChanges": "Save changes",
+    "title": "Come and <em>create</em> with us",
+    "types": {
+      "events": {
+        "cta": "Plan an event",
+        "text": "Birthdays, bridal showers, corporate and school events — here or at your venue.",
+        "title": "Events & Parties"
+      },
+      "table": {
+        "cta": "Pick a time",
+        "text": "Visit the studio alone or with friends and make a project at your own pace.",
+        "title": "Book a Table"
+      },
+      "workshops": {
+        "cta": "View dates",
+        "text": "Guided sessions on set dates. Reserve seats for you and friends.",
+        "title": "Workshops"
+      }
+    },
+    "updated": "Booking updated"
+  },
+  "brand": {
+    "name": "Mosaic House",
+    "place": "Bahrain",
+    "tagline": "Creative, educational, relaxing!"
+  },
+  "cart": {
+    "added": "{name} added to your cart",
+    "apply": "Apply",
+    "checkout": "Proceed to checkout",
+    "continue": "Continue shopping",
+    "decrease": "Decrease",
+    "each": "each",
+    "edit": "Edit",
+    "emptyText": "Add a piece from the shop or book a visit to the studio.",
+    "emptyTitle": "Your cart is empty",
+    "fixIssues": "Please review the items marked in your cart first.",
+    "freeDeliveryLeft": "Add {amount} more for free delivery",
+    "giftWrap": "Gift wrap my order ({fee})",
+    "groupBookings": "Studio bookings",
+    "groupProducts": "Products & kits",
+    "heldFor": "Seats held for you for {n} min",
+    "holdExpired": "Hold expired — we’ll re-check the seats when you check out",
+    "increase": "Increase",
+    "metaTitle": "Cart & checkout",
+    "promo": "Promo code",
+    "remove": "Remove",
+    "removed": "Removed from your cart",
+    "tableBooking": "Book a Table",
+    "title": "Your <em>cart</em>",
+    "view": "View cart",
+    "workshopBooking": "Workshop"
+  },
+  "categories": {
+    "all": "All",
+    "kits": "DIY Kits",
+    "large": "Large Mosaics",
+    "medium": "Medium Mosaics",
+    "small": "Small Mosaics",
+    "tiles": "Tiles",
+    "tools": "Tools & Supplies"
+  },
+  "checkout": {
+    "account": {
+      "guest": "Continue as guest",
+      "guestHint": "No account needed — we will email your confirmation.",
+      "login": "Sign in",
+      "loginHint": "Sign in to fill in your details and see your orders.",
+      "logout": "Sign out",
+      "register": "Create account",
+      "registerHint": "We’ll create your account when you place this order.",
+      "signedInAs": "Signed in as {name} ({email}).",
+      "title": "How would you like to check out?",
+      "welcome": "Welcome back, {name}"
+    },
+    "address": {
+      "area": "Area",
+      "areaPlaceholder": "e.g. Saar, Juffair, Riffa",
+      "block": "Block (optional)",
+      "blockShort": "Block",
+      "instructions": "Delivery instructions (optional)",
+      "line1": "Address (house / flat, road, building)"
+    },
+    "backToCart": "Back to cart",
+    "details": {
+      "title": "Your details"
+    },
+    "editCart": "Edit cart",
+    "fulfilment": {
+      "collection": "Collect from the studio",
+      "collectionShort": "Collection",
+      "delivery": "Home delivery",
+      "deliveryNote": "{fee} · free over {free}",
+      "free": "Free",
+      "title": "Delivery or collection"
+    },
+    "pay": "Pay securely",
+    "payAmount": "Pay {amount}",
+    "payment": {
+      "appleHint": "On Safari & Apple devices",
+      "applepayName": "Apple Pay",
+      "benefitHint": "Bahraini debit cards",
+      "benefitpayName": "BenefitPay",
+      "card": "Credit / debit card",
+      "cardName": "Card",
+      "cardShort": "Cards",
+      "secure": "You will complete payment on our payment provider’s secure page. Mosaic House never sees or stores your card details.",
+      "title": "Payment method"
+    },
+    "terms": "By paying you agree to our delivery, returns and booking cancellation policies.",
+    "testMode": "TEST MODE — payments are simulated on a clearly labelled test page. No money is charged. Connect Tap Payments to take real payments.",
+    "title": "Check<em>out</em>"
+  },
+  "colours": {
+    "blue": "Navy & blue",
+    "gold": "Gold & saffron",
+    "multicolour": "Multicolour",
+    "neutral": "Cream & neutral",
+    "pink": "Pink",
+    "red": "Terracotta",
+    "turquoise": "Turquoise"
+  },
+  "common": {
+    "close": "Close",
+    "loading": "Please wait…"
+  },
+  "confirm": {
+    "bookAnother": "Book another visit",
+    "cancelledText": "You cancelled the payment, so nothing was charged. Your cart and booking selections are still saved.",
+    "cancelledTitle": "Payment cancelled",
+    "checkAgain": "Check again",
+    "collection": "Collection",
+    "customer": "Customer",
+    "date": "Date",
+    "deliveryTo": "Delivery to",
+    "eyebrow": "Order confirmed",
+    "failedText": "Your payment was declined or failed, so nothing was charged. Your cart is saved — you can try again or choose another payment method.",
+    "failedTitle": "Payment didn’t go through",
+    "notFound": "We couldn’t find this order",
+    "paid": "Paid",
+    "payment": "Payment",
+    "paymentSummary": "Payment summary",
+    "pendingText": "Your payment provider hasn’t confirmed the payment yet. This page will update automatically — please don’t pay again.",
+    "pendingTitle": "Waiting for payment confirmation",
+    "print": "Print or save as PDF",
+    "reference": "Order reference",
+    "sessions": "Booked sessions",
+    "status": "Status",
+    "testMode": "TEST MODE — this order was paid on the test payment page. No money was charged.",
+    "text": "Your payment was verified and your order is confirmed. A confirmation has been sent to {email}.",
+    "title": "Thank you, {name}!",
+    "totalPaid": "Total paid",
+    "tryAgain": "Try again",
+    "verifying": "Checking your payment…"
+  },
+  "cta": {
+    "bookNow": "Book Now"
+  },
+  "errors": {
+    "cart_changed": "Something in your cart changed. Please review it before paying.",
+    "date_in_past": "Please choose a future date",
+    "duplicate_booking": "You already have a confirmed booking for this session with this email.",
+    "duplicate_in_cart": "The same session is in your cart twice — please combine them into one booking.",
+    "email_taken": "An account with this email already exists. Please sign in instead.",
+    "empty_cart": "Your cart is empty.",
+    "forbidden_origin": "Request blocked for security reasons.",
+    "generic": "Something went wrong. Please try again.",
+    "guests_range": "Please enter between 2 and 200 guests",
+    "hold_missing": "Please re-select your booking time.",
+    "invalid": "Please check this value",
+    "invalid_credentials": "Email or password is incorrect.",
+    "invalid_date": "Please choose a valid date",
+    "invalid_email": "Please enter a valid email address",
+    "invalid_guests": "Please choose the number of guests.",
+    "invalid_phone": "Please enter a valid phone number (8–15 digits)",
+    "invalid_project": "Please choose a project.",
+    "invalid_promo": "This promo code isn’t valid.",
+    "loadFailed": "We couldn’t load this right now. Please refresh the page.",
+    "network_error": "You appear to be offline. Please check your connection.",
+    "not_enough_seats": "Not enough seats left for this time.",
+    "not_enough_seats_n": "Sorry — only {n} seat(s) left for this time. Availability has been refreshed.",
+    "order_not_found": "Order not found.",
+    "out_of_stock": "Sorry, this item has just sold out.",
+    "password_short": "Use at least 8 characters",
+    "payment_unavailable": "We couldn’t reach the payment service. Nothing has been charged — please try again.",
+    "product_unavailable": "This product is no longer available.",
+    "promo_not_applicable": "This code doesn’t apply to the items in your cart.",
+    "qty_reduced": "Only {n} available — quantity updated.",
+    "rate_limited": "Too many attempts. Please wait a moment and try again.",
+    "required": "This field is required",
+    "session_not_found": "This session no longer exists.",
+    "session_started": "This session has already started.",
+    "session_unavailable": "This session is no longer available.",
+    "slot_too_far": "This date isn’t open for bookings yet.",
+    "slot_too_soon": "This time is too soon to book online — please call or WhatsApp us.",
+    "slot_unavailable": "This time is no longer available.",
+    "too_large": "This number is too large",
+    "too_long": "This is too long",
+    "too_many_guests": "That’s a big group! Please send an event enquiry instead.",
+    "too_short": "This is too short",
+    "too_small": "This number is too small",
+    "unknown_item": "This item can’t be found.",
+    "validation_failed": "Please check the highlighted fields."
+  },
+  "events": {
+    "enquire": "Enquire about this package",
+    "eyebrow": "Events & parties",
+    "form": {
+      "date": "Preferred date",
+      "external": "At your venue: we bring everything and set up on site.",
+      "eyebrow": "Event enquiry",
+      "guests": "Number of guests",
+      "location": "Preferred location",
+      "locationDetails": "Venue / area",
+      "noCharge": "No payment is taken for enquiries.",
+      "notSure": "Not sure yet",
+      "package": "Package (optional)",
+      "requirements": "Additional requirements",
+      "requirementsPlaceholder": "Ages, themes, colours, timings, dietary notes…",
+      "studio": "At the studio: we prepare the tables, materials and decoration.",
+      "submit": "Send enquiry",
+      "text": "We reply on WhatsApp or email, usually within one working day, to confirm availability and your final price. Sending an enquiry is free and does not charge you anything.",
+      "title": "Tell us about your <em>event</em>",
+      "type": "Event type"
+    },
+    "from": "From",
+    "guestsRange": "{min}–{max} guests",
+    "location": {
+      "external": "External location",
+      "studio": "Mosaic House studio"
+    },
+    "packages": {
+      "eyebrow": "Packages",
+      "note": "Prices are starting prices. The final quote depends on your date, guest numbers and location, and is confirmed by our team before anything is paid.",
+      "title": "Three ways to <em>celebrate</em>"
+    },
+    "plan": "Plan My Event",
+    "popular": "Most popular",
+    "success": {
+      "another": "Send another enquiry",
+      "text": "Your reference is {ref}. We’ll contact you on WhatsApp or email to confirm availability and your final price. Nothing has been charged.",
+      "title": "Enquiry sent — thank you!"
+    },
+    "text": "Tell us about your occasion and we will put together the right package — at the Mosaic House studio or at your chosen location.",
+    "title": "Plan an event that people <em>take home</em>"
+  },
+  "faq": {
+    "a1": "Most workshops are for complete beginners. Each workshop shows its level and whether previous experience is needed.",
+    "a2": "All materials, tools and an apron are included, plus what each workshop lists under “Included”.",
+    "a3": "Yes — each workshop shows a minimum age. The Kids’ Animal Mosaic is designed for ages 5 and up.",
+    "a4": "Small pieces go home the same day. Larger pieces may need to set overnight; we will message you when they are ready to collect.",
+    "q1": "Do I need any experience?",
+    "q2": "What is included in the price?",
+    "q3": "Can children join?",
+    "q4": "When can I take my piece home?",
+    "q5": "What if I need to cancel?",
+    "title": "Frequently asked questions"
+  },
+  "flow": {
+    "cart": "Cart",
+    "confirmation": "Confirmation",
+    "details": "Details",
+    "payment": "Payment"
+  },
+  "footer": {
+    "email": "Email address",
+    "emailPlaceholder": "Your email address",
+    "explore": "Explore",
+    "kits": "DIY kits",
+    "newsletterText": "Studio news, new kits and workshop dates — once or twice a month.",
+    "policies": "Policies",
+    "prices": "All prices in Bahraini Dinar (BHD)",
+    "rights": "Kingdom of Bahrain",
+    "subscribe": "Subscribe",
+    "subscribed": "Thank you — you’re on the list!",
+    "visit": "Visit & contact",
+    "whatsapp": "WhatsApp us"
+  },
+  "form": {
+    "choose": "Please choose…",
+    "createPassword": "Create a password (8+ characters)",
+    "email": "Email",
+    "name": "Full name",
+    "password": "Password",
+    "phone": "Phone number"
+  },
+  "format": {
+    "hour": "{h} hour",
+    "hours": "{h} hours",
+    "hoursMinutes": "{h} h {m} min",
+    "minutes": "{m} min"
+  },
+  "home": {
+    "events": {
+      "cta": "Plan My Event",
+      "eyebrow": "Events & parties",
+      "text": "Birthday parties, bridal showers, corporate team days and school activities — at the studio or at a venue of your choice.",
+      "title": "Celebrations that leave <em>something</em> behind",
+      "whatsapp": "Ask on WhatsApp"
+    },
+    "featured": {
+      "all": "Shop all pieces",
+      "eyebrow": "From the studio",
+      "title": "Pieces we <em>love</em> right now"
+    },
+    "hero": {
+      "book": "Book a Studio Visit",
+      "eyebrow": "Mosaic art studio · Bahrain",
+      "lede": "Handmade mosaic artwork, DIY kits and tiles to take home — or come to the studio and create your own, on your own, with friends or for a celebration.",
+      "shop": "Shop Artwork",
+      "title": "Make something <em>beautiful</em>, piece by piece."
+    },
+    "instagram": {
+      "eyebrow": "On Instagram",
+      "follow": "Follow the studio",
+      "title": "Made at <em>Mosaic House</em>"
+    },
+    "metaTitle": "Mosaic art, kits, workshops & studio bookings",
+    "services": {
+      "events": {
+        "cta": "Plan an event",
+        "text": "Birthdays, bridal showers, team days and school visits.",
+        "title": "Events"
+      },
+      "eyebrow": "More than a shop",
+      "shop": {
+        "cta": "Browse the shop",
+        "text": "Finished mosaics, DIY kits, tiles and tools.",
+        "title": "Shop"
+      },
+      "table": {
+        "cta": "Choose a time",
+        "text": "Pick a project and a time — come alone or bring friends.",
+        "title": "Book a Table"
+      },
+      "text": "Buy a finished piece, take a kit home, learn in a workshop, or book a table and create at your own pace.",
+      "title": "Four ways to <em>make</em> it yours",
+      "workshops": {
+        "cta": "See the schedule",
+        "text": "Guided sessions with dates, seats and prices shown up front.",
+        "title": "Workshops"
+      }
+    },
+    "studio": {
+      "cta": "Our story",
+      "eyebrow": "The studio",
+      "point1": "Suitable for beginners, families and experienced makers",
+      "point2": "Make it at the studio or take a kit home",
+      "point3": "A thoughtful gift, made by hand",
+      "stamp": "Handmade in Bahrain",
+      "text": "Mosaic House is a mosaic art studio in Bahrain with handmade pieces, kits for adults and children, tiles and tools — and a space where you can relax, create, socialise or learn a new art form.",
+      "title": "A one-stop home for <em>everything</em> mosaic"
+    },
+    "upcoming": {
+      "all": "See all workshops",
+      "eyebrow": "Upcoming workshops",
+      "none": "New dates coming soon",
+      "noneText": "Follow us on Instagram to hear first.",
+      "text": "No experience needed for most sessions — materials, tools and aprons are included.",
+      "title": "Save a seat at the <em>table</em>"
+    }
+  },
+  "levels": {
+    "advanced": "Advanced",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate"
+  },
+  "nav": {
+    "about": "About",
+    "bookings": "Bookings",
+    "cart": "Cart",
+    "home": "Home",
+    "menu": "Menu",
+    "shop": "Shop",
+    "switchLang": "Switch language — التبديل إلى العربية"
+  },
+  "notFound": {
+    "metaTitle": "Page not found",
+    "text": "We couldn’t find that page. Try the shop or book a visit instead.",
+    "title": "A piece is <em>missing</em>"
+  },
+  "occasions": {
+    "birthday": "Birthday parties",
+    "bridal": "Bridal showers",
+    "corporate": "Corporate events",
+    "school": "School activities"
+  },
+  "ph": {
+    "aria": "Photo coming soon",
+    "artwork": "Artwork",
+    "detail": "Detail",
+    "event": "Event photo",
+    "gallery": "Gallery photo",
+    "instagram": "Instagram",
+    "people": "At the table",
+    "photo": "Photo",
+    "product": "Product photo",
+    "project": "Project photo",
+    "studio": "Studio photo"
+  },
+  "policies": {
+    "cancellation": {
+      "text": "Free cancellation up to 24 hours before your session. Within 24 hours, we can move your booking to another date once, subject to availability.",
+      "title": "Booking cancellations"
+    },
+    "delivery": {
+      "text": "We deliver across Bahrain in 2–4 working days. Delivery is BD 2.000 and free on shop orders over BD 40.000. You can also collect from the studio — we will message you when your order is ready.",
+      "title": "Delivery & collection"
+    },
+    "eyebrow": "Good to know",
+    "note": "Sample terms — Mosaic House should review and confirm before launch.",
+    "privacy": {
+      "text": "We only use your details to process orders, bookings and enquiries, and to send newsletters you have signed up for. Card details are handled by our payment provider and never stored by Mosaic House.",
+      "title": "Privacy"
+    },
+    "returns": {
+      "text": "Unused kits, tiles and tools can be returned within 7 days in their original packaging. Handmade artworks are one of a kind, so please contact us if anything arrives damaged.",
+      "title": "Returns"
+    },
+    "title": "Policies"
+  },
+  "prices": {
+    "10-30": "BD 10 – 30",
+    "100+": "BD 100+",
+    "30-100": "BD 30 – 100",
+    "u10": "Under BD 10"
+  },
+  "product": {
+    "deliveryFee": "{fee}, free over {free}",
+    "dimensions": "Size",
+    "giftWrap": "Gift wrapping available at checkout ({fee})",
+    "image": "Image {n}",
+    "inStock": "In stock",
+    "kitAge": {
+      "adults": "Designed for teens and adults",
+      "all": "Suitable for all ages",
+      "kids": "Designed for children (with an adult)"
+    },
+    "madeToOrder": "Available to order",
+    "notFound": "We couldn’t find that product.",
+    "options": {
+      "finish": "Grout colour",
+      "frame": "Frame"
+    },
+    "related": {
+      "eyebrow": "You might also like",
+      "title": "Related pieces & kits"
+    },
+    "reviews": {
+      "body": "Your review",
+      "moderated": "Reviews appear after the studio approves them.",
+      "none": "No reviews yet. Bought this piece? Tell others what you think.",
+      "rating": "Rating",
+      "submit": "Submit review",
+      "thanks": "Thank you! Your review will appear once approved.",
+      "title": "Customer reviews",
+      "write": "Write a review"
+    },
+    "room": {
+      "button": "View in your room",
+      "caption": "Shown to scale: {size} above a 200 cm sofa.",
+      "prototype": "Prototype: a scale preview against a standard 200 cm sofa. Augmented-reality “View in Your Room” is planned as a future enhancement and is not live yet.",
+      "sub": "Size preview (prototype)",
+      "title": "View in your room"
+    },
+    "sampleNote": "Sample product — details and price will be replaced with Mosaic House’s real catalogue.",
+    "suggest": {
+      "cta": "See workshop dates",
+      "text": "Join the {name} at the studio — from {price} per person, all materials included.",
+      "title": "Prefer to make one yourself?"
+    },
+    "zoomHint": "Click the image to zoom"
+  },
+  "shop": {
+    "addToCart": "Add to Cart",
+    "addToWishlist": "Add to wishlist",
+    "back": "Back to shop",
+    "categories": "Categories",
+    "clear": "Clear all",
+    "count": "{n} pieces",
+    "countOne": "1 piece",
+    "emptyText": "Try removing a filter or searching for something else.",
+    "emptyTitle": "Nothing matches yet",
+    "eyebrow": "The shop",
+    "filter": {
+      "availability": "Availability",
+      "colour": "Colour",
+      "inStock": "In stock only",
+      "price": "Price",
+      "size": "Size",
+      "theme": "Theme"
+    },
+    "filters": "Filters",
+    "kitTag": "DIY kit",
+    "lede": "Handmade pieces from the studio, kits to make at home and everything you need to keep creating. Delivered across Bahrain or collected from the studio.",
+    "make": {
+      "cta": "Book a Table",
+      "text": "Book a table at the studio, choose your project and colours, and leave with a piece that is completely yours.",
+      "title": "Can’t find it? <em>Make your own.</em>"
+    },
+    "metaTitle": "Shop",
+    "onlyLeft": "Only {n} left",
+    "search": "Search the shop",
+    "searchPlaceholder": "Search mosaics, kits, tools…",
+    "showResults": "Show results",
+    "soldOut": "Sold out",
+    "sort": {
+      "featured": "Featured",
+      "label": "Sort",
+      "name": "Name A–Z",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low"
+    },
+    "title": "Mosaics, kits & <em>supplies</em>",
+    "view": "View"
+  },
+  "sizes": {
+    "large": "Large",
+    "medium": "Medium",
+    "small": "Small"
+  },
+  "summary": {
+    "bookings": "Studio bookings",
+    "collection": "Studio collection",
+    "delivery": "Delivery",
+    "discount": "Discount",
+    "free": "Free",
+    "giftWrap": "Gift wrapping",
+    "orderSummary": "Order summary",
+    "products": "Products",
+    "title": "Booking summary",
+    "total": "Total",
+    "vatAddedNote": "VAT is added to the prices shown.",
+    "vatIncludedNote": "Prices include 10% VAT. Nothing else is added at payment."
+  },
+  "table": {
+    "closed": "Closed",
+    "completeSteps": "Complete all four steps to continue.",
+    "estTime": "Estimated time",
+    "eyebrow": "Book a table",
+    "guestOne": "1 guest",
+    "guestsN": "{n} guests",
+    "open": "Available",
+    "perGuest": "per guest",
+    "pricePerGuest": "Price per guest",
+    "s1": {
+      "bigger": "Bigger group? Plan an event →",
+      "group": "With friends",
+      "groupText": "Up to 8 guests at one booking",
+      "howMany": "Number of guests",
+      "maxNote": "Up to {n} guests per booking.",
+      "solo": "Just me",
+      "soloText": "A calm creative session for one",
+      "title": "How many guests?"
+    },
+    "s2": {
+      "title": "Choose a project"
+    },
+    "s3": {
+      "title": "Select a date"
+    },
+    "s4": {
+      "none": "The studio is closed on this date. Please pick another.",
+      "pickDate": "Choose a date to see available times.",
+      "title": "Select an available time"
+    },
+    "seatsFree": "{n} seats free",
+    "steps": {
+      "date": "Date",
+      "guests": "Guests",
+      "project": "Project",
+      "time": "Time"
+    },
+    "text": "Four quick steps. Come on your own or bring friends — everyone makes their own piece.",
+    "title": "Your table, <em>your pace</em>"
+  },
+  "testpay": {
+    "already": "This test payment already has a result.",
+    "approve": "Simulate approved payment",
+    "banner": "TEST MODE — this page simulates the payment provider. No card details are requested and no money is charged.",
+    "cancel": "Simulate customer cancelling",
+    "choose": "Choose what should happen, as if you were on the real payment page:",
+    "decline": "Simulate declined payment",
+    "eyebrow": "Simulated payment",
+    "metaTitle": "Test payment",
+    "order": "Order",
+    "pending": "Leave payment pending"
+  },
+  "themes": {
+    "abstract": "Abstract",
+    "animals": "Animals",
+    "calligraphy": "Calligraphy",
+    "floral": "Floral",
+    "geometric": "Geometric",
+    "heritage": "Bahraini heritage",
+    "seascape": "Sea & shore"
+  },
+  "workshops": {
+    "all": "All workshops",
+    "date": "Date",
+    "dates": "Available dates",
+    "duration": "Duration",
+    "expRequired": "Experience needed",
+    "eyebrow": "Workshop schedule",
+    "full": "Full",
+    "groupSize": "Group size",
+    "included": "Included",
+    "maxN": "Max {n} people",
+    "minAge": "Ages {n}+",
+    "noDates": "No workshop dates are scheduled yet. Please check back soon.",
+    "noExp": "No experience needed",
+    "noneText": "Pick another date above.",
+    "noneTitle": "No sessions on this date",
+    "participants": "Participants",
+    "perPerson": "per person",
+    "pickPrompt": "Select a workshop session to see your booking details and total.",
+    "pricePP": "Price per person",
+    "private": {
+      "cta": "Send an enquiry",
+      "text": "Want a workshop just for your family, friends, team or class? We can run any workshop privately on a date that suits you.",
+      "title": "Private workshops for your group"
+    },
+    "seatsLeft": "{n} seats left",
+    "select": "Select",
+    "selected": "Selected",
+    "sessionsN": "{n} open",
+    "time": "Time",
+    "title": "Choose a <em>date</em>",
+    "youMake": "You’ll make"
+  }
+}

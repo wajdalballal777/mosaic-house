@@ -1,0 +1,26 @@
+{
+  "_note": "Studio opening rules for Book a Table (sample — confirm with Mosaic House). weekday 0 = Sunday. Blocked dates are added in /admin.html.",
+  "timezone": "Asia/Bahrain",
+  "holdMinutes": 20,
+  "checkoutHoldMinutes": 30,
+  "table": {
+    "seatsPerSlot": 12,
+    "maxGuestsPerBooking": 8,
+    "bookAheadDays": 45,
+    "minNoticeMinutes": 120,
+    "openingHours": {
+      "0": ["10:00", "12:30", "15:00", "17:30"],
+      "1": ["15:00", "17:30"],
+      "2": ["15:00", "17:30"],
+      "3": ["15:00", "17:30"],
+      "4": ["12:30", "15:00", "17:30", "20:00"],
+      "5": ["15:00", "17:30", "20:00"],
+      "6": ["10:00", "12:30", "15:00", "17:30"]
+    }
+  },
+  "cancellationPolicy": {
+    "freeCancellationHours": 24,
+    "en": "Free cancellation up to 24 hours before your session. Within 24 hours, we can move your booking to another date once, subject to availability.",
+    "ar": "إلغاء مجاني حتى ٢٤ ساعة قبل موعد جلستك. خلال الـ٢٤ ساعة الأخيرة يمكننا تغيير موعد حجزك مرة واحدة حسب التوفر."
+  }
+}
