@@ -3,7 +3,7 @@
 // Every placeholder on the site reads from this file, so no page or component needs editing.
 export const IMAGES = {
   // Home
-  "home.hero.main": { src: "/assets/img/photos/studio-entrance.jpg", alt: "The Mosaic House studio entrance in Bahrain, with its mosaic sign and potted plants", ratio: "4 / 5", labelKey: "ph.studio" },
+  "home.hero.main": { src: "/assets/img/photos/studio-entrance-2.jpg", alt: "The Mosaic House studio entrance in Bahrain: the mosaic sign above a wooden door, tiled steps and potted palms", ratio: "4 / 5", labelKey: "ph.studio" },
   "home.hero.tiles": { src: "/assets/img/photos/tile-trays.jpg", alt: "Trays of coloured glass mosaic tiles and finished coasters at the studio", ratio: "1 / 1", labelKey: "ph.detail" },
   "home.hero.detail": { src: "", alt: "", ratio: "1 / 1", labelKey: "ph.detail" },
   "home.hero.people": { src: "", alt: "", ratio: "3 / 4", labelKey: "ph.people" },

@@ -313,5 +313,5 @@ html[lang="ar"] .turn__back p { font-family: var(--font-arabic); font-style: nor
 .hero-art__circle .ph, .hero-art__circle .ph img { border-radius: 50%; }
 .hero-art__circle .ph { --ratio: 1 / 1 !important; aspect-ratio: 1; }
 .hero-art__arch { width: 58%; inset-inline-start: 0; bottom: 0; }
-.hero-art__arch img { object-position: 50% 58%; }
+.hero-art__arch img { object-position: 50% 62%; }
 @media (max-width: 900px) { .hero-art { max-width: 460px; } }
