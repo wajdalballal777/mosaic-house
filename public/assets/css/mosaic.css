@@ -97,11 +97,11 @@ h1, h2 { font-weight: 460; }
 /* ---------- Page transition: a soft veil of pale glass ---------- */
 .tt-veil { position: fixed; inset: 0; z-index: 1000; pointer-events: none; opacity: 0;
   background: var(--cream) url('/assets/img/tiles-cream.svg') 0 0 / 168px;
-  transition: opacity .32s cubic-bezier(.4,0,.2,1); }
+  transition: opacity .15s cubic-bezier(.4,0,.2,1); }
 .tt-veil::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(246,240,228,.55), rgba(246,240,228,.92)); }
 .tt-veil.is-on { opacity: 1; }
 .tt-veil.no-anim { transition: none; }
-html:not(.tt-pending) .tt-veil:not(.is-on) { transition-duration: .55s; }
+html:not(.tt-pending) .tt-veil:not(.is-on) { transition-duration: .3s; }
 html.tt-pending body { visibility: hidden; }
 html.tt-pending { background: #F6F0E4; }
 

@@ -18,7 +18,7 @@ function leave(href) {
   const el = veil();
   try { sessionStorage.setItem(KEY, '1'); } catch { /* ignore */ }
   requestAnimationFrame(() => el.classList.add('is-on'));
-  setTimeout(() => { location.href = href; }, 320);
+  setTimeout(() => { location.href = href; }, 150);
 }
 
 function arrive() {
@@ -30,7 +30,7 @@ function arrive() {
   el.classList.add('is-on', 'no-anim');
   root.classList.remove('tt-pending');
   requestAnimationFrame(() => requestAnimationFrame(() => { el.classList.remove('no-anim', 'is-on'); }));
-  setTimeout(() => el.remove(), 900);
+  setTimeout(() => el.remove(), 450);
 }
 
 export function initTransitions() {
