@@ -28,6 +28,7 @@ export const IMAGES = {
   "about.gallery.4": { src: "", alt: "", ratio: "4 / 5", labelKey: "ph.gallery" },
   "about.gallery.5": { src: "", alt: "", ratio: "1 / 1", labelKey: "ph.gallery" },
   "about.gallery.6": { src: "", alt: "", ratio: "1 / 1", labelKey: "ph.gallery" },
+  "about.gallery.8": { src: "", alt: "", ratio: "1 / 1", labelKey: "ph.gallery" },
   "about.gallery.7": { src: "", alt: "", ratio: "4 / 5", labelKey: "ph.gallery" },
   // Bookings
   "bookings.hero": { src: "", alt: "", ratio: "4 / 3", labelKey: "ph.people" },

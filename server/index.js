@@ -58,7 +58,11 @@ async function serveStatic(req, res, pathname) {
     res.writeHead(200, headers);
     res.end(req.method === 'HEAD' ? undefined : body);
   } else {
-    headers['Cache-Control'] = config.isProduction ? 'public, max-age=86400' : 'no-cache';
+    // Always revalidate (cheap 304s) so visitors never keep an outdated design after a deploy.
+    const etag = `W/"${s.size.toString(36)}-${Math.floor(s.mtimeMs).toString(36)}"`;
+    headers['Cache-Control'] = 'no-cache';
+    headers.ETag = etag;
+    if (req.headers['if-none-match'] === etag) { res.writeHead(304, headers); res.end(); return true; }
     res.writeHead(200, headers);
     res.end(req.method === 'HEAD' ? undefined : await readFile(file));
   }

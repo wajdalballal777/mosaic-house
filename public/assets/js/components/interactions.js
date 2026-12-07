@@ -26,39 +26,21 @@ export function bindTilt(root = document) {
   });
 }
 
-// ---------------------------------------------------------------- tile reveal on images
+// ---------------------------------------------------------------- soft image reveal
 const revealIO = 'IntersectionObserver' in window && !reduce
   ? new IntersectionObserver((entries) => {
     for (const en of entries) {
       if (!en.isIntersecting) continue;
       revealIO.unobserve(en.target);
-      const cover = en.target.querySelector(':scope > .ph-cover');
-      if (!cover) continue;
-      cover.classList.add('go');
-      setTimeout(() => cover.remove(), 1400);
+      en.target.classList.add('is-shown');
     }
-  }, { rootMargin: '0px 0px -10% 0px' })
+  }, { rootMargin: '0px 0px -8% 0px' })
   : null;
 
 function coverPh(ph) {
   if (!revealIO || ph.dataset.revealed) return;
   ph.dataset.revealed = '1';
-  const r = ph.getBoundingClientRect();
-  if (r.width < 90) return; // tiny thumbnails skip the effect
-  const cols = 7;
-  const rows = Math.max(3, Math.round((r.height / r.width) * cols)) || 8;
-  const cover = document.createElement('span');
-  cover.className = 'ph-cover';
-  cover.setAttribute('aria-hidden', 'true');
-  cover.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
-  cover.style.gridTemplateRows = `repeat(${rows}, 1fr)`;
-  for (let i = 0; i < cols * rows; i++) {
-    const t = document.createElement('i');
-    const c = i % cols; const row = Math.floor(i / cols);
-    t.style.transitionDelay = `${Math.round((c + row) * 38 + Math.random() * 160)}ms`;
-    cover.appendChild(t);
-  }
-  ph.appendChild(cover);
+  ph.classList.add('ph-soft');
   revealIO.observe(ph);
 }
 

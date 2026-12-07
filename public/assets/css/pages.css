@@ -90,7 +90,7 @@ html[lang="ar"] .studio-intro__stamp { font-family: var(--font-arabic); font-sty
 
 /* Events teaser */
 .events-teaser { background: var(--navy); color: var(--cream); overflow: hidden; padding-top: calc(clamp(3.5rem, 7vw, 6.5rem) + 30px); }
-.events-teaser::before { content: ''; position: absolute; inset: 0 0 auto; height: 30px; background: url('/assets/img/mosaic-border-dark.svg') repeat-x 0 0 / auto 100%; }
+.events-teaser::before { content: ''; position: absolute; inset: 0 0 auto; height: 40px; background: url('/assets/img/band-motif.svg') repeat-x 0 0 / auto 100%; }
 .events-teaser__inner { display: grid; grid-template-columns: 1.4fr .6fr; gap: 3rem; align-items: end; }
 .events-teaser h2 { --accent: var(--pink); max-width: 16ch; }
 .events-teaser p { color: #D8D1C2; max-width: 36rem; }
@@ -113,7 +113,7 @@ html[lang="ar"] .studio-intro__stamp { font-family: var(--font-arabic); font-sty
 .page-hero h1 { font-size: clamp(2.4rem, 1.6rem + 3.6vw, 4.8rem); max-width: 14ch; letter-spacing: -.028em; }
 html[lang="ar"] .page-hero h1 { letter-spacing: 0; }
 .cta-band { background: var(--saffron); padding-block: clamp(2.5rem, 5vw, 4rem); position: relative; }
-.cta-band::before { content: ''; position: absolute; inset: 0 0 auto; height: 30px; background: url('/assets/img/mosaic-border.svg') repeat-x 0 0 / auto 100%; }
+.cta-band::before { content: ''; position: absolute; inset: 0 0 auto; height: 40px; background: url('/assets/img/band-motif.svg') repeat-x 0 0 / auto 100%; }
 .cta-band__inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; }
 .cta-band h2 { margin: 0; --accent: var(--navy); }
 .cta-band .btn--book { --btn-bg: var(--navy); --btn-fg: var(--cream); }
@@ -558,7 +558,7 @@ html[lang="ar"] .checkout-block__title { font-size: 1.15rem; }
 @keyframes tilt { from { transform: scale(.82); background: var(--saffron); } to { transform: scale(1); background: var(--turquoise); } }
 .mono { font-family: ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: .04em; }
 .receipt { max-width: 980px; margin: 2rem auto 0; background: var(--paper); border-radius: 18px; border: 1px solid var(--line); overflow: hidden; }
-.receipt::before { content: ''; display: block; height: 30px; background: url('/assets/img/mosaic-border.svg') repeat-x 0 0 / auto 100%; }
+.receipt::before { content: ''; display: block; height: 40px; background: url('/assets/img/band-motif.svg') repeat-x 0 0 / auto 100%; }
 .receipt__head { display: flex; gap: 1.4rem; align-items: flex-start; padding: clamp(1.5rem, 4vw, 2.6rem) clamp(1.3rem, 4vw, 2.6rem) 1rem; }
 .receipt__head .tile-icon { width: 64px; height: 64px; }
 .receipt__head h1 { font-size: var(--step-4); margin-bottom: .5rem; }

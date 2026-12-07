@@ -69,8 +69,8 @@ html[lang="ar"] .eyebrow { letter-spacing: 0; }
 [hidden] { display: none !important; }
 
 /* Mosaic strip — thin border at the top of selected sections and the footer */
-.mosaic-rule { height: 14px; background: url('/assets/img/mosaic-border.svg') repeat-x 0 0 / auto 100%; }
-.mosaic-rule--dark { background-image: url('/assets/img/mosaic-border-dark.svg'); }
+.mosaic-rule { height: 14px; background: url('/assets/img/band-motif.svg') repeat-x 0 0 / auto 100%; }
+.mosaic-rule--dark { background-image: url('/assets/img/band-motif.svg'); }
 .mosaic-rule--thin { height: 9px; }
 .section > .mosaic-rule:first-child { position: absolute; inset-inline: 0; top: 0; }
 
