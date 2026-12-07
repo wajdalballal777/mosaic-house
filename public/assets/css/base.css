@@ -55,7 +55,7 @@ p { margin: 0 0 var(--space-4); }
 }
 html[lang="ar"] .eyebrow { letter-spacing: 0; }
 .eyebrow::before {
-  content: ''; width: .7rem; height: .7rem; background: currentColor; border-radius: 2px; transform: rotate(12deg);
+  content: ''; width: .5rem; height: .5rem; background: currentColor; border-radius: 1px; transform: rotate(45deg);
 }
 
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-5); margin-bottom: var(--space-7); flex-wrap: wrap; }

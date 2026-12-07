@@ -5,6 +5,7 @@ import { cart, wishlist } from '../core/cart.js';
 import { money, duration } from '../core/format.js';
 import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, errorMessage } from '../core/ui.js';
 import { productCard, bindProductActions } from '../components/product-card.js';
+import { bindTurn } from '../components/interactions.js';
 
 await initLayout();
 
@@ -179,7 +180,13 @@ function renderDetail() {
   <section class="section section--tight product-detail" style="--accent:var(--${accent})">
     <div class="container product-detail__grid">
       <div class="product-gallery">
-        <div class="product-gallery__main" data-zoom>${media(p.image, { ratio: '1 / 1', accent, zoom: true, label: t('ph.product') })}</div>
+        <div class="product-gallery__main turn" data-turn tabindex="0" aria-label="${esc(t('product.turnAria'))}">
+          <div class="turn__inner">
+            <div class="turn__face turn__front" data-zoom>${media(p.image, { ratio: '1 / 1', accent, zoom: true, label: t('ph.product') })}</div>
+            <div class="turn__face turn__back"><div><span class="brand__mark" aria-hidden="true">${'<i></i>'.repeat(9)}</span><p>${esc(t('product.back.title'))}</p><small>${esc(t('product.back.sub'))}</small></div></div>
+          </div>
+          <button class="icon-btn turn__btn" type="button" data-turn-btn aria-label="${esc(t('product.turn'))}">${icon('cube')}</button>
+        </div>
         <div class="product-gallery__thumbs">${[1, 2, 3].map((i) => `<button type="button" class="thumb ${i === 1 ? 'is-active' : ''}" aria-label="${esc(t('product.image', { n: i }))}">${media(`${p.image}.${i}`, { ratio: '1 / 1', accent, label: String(i) })}</button>`).join('')}</div>
         <p class="small muted product-gallery__hint">${icon('search')} ${esc(t('product.zoomHint'))}</p>
       </div>
@@ -278,6 +285,7 @@ function bindDetail() {
   detailEl.querySelectorAll('.thumb').forEach((b) => b.addEventListener('click', () => {
     detailEl.querySelectorAll('.thumb').forEach((x) => x.classList.toggle('is-active', x === b));
   }));
+  bindTurn(detailEl.querySelector('[data-turn]'));
   detailEl.querySelector('[data-room]')?.addEventListener('click', openRoom);
   bindProductActions(detailEl.querySelector('[data-related]'), { onAdd: (id) => addToCart(id) });
   const rf = detailEl.querySelector('[data-review-form]');

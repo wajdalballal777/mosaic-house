@@ -14,7 +14,7 @@
 <main id="main">
 
   <!-- A. Hero -->
-  <section class="hero">
+  <section class="hero" data-trail>
     <div class="container hero__grid">
       <div class="hero__copy">
         <span class="eyebrow" style="--accent:var(--terracotta)" data-i18n="home.hero.eyebrow">Mosaic art studio · Bahrain</span>
@@ -29,22 +29,17 @@
           <span data-i18n="brand.tagline">Creative, educational, relaxing!</span>
         </div>
       </div>
-      <div class="hero__mosaic" aria-hidden="true">
-        <div class="hero__col">
-          <div data-media="home.hero.main" data-accent="turquoise" data-label-key="ph.studio"></div>
-          <div data-media="home.hero.detail" data-accent="saffron" data-label-key="ph.detail"></div>
-        </div>
-        <div class="hero__col hero__col--offset">
-          <div data-media="home.hero.piece" data-accent="pink" data-label-key="ph.artwork"></div>
-          <div data-media="home.hero.people" data-accent="terracotta" data-label-key="ph.people"></div>
-        </div>
+      <div class="hero-art" aria-hidden="true">
+        <canvas class="hero-art__medallion" data-medallion="7" data-size="520" data-spin="0.08"></canvas>
+        <div class="hero-art__arch" data-tilt="6"><div data-media="home.hero.main" data-accent="turquoise" data-label-key="ph.studio"></div></div>
+        <div class="hero-art__chip" data-tilt="10"><div data-media="home.hero.detail" data-accent="saffron" data-label-key="ph.detail"></div></div>
       </div>
     </div>
   </section>
+  <div class="band--motif" aria-hidden="true"></div>
 
   <!-- B. Four main services -->
   <section class="section services" aria-labelledby="services-title">
-    <div class="mosaic-rule" aria-hidden="true"></div>
     <div class="container">
       <div class="section-head reveal">
         <div>
@@ -54,7 +49,7 @@
         <p class="muted" data-i18n="home.services.text">Buy a finished piece, take a kit home, learn in a workshop, or book a table and create at your own pace.</p>
       </div>
       <div class="service-tiles">
-        <a class="service-tile reveal" href="/shop" style="--accent:var(--turquoise)">
+        <a class="service-tile reveal" data-tilt="6" href="/shop" style="--accent:var(--turquoise)">
           <span class="service-tile__band"><span class="tile-icon"><svg><use href="#i-search"/></svg></span><span class="service-tile__no">01</span></span>
           <span class="service-tile__body">
             <h3 data-i18n="home.services.shop.title">Shop</h3>
@@ -62,7 +57,7 @@
             <span class="link-arrow"><span data-i18n="home.services.shop.cta">Browse the shop</span><svg width="18" height="18"><use href="#i-arrow"/></svg></span>
           </span>
         </a>
-        <a class="service-tile reveal" href="/bookings#workshops" style="--accent:var(--terracotta)">
+        <a class="service-tile reveal" data-tilt="6" href="/bookings#workshops" style="--accent:var(--terracotta)">
           <span class="service-tile__band"><span class="tile-icon"><svg><use href="#i-clock"/></svg></span><span class="service-tile__no">02</span></span>
           <span class="service-tile__body">
             <h3 data-i18n="home.services.workshops.title">Workshops</h3>
@@ -70,7 +65,7 @@
             <span class="link-arrow"><span data-i18n="home.services.workshops.cta">See the schedule</span><svg width="18" height="18"><use href="#i-arrow"/></svg></span>
           </span>
         </a>
-        <a class="service-tile reveal" href="/bookings#table" style="--accent:var(--saffron)">
+        <a class="service-tile reveal" data-tilt="6" href="/bookings#table" style="--accent:var(--saffron)">
           <span class="service-tile__band"><span class="tile-icon tile-icon--saffron"><svg><use href="#i-table"/></svg></span><span class="service-tile__no">03</span></span>
           <span class="service-tile__body">
             <h3 data-i18n="home.services.table.title">Book a Table</h3>
@@ -78,7 +73,7 @@
             <span class="link-arrow"><span data-i18n="home.services.table.cta">Choose a time</span><svg width="18" height="18"><use href="#i-arrow"/></svg></span>
           </span>
         </a>
-        <a class="service-tile reveal" href="/bookings#events" style="--accent:var(--pink)">
+        <a class="service-tile reveal" data-tilt="6" href="/bookings#events" style="--accent:var(--pink)">
           <span class="service-tile__band"><span class="tile-icon tile-icon--pink"><svg><use href="#i-users"/></svg></span><span class="service-tile__no">04</span></span>
           <span class="service-tile__body">
             <h3 data-i18n="home.services.events.title">Events</h3>
@@ -87,6 +82,18 @@
           </span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- Interactive tile wall -->
+  <section class="tilewall" aria-labelledby="tilewall-title">
+    <canvas data-tile-wall="gold" data-tile="22" data-hole="0.29" aria-hidden="true"></canvas>
+    <canvas class="tilewall__medallion" data-medallion="11" data-size="470" data-spin="-0.05" data-grout="#F3E6C8" aria-hidden="true"></canvas>
+    <span class="tilewall__hint" aria-hidden="true" data-i18n="home.wall.hint">Move &amp; click the tiles</span>
+    <div class="tilewall__card">
+      <span class="eyebrow" style="--accent:var(--terracotta)" data-i18n="home.wall.eyebrow">Piece by piece</span>
+      <h2 id="tilewall-title" data-i18n-html="home.wall.title">Every piece is a <em>tile</em></h2>
+      <p data-i18n="home.wall.text">Thousands of hand-cut pieces of glass, stone and gold, set one at a time. Run your cursor across the wall and watch the glass catch the light.</p>
     </div>
   </section>
 
@@ -121,11 +128,33 @@
     </div>
   </section>
 
+  <!-- Make-a-tile -->
+  <section class="section maker-section" aria-labelledby="maker-title" style="--accent:var(--turquoise)">
+    <div class="container maker" data-maker>
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="maker.eyebrow">Try it here</span>
+        <h2 id="maker-title" data-i18n-html="maker.title">Design your own <em>tile</em></h2>
+        <p class="lede" data-i18n="maker.text">Pick a glass colour and tap or drag across the board. Mirror mode repeats every piece eight ways, so anything you draw becomes a rosette.</p>
+        <div class="maker__palette" data-palette role="group" data-i18n-attr="aria-label:maker.palette" aria-label="Glass colours"></div>
+        <div class="maker__tools">
+          <label class="check"><input type="checkbox" data-mirror checked><span data-i18n="maker.mirror">Mirror mode</span></label>
+          <button class="btn btn--ghost btn--sm" type="button" data-surprise data-i18n="maker.surprise">Surprise me</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-clear data-i18n="maker.clear">Clear</button>
+          <button class="btn btn--shop btn--sm" type="button" data-save data-i18n="maker.save">Save image</button>
+        </div>
+        <p class="small muted" style="margin-top:1.4rem"><span data-i18n="maker.cta">Like your design? Make it in glass at the studio.</span> <a href="/bookings#table" data-i18n="maker.ctaLink">Book a table →</a></p>
+      </div>
+      <div class="maker__board">
+        <div class="maker__frame"><canvas data-i18n-attr="aria-label:maker.board" aria-label="Mosaic design board"></canvas></div>
+      </div>
+    </div>
+  </section>
+
   <!-- E. About the studio -->
   <section class="section section--paper studio-intro" aria-labelledby="studio-title" style="--accent:var(--gold)">
-    <div class="mosaic-rule mosaic-rule--thin" aria-hidden="true"></div>
+    <div class="mosaic-rule" aria-hidden="true"></div>
     <div class="container studio-intro__grid">
-      <div class="studio-intro__media reveal">
+      <div class="studio-intro__media reveal" data-tilt="5">
         <div data-media="home.studio" data-accent="gold" data-label-key="ph.studio"></div>
         <span class="studio-intro__stamp" aria-hidden="true"><span data-i18n="home.studio.stamp">Handmade in Bahrain</span></span>
       </div>
@@ -174,7 +203,7 @@
         </div>
         <a class="link-arrow" href="#" data-biz-link="instagram" target="_blank" rel="noopener"><span data-i18n="home.instagram.follow">Follow the studio</span><svg width="18" height="18"><use href="#i-arrow"/></svg></a>
       </div>
-      <div class="insta-grid">
+      <div class="insta-grid" data-tilt-children>
         <div data-media="instagram.1" data-accent="turquoise"></div>
         <div data-media="instagram.2" data-accent="saffron"></div>
         <div data-media="instagram.3" data-accent="terracotta"></div>

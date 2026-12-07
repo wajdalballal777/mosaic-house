@@ -11,6 +11,9 @@ Shop, studio bookings, event enquiries and one combined checkout, built from the
 - **Payments:** Tap Payments (cards, Apple Pay, BENEFIT/BenefitPay) with server-side verification,
   plus a clearly labelled **test mode** when no keys are configured
 - Studio **admin dashboard** at `/admin`
+- **Mosaic interactions:** glass-tile page transitions, a scroll-reactive medallion, an interactive
+  tile wall, a “design your own tile” board, 3D tilt on pictures, tile-by-tile image reveals and
+  drag-to-turn product images (all respect “reduce motion” settings)
 
 ## Quick start (Visual Studio Code)
 
@@ -113,6 +116,17 @@ All image areas are empty, styled placeholders. Put photos in `public/assets/img
 Every page reads from this one file. Recommended sizes: hero/product images 1600 px on the long side,
 WebP or JPEG, matching the `ratio` shown.
 
+## Mosaic design system (where things live)
+
+| Element | File |
+|---|---|
+| Glass tile drawing, medallion, tile wall | `public/assets/js/core/mosaic.js` |
+| Page transitions, scroll tile bar | `public/assets/js/components/transitions.js` |
+| Tilt, image reveal, drag-to-turn, trail | `public/assets/js/components/interactions.js` |
+| Design-your-own-tile board | `public/assets/js/components/mosaic-maker.js` |
+| Mosaic styles (bands, logo, sections) | `public/assets/css/mosaic.css` |
+| Tile bands and textures (SVG) | `public/assets/img/` |
+
 ## What is real and what is sample content
 
 Taken from the current site (mosaichousebahrain.com, reviewed Dec 2026) — **confirm before launch**:
@@ -122,6 +136,7 @@ names and prices (BD 8.800–49.500), mini mosaic tiles (BD 1.650) and tile nipp
 **Sample / placeholder** (marked `"sample": true` or “TODO” in the data files): artwork names and
 prices, other tiles and tools, all workshop details and schedules, Book a Table projects, event
 packages, opening hours, delivery fee, VAT setting, promo codes, policies, the About page story,
+mission, vision and timeline (written in the studio's voice — please confirm with Mosaic House),
 studio address, email and Instagram link. Product reviews start empty (customers can submit; the
 studio approves in `/admin`) — no reviews were invented.
 

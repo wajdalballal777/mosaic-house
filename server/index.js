@@ -16,7 +16,7 @@ const MIME = {
   '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml'
 };
 // Clean URLs for the five main pages (+ admin and test payment page)
-const PAGES = { '/': 'index.html', '/about': 'about.html', '/shop': 'shop.html', '/bookings': 'bookings.html', '/cart': 'cart.html', '/checkout': 'cart.html', '/admin': 'admin.html' };
+const PAGES = { '/': 'index.html', '/about': 'about.html', '/shop': 'shop.html', '/bookings': 'bookings.html', '/services': 'bookings.html', '/cart': 'cart.html', '/checkout': 'cart.html', '/admin': 'admin.html' };
 
 const security = securityHeaders(config.isProduction);
 const partialCache = new Map();

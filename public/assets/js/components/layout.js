@@ -3,6 +3,8 @@ import { initI18n, setLang, getLang, t, L } from '../core/i18n.js';
 import { cart } from '../core/cart.js';
 import { api, getSite } from '../core/api.js';
 import { toast, hydrateMedia, setLoading, errorMessage } from '../core/ui.js';
+import { initTransitions, initScrollTiles } from './transitions.js';
+import { initInteractions } from './interactions.js';
 
 function markActiveNav() {
   const page = document.body.dataset.page;
@@ -91,8 +93,11 @@ function setupReveal() {
 export const observeReveal = setupReveal;
 
 export async function initLayout() {
+  initTransitions();
   await initI18n();
   hydrateMedia();
+  initScrollTiles();
+  initInteractions();
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
   markActiveNav();
   setupMenu();

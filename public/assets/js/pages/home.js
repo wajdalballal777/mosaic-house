@@ -64,3 +64,6 @@ try {
 
 document.addEventListener('langchange', () => { if (products.length) renderFeatured(); if (workshops.length) renderUpcoming(); });
 observeReveal();
+
+// Interactive "design your own tile" board
+import('../components/mosaic-maker.js').then(({ initMosaicMaker }) => initMosaicMaker(document.querySelector('[data-maker]')));

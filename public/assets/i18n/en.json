@@ -3,6 +3,56 @@
     "skip": "Skip to content"
   },
   "about": {
+    "built": {
+      "eyebrow": "How we built it",
+      "s1": {
+        "text": "Learning the old techniques by hand: reading the glass, cutting clean curves, setting and grouting until the surface sings.",
+        "title": "A love of the craft"
+      },
+      "s2": {
+        "text": "Putting the craft into ready-to-make kits, so children and adults could discover mosaic around their own kitchen tables.",
+        "title": "Sharing it at home"
+      },
+      "s3": {
+        "text": "Creating a space to relax, create, socialise or learn a new art form — a calm room full of colour in the middle of a busy week.",
+        "title": "Opening the studio"
+      },
+      "s4": {
+        "text": "Growing a community of makers across Bahrain, one table, one family and one finished piece at a time.",
+        "title": "Piece by piece, together"
+      },
+      "text": "Like every mosaic, the studio was built slowly — each step set carefully beside the last.",
+      "title": "One tile, <em>then the next</em>"
+    },
+    "colours": {
+      "c1": {
+        "name": "Gulf turquoise",
+        "text": "The shallow sea around the islands at midday."
+      },
+      "c2": {
+        "name": "Souq saffron",
+        "text": "Spice stalls and the warm light of late afternoon."
+      },
+      "c3": {
+        "name": "Muharraq clay",
+        "text": "Old walls, courtyards and sun-baked rooftops."
+      },
+      "c4": {
+        "name": "Pearl pink",
+        "text": "The glow inside an oyster shell — and the pearling story."
+      },
+      "c5": {
+        "name": "Palm gold",
+        "text": "Date-palm groves and the gold of the souq."
+      },
+      "c6": {
+        "name": "Night navy",
+        "text": "The sky over the sea, just after sunset."
+      },
+      "eyebrow": "Our palette",
+      "text": "Every colour in our glass trays tells part of the island's story. Hover or tap to open one.",
+      "title": "The colours of <em>Bahrain</em>"
+    },
     "cta": {
       "title": "Ready to make <em>something</em>?"
     },
@@ -33,8 +83,12 @@
       "title": "Inside the <em>studio</em>"
     },
     "heroCard": "“Creative, educational, relaxing!” — the three words we keep coming back to.",
-    "lede": "We are a mosaic art studio in the Kingdom of Bahrain — a shop for handmade pieces and supplies, and a creative space where anyone can sit down and make something of their own.",
+    "lede": "Mosaic House is a mosaic art studio in the Kingdom of Bahrain — a home for people who love colour, patience and the quiet joy of making something by hand.",
     "metaTitle": "About",
+    "mission": {
+      "eyebrow": "Our mission",
+      "text": "To make mosaic art welcoming for everyone in Bahrain — creative, educational and relaxing — and to keep a centuries-old craft alive in everyday homes."
+    },
     "offer": {
       "art": {
         "text": "Large, medium and small mosaics, ready to hang or to give.",
@@ -56,11 +110,13 @@
       },
       "title": "To buy, to <em>make</em>, to give"
     },
+    "quote": "A mosaic is many small pieces brought together to make something meaningful. So is a community.",
     "story": {
-      "eyebrow": "Our story",
+      "eyebrow": "Who we are",
       "note": "[Sample copy — replace with Mosaic House’s own story, founding year and founder details.]",
-      "p1": "Mosaic House began with a simple idea: mosaic art should be something you can own, give and make yourself. The studio brings together finished artwork, carefully prepared kits and the materials to keep creating at home.",
-      "p2": "Over time it has become a place to slow down — where children try their first tiles, friends spend an afternoon side by side, and experienced makers come for the glass, the tools and the company.",
+      "p1": "Mosaic House began around a single table: a few trays of glass, a pair of tile nippers and the belief that anyone can make something beautiful if they are given the time, the tools and a little encouragement.",
+      "p2": "That love of the craft grew into a studio — a place where finished pieces, kits and tiles sit side by side with long tables where families, friends and complete beginners make their own.",
+      "p3": "Everything that leaves the studio is made by hand, tile by tile. No two pieces are ever quite the same, and that is exactly the point.",
       "title": "Small pieces, <em>brought together</em>"
     },
     "title": "Every piece has its <em>place</em>",
@@ -80,10 +136,35 @@
         "title": "Made to remember"
       }
     },
+    "values": {
+      "eyebrow": "What we believe",
+      "title": "Four things we <em>hold on to</em>",
+      "v1": {
+        "text": "Mosaic can't be rushed. We slow down, and we invite you to slow down with us.",
+        "title": "Patience"
+      },
+      "v2": {
+        "text": "Real glass, stone and gold, cut and set by hand with care for every edge.",
+        "title": "Craft"
+      },
+      "v3": {
+        "text": "The best pieces are made side by side, with good conversation and a cup of tea.",
+        "title": "Togetherness"
+      },
+      "v4": {
+        "text": "Our colours and motifs come from Bahrain: its sea, its palms, its pearls and its old carved doors.",
+        "title": "Heritage"
+      }
+    },
+    "vision": {
+      "eyebrow": "Our vision",
+      "text": "A Bahrain where every home holds something handmade, and every child has once felt the pride of setting their very first tile."
+    },
     "visit": {
-      "eyebrow": "Visit us in Bahrain",
+      "eyebrow": "Find us in Bahrain",
+      "instagram": "Follow the studio on Instagram",
       "map": "Map will appear here once the studio address is added",
-      "title": "Come and <em>see</em> the studio"
+      "title": "Come and <em>say hello</em>"
     }
   },
   "bookings": {
@@ -92,13 +173,13 @@
     "cancellation": "Cancellation policy",
     "choose": "Choose a booking type",
     "editing": "Editing a booking from your cart",
-    "eyebrow": "Bookings",
+    "eyebrow": "At the studio",
     "lede": "Choose how you would like to visit. Workshops and tables are booked and paid online; events start with a quick enquiry so we can plan it with you.",
-    "metaTitle": "Bookings",
+    "metaTitle": "Services",
     "payNow": "Book & pay now",
     "policyFallback": "Free cancellation up to 24 hours before your session.",
     "saveChanges": "Save changes",
-    "title": "Come and <em>create</em> with us",
+    "title": "Our <em>services</em>",
     "types": {
       "events": {
         "cta": "Plan an event",
@@ -457,6 +538,12 @@
       "noneText": "Follow us on Instagram to hear first.",
       "text": "No experience needed for most sessions — materials, tools and aprons are included.",
       "title": "Save a seat at the <em>table</em>"
+    },
+    "wall": {
+      "eyebrow": "Piece by piece",
+      "hint": "Move & click the tiles",
+      "text": "Thousands of hand-cut pieces of glass, stone and gold, set one at a time. Run your cursor across the wall and watch the glass catch the light.",
+      "title": "Every piece is a <em>tile</em>"
     }
   },
   "levels": {
@@ -464,12 +551,36 @@
     "beginner": "Beginner",
     "intermediate": "Intermediate"
   },
+  "maker": {
+    "clear": "Clear",
+    "colors": {
+      "gold": "Palm gold",
+      "navy": "Night navy",
+      "pearl": "Pearl white",
+      "pink": "Pearl pink",
+      "saffron": "Saffron",
+      "teal": "Sea glass",
+      "terracotta": "Muharraq clay",
+      "turquoise": "Gulf turquoise"
+    },
+    "cta": "Like your design? Make it in glass at the studio.",
+    "ctaLink": "Book a table →",
+    "eyebrow": "Try it here",
+    "mirror": "Mirror mode",
+    "save": "Save image",
+    "surprise": "Surprise me",
+    "text": "Pick a glass colour and tap or drag across the board. Mirror mode repeats every piece eight ways, so anything you draw becomes a rosette.",
+    "title": "Design your own <em>tile</em>",
+    "palette": "Glass colours",
+    "board": "Mosaic design board"
+  },
   "nav": {
     "about": "About",
     "bookings": "Bookings",
     "cart": "Cart",
     "home": "Home",
     "menu": "Menu",
+    "services": "Services",
     "shop": "Shop",
     "switchLang": "Switch language — التبديل إلى العربية"
   },
@@ -525,6 +636,10 @@
     "u10": "Under BD 10"
   },
   "product": {
+    "back": {
+      "sub": "Mosaic House · piece by piece",
+      "title": "Handmade in Bahrain"
+    },
     "deliveryFee": "{fee}, free over {free}",
     "dimensions": "Size",
     "giftWrap": "Gift wrapping available at checkout ({fee})",
@@ -568,7 +683,9 @@
       "text": "Join the {name} at the studio — from {price} per person, all materials included.",
       "title": "Prefer to make one yourself?"
     },
-    "zoomHint": "Click the image to zoom"
+    "turn": "Turn the piece over",
+    "turnAria": "Product image — drag sideways to turn it over",
+    "zoomHint": "Drag to turn the piece · click to zoom"
   },
   "shop": {
     "addToCart": "Add to Cart",
