@@ -1,4 +1,4 @@
-import { initLayout } from '../components/layout.js';
+import { initLayout } from '../components/layout.js?v=20261208b';
 await initLayout();
 // Colours of Bahrain: one swatch open at a time (tap on touch screens)
 const sw = document.querySelector('[data-swatches]');

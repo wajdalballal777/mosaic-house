@@ -1,8 +1,8 @@
 // Clearly-labelled TEST payment page. Only works when the server runs with PAYMENT_PROVIDER=test.
-import { initI18n, t } from '../core/i18n.js';
-import { api } from '../core/api.js';
-import { money } from '../core/format.js';
-import { esc, setLoading, errorMessage } from '../core/ui.js';
+import { initI18n, t } from '../core/i18n.js?v=20261208b';
+import { api } from '../core/api.js?v=20261208b';
+import { money } from '../core/format.js?v=20261208b';
+import { esc, setLoading, errorMessage } from '../core/ui.js?v=20261208b';
 
 await initI18n();
 document.getElementById('site-header').classList.add('site-header--focus');

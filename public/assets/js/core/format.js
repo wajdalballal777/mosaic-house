@@ -1,4 +1,4 @@
-import { getLang, t } from './i18n.js';
+import { getLang, t } from './i18n.js?v=20261208b';
 
 const locale = () => (getLang() === 'ar' ? 'ar-BH-u-nu-latn' : 'en-GB');
 

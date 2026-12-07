@@ -1,6 +1,6 @@
 // Minimal studio admin: bookings, workshop capacity & extra sessions, blocked dates, enquiries, orders, reviews.
-import { esc, toast } from '../core/ui.js';
-import { initI18n } from '../core/i18n.js';
+import { esc, toast } from '../core/ui.js?v=20261208b';
+import { initI18n } from '../core/i18n.js?v=20261208b';
 
 await initI18n();
 const KEY = 'mh.admin';

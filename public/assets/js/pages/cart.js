@@ -1,10 +1,10 @@
 // Cart → Checkout → Payment → Confirmation, as one connected flow on one page.
-import { initLayout } from '../components/layout.js';
-import { t, L, getLang } from '../core/i18n.js';
-import { api, getSite } from '../core/api.js';
-import { cart } from '../core/cart.js';
-import { money, dateLong, time, duration } from '../core/format.js';
-import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, validateForm, errorMessage } from '../core/ui.js';
+import { initLayout } from '../components/layout.js?v=20261208b';
+import { t, L, getLang } from '../core/i18n.js?v=20261208b';
+import { api, getSite } from '../core/api.js?v=20261208b';
+import { cart } from '../core/cart.js?v=20261208b';
+import { money, dateLong, time, duration } from '../core/format.js?v=20261208b';
+import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, validateForm, errorMessage } from '../core/ui.js?v=20261208b';
 
 await initLayout();
 const $ = (s, r = document) => r.querySelector(s);

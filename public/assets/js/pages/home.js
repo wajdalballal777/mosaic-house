@@ -1,10 +1,10 @@
-import { initLayout, observeReveal } from '../components/layout.js';
-import { t, L } from '../core/i18n.js';
-import { api, getProducts } from '../core/api.js';
-import { cart } from '../core/cart.js';
-import { money, dayParts, time, duration } from '../core/format.js';
-import { esc, toast, icon } from '../core/ui.js';
-import { productCard, bindProductActions } from '../components/product-card.js';
+import { initLayout, observeReveal } from '../components/layout.js?v=20261208b';
+import { t, L } from '../core/i18n.js?v=20261208b';
+import { api, getProducts } from '../core/api.js?v=20261208b';
+import { cart } from '../core/cart.js?v=20261208b';
+import { money, dayParts, time, duration } from '../core/format.js?v=20261208b';
+import { esc, toast, icon } from '../core/ui.js?v=20261208b';
+import { productCard, bindProductActions } from '../components/product-card.js?v=20261208b';
 
 await initLayout();
 
@@ -66,4 +66,4 @@ document.addEventListener('langchange', () => { if (products.length) renderFeatu
 observeReveal();
 
 // Interactive "design your own tile" board
-import('../components/mosaic-maker.js').then(({ initMosaicMaker }) => initMosaicMaker(document.querySelector('[data-maker]')));
+import('../components/mosaic-maker.js?v=20261208b').then(({ initMosaicMaker }) => initMosaicMaker(document.querySelector('[data-maker]')));

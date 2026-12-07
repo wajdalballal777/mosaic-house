@@ -1,7 +1,7 @@
 // "Make a tile": a small interactive mosaic you build piece by piece.
 // Click or drag to set tiles; mirror mode builds a symmetrical rosette automatically.
-import { drawTile, rng } from '../core/mosaic.js';
-import { t } from '../core/i18n.js';
+import { drawTile, rng } from '../core/mosaic.js?v=20261208b';
+import { t } from '../core/i18n.js?v=20261208b';
 
 const N = 12;
 const COLORS = ['navy', 'turquoise', 'teal', 'saffron', 'gold', 'terracotta', 'pink', 'pearl'];

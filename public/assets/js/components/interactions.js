@@ -1,6 +1,6 @@
 // Shared interactions: 3D tilt, tile-by-tile image reveal, medallions, tile walls,
 // mouse-trail tesserae in hero areas, and drag-to-turn pieces.
-import { drawMedallion, tileWall } from '../core/mosaic.js';
+import { drawMedallion, tileWall } from '../core/mosaic.js?v=20261208b';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;

@@ -1,7 +1,7 @@
-import { t, L } from '../core/i18n.js';
-import { money } from '../core/format.js';
-import { esc, icon, media } from '../core/ui.js';
-import { wishlist } from '../core/cart.js';
+import { t, L } from '../core/i18n.js?v=20261208b';
+import { money } from '../core/format.js?v=20261208b';
+import { esc, icon, media } from '../core/ui.js?v=20261208b';
+import { wishlist } from '../core/cart.js?v=20261208b';
 
 const ACCENT = { large: 'gold', medium: 'terracotta', small: 'pink', kits: 'saffron', tiles: 'turquoise', tools: 'navy' };
 

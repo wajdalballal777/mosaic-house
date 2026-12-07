@@ -1,10 +1,10 @@
 // Shared behaviour for every page: language, header, mobile menu, cart badge, footer, reveals.
-import { initI18n, setLang, getLang, t, L } from '../core/i18n.js';
-import { cart } from '../core/cart.js';
-import { api, getSite } from '../core/api.js';
-import { toast, hydrateMedia, setLoading, errorMessage } from '../core/ui.js';
-import { initTransitions, initScrollTiles } from './transitions.js';
-import { initInteractions } from './interactions.js';
+import { initI18n, setLang, getLang, t, L } from '../core/i18n.js?v=20261208b';
+import { cart } from '../core/cart.js?v=20261208b';
+import { api, getSite } from '../core/api.js?v=20261208b';
+import { toast, hydrateMedia, setLoading, errorMessage } from '../core/ui.js?v=20261208b';
+import { initTransitions, initScrollTiles } from './transitions.js?v=20261208b';
+import { initInteractions } from './interactions.js?v=20261208b';
 
 function markActiveNav() {
   const page = document.body.dataset.page;

@@ -1,11 +1,11 @@
-import { initLayout } from '../components/layout.js';
-import { t, L, getLang } from '../core/i18n.js';
-import { api, getProducts, getSite } from '../core/api.js';
-import { cart, wishlist } from '../core/cart.js';
-import { money, duration } from '../core/format.js';
-import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, errorMessage } from '../core/ui.js';
-import { productCard, bindProductActions } from '../components/product-card.js';
-import { bindTurn } from '../components/interactions.js';
+import { initLayout } from '../components/layout.js?v=20261208b';
+import { t, L, getLang } from '../core/i18n.js?v=20261208b';
+import { api, getProducts, getSite } from '../core/api.js?v=20261208b';
+import { cart, wishlist } from '../core/cart.js?v=20261208b';
+import { money, duration } from '../core/format.js?v=20261208b';
+import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, errorMessage } from '../core/ui.js?v=20261208b';
+import { productCard, bindProductActions } from '../components/product-card.js?v=20261208b';
+import { bindTurn } from '../components/interactions.js?v=20261208b';
 
 await initLayout();
 

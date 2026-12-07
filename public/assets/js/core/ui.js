@@ -1,5 +1,5 @@
-import { t } from './i18n.js';
-import { IMAGES } from '../data/images.js';
+import { t } from './i18n.js?v=20261208b';
+import { IMAGES } from '../data/images.js?v=20261208b';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const icon = (name, cls = '') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;

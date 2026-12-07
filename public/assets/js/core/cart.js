@@ -1,6 +1,6 @@
 // One cart for products, DIY kits, workshop seats and studio tables (stored in localStorage).
 // Prices shown in the browser are always re-calculated by the server (/api/cart/quote).
-import { api } from './api.js';
+import { api } from './api.js?v=20261208b';
 
 const KEY = 'mh.cart.v1';
 const empty = () => ({ items: [], promoCode: '', giftWrap: false, fulfilment: 'delivery' });
