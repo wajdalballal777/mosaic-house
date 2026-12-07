@@ -1,6 +1,8 @@
 // Mosaic House web server: static pages + JSON API, using only Node.js built-ins.
 import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { config, ROOT, assertProductionConfig } from './lib/env.js';
 import { getDb } from './lib/db.js';
@@ -19,6 +21,18 @@ const MIME = {
 const PAGES = { '/': 'index.html', '/about': 'about.html', '/shop': 'shop.html', '/bookings': 'bookings.html', '/services': 'bookings.html', '/cart': 'cart.html', '/checkout': 'cart.html', '/admin': 'admin.html' };
 
 const security = securityHeaders(config.isProduction);
+
+// Build id = hash of every front-end file. It replaces the "?v=…" markers in HTML/CSS/JS, so each
+// deploy gets new URLs and browsers can cache files for a year without ever showing an old design.
+function computeBuild(dir) {
+  const h = createHash('sha1');
+  const walk = (d) => { for (const f of readdirSync(d).sort()) { const p = path.join(d, f); const st = statSync(p); if (st.isDirectory()) walk(p); else h.update(p).update(readFileSync(p)); } };
+  walk(dir);
+  return h.digest('hex').slice(0, 10);
+}
+let BUILD = computeBuild(PUBLIC);
+if (!config.isProduction) setInterval(() => { BUILD = computeBuild(PUBLIC); }, 2000).unref(); // pick up edits while developing
+const stamp = (text) => text.replace(/v=20261208b/g, `v=${BUILD}`);
 const partialCache = new Map();
 
 async function partial(name) {
@@ -54,15 +68,21 @@ async function serveStatic(req, res, pathname) {
   const headers = { 'Content-Type': type, ...security };
   if (ext === '.html') {
     headers['Cache-Control'] = 'no-cache';
-    const body = await renderHtml(file);
+    const body = stamp(await renderHtml(file));
     res.writeHead(200, headers);
     res.end(req.method === 'HEAD' ? undefined : body);
   } else {
-    // Always revalidate (cheap 304s) so visitors never keep an outdated design after a deploy.
-    const etag = `W/"${s.size.toString(36)}-${Math.floor(s.mtimeMs).toString(36)}"`;
-    headers['Cache-Control'] = 'no-cache';
+    const versioned = new URL(req.url, 'http://x').searchParams.has('v');
+    headers['Cache-Control'] = versioned ? 'public, max-age=31536000, immutable' : 'no-cache';
+    const etag = `W/"${s.size.toString(36)}-${Math.floor(s.mtimeMs).toString(36)}-${BUILD}"`;
     headers.ETag = etag;
-    if (req.headers['if-none-match'] === etag) { res.writeHead(304, headers); res.end(); return true; }
+    if (!versioned && req.headers['if-none-match'] === etag) { res.writeHead(304, headers); res.end(); return true; }
+    if (ext === '.js' || ext === '.css') {
+      const body = stamp(await readFile(file, 'utf8'));
+      res.writeHead(200, headers);
+      res.end(req.method === 'HEAD' ? undefined : body);
+      return true;
+    }
     res.writeHead(200, headers);
     res.end(req.method === 'HEAD' ? undefined : await readFile(file));
   }

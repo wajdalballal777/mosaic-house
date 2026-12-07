@@ -1,5 +1,5 @@
-// Gentle page transitions: the page softly fades into a pale veil of cream glass tiles,
-// the next page loads, and the veil melts away. No flashing, no movement of tiles.
+// Gentle page transitions: a pale veil of cream glass fades down over the page, the next page
+// loads, and the veil fades away from the top down. No flashing, no moving tiles.
 const KEY = 'mh.tt';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -18,20 +18,10 @@ function leave(href) {
   const el = veil();
   try { sessionStorage.setItem(KEY, '1'); } catch { /* ignore */ }
   requestAnimationFrame(() => el.classList.add('is-on'));
-  setTimeout(() => { location.href = href; }, 150);
+  setTimeout(() => { location.href = href; }, 280);
 }
 
-function arrive() {
-  let came = false;
-  try { came = !!sessionStorage.getItem(KEY); sessionStorage.removeItem(KEY); } catch { /* ignore */ }
-  const root = document.documentElement;
-  if (!came || reduce) { root.classList.remove('tt-pending'); return; }
-  const el = veil();
-  el.classList.add('is-on', 'no-anim');
-  root.classList.remove('tt-pending');
-  requestAnimationFrame(() => requestAnimationFrame(() => { el.classList.remove('no-anim', 'is-on'); }));
-  setTimeout(() => el.remove(), 450);
-}
+function arrive() { /* handled by boot.js + CSS so the page appears instantly */ }
 
 export function initTransitions() {
   arrive();
