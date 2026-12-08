@@ -43,7 +43,7 @@ test('catalogue lists products in every category', async () => {
   const cats = new Set(body.products.map((p) => p.category));
   for (const c of ['large', 'medium', 'small', 'tiles', 'tools', 'kits']) assert.ok(cats.has(c), c);
   const kits = body.products.filter((p) => p.category === 'kits').map((p) => p.priceFils);
-  assert.equal(Math.min(...kits), 8800);
+  assert.equal(Math.min(...kits), 15500);
   assert.equal(Math.max(...kits), 49500);
 });
 
@@ -54,7 +54,7 @@ test('empty cart cannot be ordered', async () => {
 });
 
 test('invalid checkout details are rejected server-side', async () => {
-  const r = await j('/api/orders', { method: 'POST', body: { items: [{ type: 'product', productId: 'kit-owl', qty: 1 }], customer: { name: 'A', email: 'nope', phone: '12' }, paymentMethod: 'cash' } });
+  const r = await j('/api/orders', { method: 'POST', body: { items: [{ type: 'product', productId: 'kit-bloom', qty: 1 }], customer: { name: 'A', email: 'nope', phone: '12' }, paymentMethod: 'cash' } });
   assert.equal(r.status, 400);
   assert.deepEqual(Object.keys(r.body.error.details.fields).sort(), ['email', 'name', 'phone']);
 });
@@ -133,7 +133,7 @@ test('capacity cannot be exceeded (no overbooking)', async () => {
 
 test('declined and cancelled payments do not confirm the order', async () => {
   for (const outcome of ['decline', 'cancel']) {
-    const order = await j('/api/orders', { method: 'POST', body: { items: [{ key: 'a', type: 'product', productId: 'kit-owl', qty: 1 }], customer, fulfilment: 'collection', paymentMethod: 'card' } });
+    const order = await j('/api/orders', { method: 'POST', body: { items: [{ key: 'a', type: 'product', productId: 'kit-bloom', qty: 1 }], customer, fulfilment: 'collection', paymentMethod: 'card' } });
     assert.equal(order.status, 201);
     const payId = new URL(order.body.redirectUrl, base).searchParams.get('payment');
     await j(`/api/payments/test/${payId}`, { method: 'POST', body: { outcome } });
@@ -144,7 +144,7 @@ test('declined and cancelled payments do not confirm the order', async () => {
 });
 
 test('pending payment stays pending', async () => {
-  const order = await j('/api/orders', { method: 'POST', body: { items: [{ key: 'a', type: 'product', productId: 'kit-turtle', qty: 2 }], customer, fulfilment: 'collection', paymentMethod: 'applepay' } });
+  const order = await j('/api/orders', { method: 'POST', body: { items: [{ key: 'a', type: 'product', productId: 'kit-bloom', qty: 2 }], customer, fulfilment: 'collection', paymentMethod: 'applepay' } });
   const payId = new URL(order.body.redirectUrl, base).searchParams.get('payment');
   await j(`/api/payments/test/${payId}`, { method: 'POST', body: { outcome: 'pending' } });
   const s = await j(`/api/orders/${order.body.reference}?t=${order.body.accessToken}`);
