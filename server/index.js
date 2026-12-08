@@ -138,7 +138,7 @@ if (isMain) {
   }
   createServer().listen(config.port, () => {
     console.log(`Mosaic House running at ${config.publicUrl}`);
-    console.log(`Payments: ${config.payment.provider === 'test' ? 'TEST MODE (no real money — set TAP_SECRET_KEY for Tap Payments)' : 'Tap Payments'}`);
+    console.log(`Payments: ${config.payment.provider === 'test' ? 'TEST MODE (no real money; set TAP_SECRET_KEY for Tap Payments)' : 'Tap Payments'}`);
     if (!config.email.resendApiKey) console.log('Email: writing to data/outbox/ (set RESEND_API_KEY to send real email)');
     if (!config.adminToken) console.log('Admin: disabled (set ADMIN_TOKEN to enable /admin)');
   });

@@ -18,7 +18,7 @@
       },
       "c4": {
         "name": "Pearl pink",
-        "text": "The glow inside an oyster shell — and the pearling story."
+        "text": "The glow inside an oyster shell, and the pearling story behind it."
       },
       "c5": {
         "name": "Palm gold",
@@ -42,7 +42,7 @@
         "title": "Choose"
       },
       "s2": {
-        "text": "Learn to shape tiles safely with nippers — we show you how.",
+        "text": "Learn to shape tiles safely with nippers. We show you how.",
         "title": "Cut"
       },
       "s3": {
@@ -61,11 +61,11 @@
       "eyebrow": "Gallery",
       "title": "Inside the <em>studio</em>"
     },
-    "lede": "Mosaic House is a mosaic art studio in the Kingdom of Bahrain — a home for people who love colour, patience and the quiet joy of making something by hand.",
+    "lede": "Mosaic House is a mosaic art studio in the Kingdom of Bahrain, a home for people who love colour, patience and the quiet joy of making something by hand.",
     "metaTitle": "About",
     "mission": {
       "eyebrow": "Our mission",
-      "text": "To make mosaic art welcoming for everyone in Bahrain — creative, educational and relaxing — and to keep a centuries-old craft alive in everyday homes."
+      "text": "To make mosaic art welcoming for everyone in Bahrain, as something creative, educational and relaxing, and to keep a centuries old craft alive in everyday homes."
     },
     "offer": {
       "art": {
@@ -74,14 +74,14 @@
       },
       "eyebrow": "What we offer",
       "kits": {
-        "text": "From small animal kits to a full sofa table — BD 8.800 to BD 49.500.",
+        "text": "From small animal kits to a full sofa table, from BD 8.800 to BD 49.500.",
         "title": "DIY kits"
       },
       "studio": {
         "text": "Workshops, tables for one or a group, and private events.",
         "title": "Studio experiences"
       },
-      "text": "Five shop categories plus DIY kits for adults and children — and a studio that is open for you to create in.",
+      "text": "Five shop categories plus DIY kits for adults and children, and a studio that is open for you to create in.",
       "tiles": {
         "text": "Glass, ceramic and smalti, nippers, grout and adhesive.",
         "title": "Tiles, tools & supplies"
@@ -90,16 +90,16 @@
     },
     "story": {
       "eyebrow": "Who we are",
-      "note": "[Sample copy — replace with Mosaic House’s own story, founding year and founder details.]",
+      "note": "[Sample copy: replace with Mosaic House’s own story, founding year and founder details.]",
       "p1": "Mosaic House began around a single table: a few trays of glass, a pair of tile nippers and the belief that anyone can make something beautiful if they are given the time, the tools and a little encouragement.",
-      "p2": "That love of the craft grew into a studio — a place where finished pieces, kits and tiles sit side by side with long tables where families, friends and complete beginners make their own.",
+      "p2": "That love of the craft grew into a studio: a place where finished pieces, kits and tiles sit side by side with long tables where families, friends and complete beginners make their own.",
       "p3": "Everything that leaves the studio is made by hand, tile by tile. No two pieces are ever quite the same, and that is exactly the point.",
       "title": "Small pieces, <em>brought together</em>"
     },
     "title": "Every piece has its <em>place</em>",
     "unique": {
       "eyebrow": "What makes us different",
-      "title": "Shop, studio and celebrations — <em>in one place</em>",
+      "title": "Shop, studio and celebrations, <em>in one place</em>",
       "u1": {
         "text": "Finished art, kits and professional supplies under one roof.",
         "title": "Everything mosaic"
@@ -141,7 +141,7 @@
     "types": {
       "events": {
         "cta": "Plan an event",
-        "text": "Birthdays, bridal showers, corporate and school events — here or at your venue.",
+        "text": "Birthdays, bridal showers, corporate and school events, here or at your venue.",
         "title": "Events & Parties"
       },
       "table": {
@@ -178,7 +178,7 @@
     "groupBookings": "Studio bookings",
     "groupProducts": "Products & kits",
     "heldFor": "Seats held for you for {n} min",
-    "holdExpired": "Hold expired — we’ll re-check the seats when you check out",
+    "holdExpired": "Hold expired. We’ll check the seats again when you check out",
     "increase": "Increase",
     "metaTitle": "Cart & checkout",
     "promo": "Promo code",
@@ -201,7 +201,7 @@
   "checkout": {
     "account": {
       "guest": "Continue as guest",
-      "guestHint": "No account needed — we will email your confirmation.",
+      "guestHint": "No account needed. We will email your confirmation.",
       "login": "Sign in",
       "loginHint": "Sign in to fill in your details and see your orders.",
       "logout": "Sign out",
@@ -246,7 +246,7 @@
       "title": "Payment method"
     },
     "terms": "By paying you agree to our delivery, returns and booking cancellation policies.",
-    "testMode": "TEST MODE — payments are simulated on a clearly labelled test page. No money is charged. Connect Tap Payments to take real payments.",
+    "testMode": "TEST MODE: payments are simulated on a clearly labelled test page. No money is charged. Connect Tap Payments to take real payments.",
     "title": "Check<em>out</em>"
   },
   "colours": {
@@ -272,19 +272,19 @@
     "date": "Date",
     "deliveryTo": "Delivery to",
     "eyebrow": "Order confirmed",
-    "failedText": "Your payment was declined or failed, so nothing was charged. Your cart is saved — you can try again or choose another payment method.",
+    "failedText": "Your payment was declined or failed, so nothing was charged. Your cart is saved, so you can try again or choose another payment method.",
     "failedTitle": "Payment didn’t go through",
     "notFound": "We couldn’t find this order",
     "paid": "Paid",
     "payment": "Payment",
     "paymentSummary": "Payment summary",
-    "pendingText": "Your payment provider hasn’t confirmed the payment yet. This page will update automatically — please don’t pay again.",
+    "pendingText": "Your payment provider hasn’t confirmed the payment yet. This page will update automatically, so please don’t pay again.",
     "pendingTitle": "Waiting for payment confirmation",
     "print": "Print or save as PDF",
     "reference": "Order reference",
     "sessions": "Booked sessions",
     "status": "Status",
-    "testMode": "TEST MODE — this order was paid on the test payment page. No money was charged.",
+    "testMode": "TEST MODE: this order was paid on the test payment page. No money was charged.",
     "text": "Your payment was verified and your order is confirmed. A confirmation has been sent to {email}.",
     "title": "Thank you, {name}!",
     "totalPaid": "Total paid",
@@ -298,7 +298,7 @@
     "cart_changed": "Something in your cart changed. Please review it before paying.",
     "date_in_past": "Please choose a future date",
     "duplicate_booking": "You already have a confirmed booking for this session with this email.",
-    "duplicate_in_cart": "The same session is in your cart twice — please combine them into one booking.",
+    "duplicate_in_cart": "The same session is in your cart twice. Please combine them into one booking.",
     "email_taken": "An account with this email already exists. Please sign in instead.",
     "empty_cart": "Your cart is empty.",
     "forbidden_origin": "Request blocked for security reasons.",
@@ -310,27 +310,27 @@
     "invalid_date": "Please choose a valid date",
     "invalid_email": "Please enter a valid email address",
     "invalid_guests": "Please choose the number of guests.",
-    "invalid_phone": "Please enter a valid phone number (8–15 digits)",
+    "invalid_phone": "Please enter a valid phone number (8 to 15 digits)",
     "invalid_project": "Please choose a project.",
     "invalid_promo": "This promo code isn’t valid.",
     "loadFailed": "We couldn’t load this right now. Please refresh the page.",
     "network_error": "You appear to be offline. Please check your connection.",
     "not_enough_seats": "Not enough seats left for this time.",
-    "not_enough_seats_n": "Sorry — only {n} seat(s) left for this time. Availability has been refreshed.",
+    "not_enough_seats_n": "Sorry, only {n} seat(s) left for this time. Availability has been refreshed.",
     "order_not_found": "Order not found.",
     "out_of_stock": "Sorry, this item has just sold out.",
     "password_short": "Use at least 8 characters",
-    "payment_unavailable": "We couldn’t reach the payment service. Nothing has been charged — please try again.",
+    "payment_unavailable": "We couldn’t reach the payment service. Nothing has been charged, so please try again.",
     "product_unavailable": "This product is no longer available.",
     "promo_not_applicable": "This code doesn’t apply to the items in your cart.",
-    "qty_reduced": "Only {n} available — quantity updated.",
+    "qty_reduced": "Only {n} available, so the quantity was updated.",
     "rate_limited": "Too many attempts. Please wait a moment and try again.",
     "required": "This field is required",
     "session_not_found": "This session no longer exists.",
     "session_started": "This session has already started.",
     "session_unavailable": "This session is no longer available.",
     "slot_too_far": "This date isn’t open for bookings yet.",
-    "slot_too_soon": "This time is too soon to book online — please call or WhatsApp us.",
+    "slot_too_soon": "This time is too soon to book online. Please call or WhatsApp us.",
     "slot_unavailable": "This time is no longer available.",
     "too_large": "This number is too large",
     "too_long": "This is too long",
@@ -362,7 +362,7 @@
       "type": "Event type"
     },
     "from": "From",
-    "guestsRange": "{min}–{max} guests",
+    "guestsRange": "{min} to {max} guests",
     "location": {
       "external": "External location",
       "studio": "Mosaic House studio"
@@ -377,15 +377,15 @@
     "success": {
       "another": "Send another enquiry",
       "text": "Your reference is {ref}. We’ll contact you on WhatsApp or email to confirm availability and your final price. Nothing has been charged.",
-      "title": "Enquiry sent — thank you!"
+      "title": "Enquiry sent. Thank you!"
     },
-    "text": "Tell us about your occasion and we will put together the right package — at the Mosaic House studio or at your chosen location.",
+    "text": "Tell us about your occasion and we will put together the right package, at the Mosaic House studio or at your chosen location.",
     "title": "Plan an event that people <em>take home</em>"
   },
   "faq": {
     "a1": "Most workshops are for complete beginners. Each workshop shows its level and whether previous experience is needed.",
     "a2": "All materials, tools and an apron are included, plus what each workshop lists under “Included”.",
-    "a3": "Yes — each workshop shows a minimum age. The Kids’ Animal Mosaic is designed for ages 5 and up.",
+    "a3": "Yes. Each workshop shows a minimum age. The Kids’ Animal Mosaic is designed for ages 5 and up.",
     "a4": "Small pieces go home the same day. Larger pieces may need to set overnight; we will message you when they are ready to collect.",
     "q1": "Do I need any experience?",
     "q2": "What is included in the price?",
@@ -405,12 +405,12 @@
     "emailPlaceholder": "Your email address",
     "explore": "Explore",
     "kits": "DIY kits",
-    "newsletterText": "Studio news, new kits and workshop dates — once or twice a month.",
+    "newsletterText": "Studio news, new kits and workshop dates, once or twice a month.",
     "policies": "Policies",
     "prices": "All prices in Bahraini Dinar (BHD)",
     "rights": "Kingdom of Bahrain",
     "subscribe": "Subscribe",
-    "subscribed": "Thank you — you’re on the list!",
+    "subscribed": "Thank you, you’re on the list!",
     "visit": "Visit & contact",
     "whatsapp": "WhatsApp us"
   },
@@ -432,7 +432,7 @@
     "events": {
       "cta": "Plan My Event",
       "eyebrow": "Events & parties",
-      "text": "Birthday parties, bridal showers, corporate team days and school activities — at the studio or at a venue of your choice.",
+      "text": "Birthday parties, bridal showers, corporate team days and school activities, at the studio or at a venue of your choice.",
       "title": "Celebrations that leave <em>something</em> behind",
       "whatsapp": "Ask on WhatsApp"
     },
@@ -444,7 +444,7 @@
     "hero": {
       "book": "Book a Studio Visit",
       "eyebrow": "Mosaic art studio · Bahrain",
-      "lede": "Handmade mosaic artwork, DIY kits and tiles to take home — or come to the studio and create your own, on your own, with friends or for a celebration.",
+      "lede": "Handmade mosaic artwork, DIY kits and tiles to take home. Or come to the studio and create your own, on your own, with friends or for a celebration.",
       "shop": "Shop Artwork",
       "title": "Make something <em>beautiful</em>, piece by piece."
     },
@@ -468,7 +468,7 @@
       },
       "table": {
         "cta": "Choose a time",
-        "text": "Pick a project and a time — come alone or bring friends.",
+        "text": "Pick a project and a time. Come alone or bring friends.",
         "title": "Book a Table"
       },
       "text": "Buy a finished piece, take a kit home, learn in a workshop, or book a table and create at your own pace.",
@@ -491,7 +491,7 @@
       "point2": "Make it at the studio or take a kit home",
       "point3": "A thoughtful gift, made by hand",
       "stamp": "Handmade in Bahrain",
-      "text": "Mosaic House is a mosaic art studio in Bahrain with handmade pieces, kits for adults and children, tiles and tools — and a space where you can relax, create, socialise or learn a new art form.",
+      "text": "Mosaic House is a mosaic art studio in Bahrain with handmade pieces, kits for adults and children, tiles and tools, and a space where you can relax, create, socialise or learn a new art form.",
       "title": "A one-stop home for <em>everything</em> mosaic"
     },
     "upcoming": {
@@ -499,7 +499,7 @@
       "eyebrow": "Upcoming workshops",
       "none": "New dates coming soon",
       "noneText": "Follow us on Instagram to hear first.",
-      "text": "No experience needed for most sessions — materials, tools and aprons are included.",
+      "text": "No experience needed for most sessions. Materials, tools and aprons are included.",
       "title": "Save a seat at the <em>table</em>"
     },
     "wall": {
@@ -545,7 +545,7 @@
     "menu": "Menu",
     "services": "Services",
     "shop": "Shop",
-    "switchLang": "Switch language — التبديل إلى العربية"
+    "switchLang": "Switch language / التبديل إلى العربية"
   },
   "notFound": {
     "metaTitle": "Page not found",
@@ -577,11 +577,11 @@
       "title": "Booking cancellations"
     },
     "delivery": {
-      "text": "We deliver across Bahrain in 2–4 working days. Delivery is BD 2.000 and free on shop orders over BD 40.000. You can also collect from the studio — we will message you when your order is ready.",
+      "text": "We deliver across Bahrain in 2 to 4 working days. Delivery is BD 2.000 and free on shop orders over BD 40.000. You can also collect from the studio, and we will message you when your order is ready.",
       "title": "Delivery & collection"
     },
     "eyebrow": "Good to know",
-    "note": "Sample terms — Mosaic House should review and confirm before launch.",
+    "note": "Sample terms: Mosaic House should review and confirm before launch.",
     "privacy": {
       "text": "We only use your details to process orders, bookings and enquiries, and to send newsletters you have signed up for. Card details are handled by our payment provider and never stored by Mosaic House.",
       "title": "Privacy"
@@ -593,9 +593,9 @@
     "title": "Policies"
   },
   "prices": {
-    "10-30": "BD 10 – 30",
+    "10-30": "BD 10 to 30",
     "100+": "BD 100+",
-    "30-100": "BD 30 – 100",
+    "30-100": "BD 30 to 100",
     "u10": "Under BD 10"
   },
   "product": {
@@ -640,14 +640,14 @@
       "sub": "Size preview (prototype)",
       "title": "View in your room"
     },
-    "sampleNote": "Sample product — details and price will be replaced with Mosaic House’s real catalogue.",
+    "sampleNote": "Sample product: details and price will be replaced with Mosaic House’s real catalogue.",
     "suggest": {
       "cta": "See workshop dates",
-      "text": "Join the {name} at the studio — from {price} per person, all materials included.",
+      "text": "Join the {name} at the studio, from {price} per person, all materials included.",
       "title": "Prefer to make one yourself?"
     },
     "turn": "Turn the piece over",
-    "turnAria": "Product image — drag sideways to turn it over",
+    "turnAria": "Product image. Drag sideways to turn it over",
     "zoomHint": "Drag to turn the piece · click to zoom"
   },
   "shop": {
@@ -686,7 +686,7 @@
     "sort": {
       "featured": "Featured",
       "label": "Sort",
-      "name": "Name A–Z",
+      "name": "Name, A to Z",
       "priceAsc": "Price: low to high",
       "priceDesc": "Price: high to low"
     },
@@ -719,6 +719,7 @@
     "eyebrow": "Book a table",
     "guestOne": "1 guest",
     "guestsN": "{n} guests",
+    "notChosen": "Not chosen yet",
     "open": "Available",
     "perGuest": "per guest",
     "pricePerGuest": "Price per guest",
@@ -750,13 +751,13 @@
       "project": "Project",
       "time": "Time"
     },
-    "text": "Four quick steps. Come on your own or bring friends — everyone makes their own piece.",
+    "text": "Four quick steps. Come on your own or bring friends, and everyone makes their own piece.",
     "title": "Your table, <em>your pace</em>"
   },
   "testpay": {
     "already": "This test payment already has a result.",
     "approve": "Simulate approved payment",
-    "banner": "TEST MODE — this page simulates the payment provider. No card details are requested and no money is charged.",
+    "banner": "TEST MODE: this page simulates the payment provider. No card details are requested and no money is charged.",
     "cancel": "Simulate customer cancelling",
     "choose": "Choose what should happen, as if you were on the real payment page:",
     "decline": "Simulate declined payment",

@@ -254,9 +254,9 @@ function initTable() {
       <h3>${esc(t('summary.title'))}</h3>
       <dl class="summary-rows">
         <div><dt>${esc(t('table.steps.guests'))}</dt><dd>${esc(t(T.guests === 1 ? 'table.guestOne' : 'table.guestsN', { n: T.guests }))}</dd></div>
-        <div><dt>${esc(t('table.steps.project'))}</dt><dd>${p ? esc(L(p.name)) : '<span class="muted">—</span>'}</dd></div>
-        <div><dt>${esc(t('table.steps.date'))}</dt><dd>${T.date ? esc(dateLong(T.date)) : '<span class="muted">—</span>'}</dd></div>
-        <div><dt>${esc(t('table.steps.time'))}</dt><dd>${T.time ? esc(time(T.time)) : '<span class="muted">—</span>'}</dd></div>
+        <div><dt>${esc(t('table.steps.project'))}</dt><dd>${p ? esc(L(p.name)) : `<span class="muted">${esc(t('table.notChosen'))}</span>`}</dd></div>
+        <div><dt>${esc(t('table.steps.date'))}</dt><dd>${T.date ? esc(dateLong(T.date)) : `<span class="muted">${esc(t('table.notChosen'))}</span>`}</dd></div>
+        <div><dt>${esc(t('table.steps.time'))}</dt><dd>${T.time ? esc(time(T.time)) : `<span class="muted">${esc(t('table.notChosen'))}</span>`}</dd></div>
         ${p ? `<div><dt>${esc(t('table.estTime'))}</dt><dd>${esc(duration(p.minutes))}</dd></div>
         <div><dt>${esc(t('table.pricePerGuest'))}</dt><dd>${money(unit)}</dd></div>` : ''}
       </dl>
@@ -366,7 +366,7 @@ function initEvents() {
     typeSel.value = curType;
     const pkgSel = $('#ev-package');
     const curPkg = pkgSel.value;
-    pkgSel.innerHTML = `<option value="">${esc(t('events.form.notSure'))}</option>` + ev.packages.map((p) => `<option value="${p.id}">${esc(L(p.name))} — ${esc(t('events.from'))} ${money(Math.round(p.fromPrice * 1000))}</option>`).join('');
+    pkgSel.innerHTML = `<option value="">${esc(t('events.form.notSure'))}</option>` + ev.packages.map((p) => `<option value="${p.id}">${esc(L(p.name))}, ${esc(t('events.from'))} ${money(Math.round(p.fromPrice * 1000))}</option>`).join('');
     pkgSel.value = curPkg;
   }
 

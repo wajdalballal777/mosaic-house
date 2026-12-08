@@ -429,12 +429,12 @@
         "ar": "السفينة الصغيرة"
       },
       "short": {
-        "en": "A small sailing dhow on a turquoise sea — a lovely gift.",
-        "ar": "مركب شراعي صغير على بحر فيروزي — هدية جميلة."
+        "en": "A small sailing dhow on a turquoise sea, a lovely gift.",
+        "ar": "مركب شراعي صغير على بحر فيروزي، هدية جميلة."
       },
       "description": {
-        "en": "A small sailing dhow on a turquoise sea — a lovely gift.",
-        "ar": "مركب شراعي صغير على بحر فيروزي — هدية جميلة."
+        "en": "A small sailing dhow on a turquoise sea, a lovely gift.",
+        "ar": "مركب شراعي صغير على بحر فيروزي، هدية جميلة."
       },
       "price": 32.0,
       "dimensions": "20 × 20 cm",
@@ -566,7 +566,7 @@
       "featured": true,
       "image": "product.kit-arabic-calligraphy",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -596,7 +596,7 @@
       "featured": false,
       "image": "product.kit-sofa-table",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -627,7 +627,7 @@
       "featured": false,
       "image": "product.kit-cake-stand",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -658,7 +658,7 @@
       "featured": false,
       "image": "product.kit-key-hanger",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -688,7 +688,7 @@
       "featured": false,
       "image": "product.kit-dutch-houses",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -718,7 +718,7 @@
       "featured": false,
       "image": "product.kit-houses",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -748,7 +748,7 @@
       "featured": false,
       "image": "product.kit-cats-large",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "all"
     },
     {
@@ -779,7 +779,7 @@
       "featured": false,
       "image": "product.kit-cheese-board",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "adults"
     },
     {
@@ -810,7 +810,7 @@
       "featured": true,
       "image": "product.kit-unicorn",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "kids"
     },
     {
@@ -840,7 +840,7 @@
       "featured": false,
       "image": "product.kit-turtle",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "kids"
     },
     {
@@ -870,7 +870,7 @@
       "featured": false,
       "image": "product.kit-owl",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "kids"
     },
     {
@@ -901,7 +901,7 @@
       "featured": false,
       "image": "product.kit-hummingbird",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch",
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch",
       "kitAge": "kids"
     },
     {
@@ -931,7 +931,7 @@
       "featured": false,
       "image": "product.mini-mosaic-tiles",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch"
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch"
     },
     {
       "id": "smalti-gold-pack",
@@ -1046,7 +1046,7 @@
       "featured": false,
       "image": "product.tile-nipper",
       "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026) — confirm before launch"
+      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch"
     },
     {
       "id": "wheeled-glass-cutter",
@@ -1112,12 +1112,12 @@
         "ar": "لاصق فسيفساء شفاف"
       },
       "short": {
-        "en": "Water-based, dries clear — safe for workshops.",
-        "ar": "لاصق مائي يجفّ شفافاً — آمن للورش."
+        "en": "Water-based, dries clear, safe for workshops.",
+        "ar": "لاصق مائي يجفّ شفافاً، آمن للورش."
       },
       "description": {
-        "en": "Water-based, dries clear — safe for workshops.",
-        "ar": "لاصق مائي يجفّ شفافاً — آمن للورش."
+        "en": "Water-based, dries clear, safe for workshops.",
+        "ar": "لاصق مائي يجفّ شفافاً، آمن للورش."
       },
       "price": 3.2,
       "dimensions": "250 ml",

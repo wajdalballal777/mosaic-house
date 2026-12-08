@@ -121,7 +121,7 @@ export async function createOrder(body, { customerId } = {}) {
     run("UPDATE orders SET status = 'payment_failed', payment_status = 'CREATE_FAILED', updated_at = datetime('now') WHERE id = ?", orderId);
     run('UPDATE holds SET order_id = NULL WHERE order_id = ?', orderId);
     console.error('[payments] could not start payment:', err.message);
-    throw new HttpError(502, 'payment_unavailable', 'We could not reach the payment service. Nothing has been charged — please try again.');
+    throw new HttpError(502, 'payment_unavailable', 'We could not reach the payment service. Nothing has been charged, so please try again.');
   }
 }
 

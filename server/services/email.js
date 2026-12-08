@@ -41,10 +41,10 @@ export function orderConfirmationEmail(order) {
   const t = (en, a) => (ar ? a : en);
   const rows = order.lines.map((l) => {
     const name = l.name?.[order.lang] || l.name?.en;
-    const when = l.date ? ` — ${l.date} ${l.time}, ${l.guests} ${t('guest(s)', 'ضيف')}` : ` × ${l.qty}`;
+    const when = l.date ? `, ${l.date} ${l.time}, ${l.guests} ${t('guest(s)', 'ضيف')}` : ` × ${l.qty}`;
     return `<tr><td style="padding:8px 0;border-bottom:1px solid #e6dccb">${esc(name)}${esc(when)}</td><td style="padding:8px 0;border-bottom:1px solid #e6dccb;text-align:end">${bd(l.totalFils)}</td></tr>`;
   }).join('');
-  const testNote = order.paymentProvider === 'test' ? `<p style="background:#fff3d6;padding:10px;border-radius:8px">${t('TEST MODE — no money was charged for this order.', 'وضع الاختبار — لم يتم خصم أي مبلغ لهذا الطلب.')}</p>` : '';
+  const testNote = order.paymentProvider === 'test' ? `<p style="background:#fff3d6;padding:10px;border-radius:8px">${t('TEST MODE: no money was charged for this order.', 'وضع الاختبار: لم يتم خصم أي مبلغ لهذا الطلب.')}</p>` : '';
   const body = `${testNote}<p>${t(`Thank you, ${esc(order.customer.name)}. Your order <b>${order.reference}</b> is confirmed.`, `شكراً لك ${esc(order.customer.name)}. تم تأكيد طلبك <b>${order.reference}</b>.`)}</p>
   <table style="width:100%;border-collapse:collapse;font-size:14px">${rows}
   <tr><td style="padding:12px 0"><b>${t('Total paid', 'المبلغ المدفوع')}</b></td><td style="text-align:end"><b>${bd(order.totals.totalFils)}</b></td></tr></table>
@@ -60,10 +60,10 @@ export function enquiryEmails(e) {
       `<p>${ar ? 'سيتواصل معك فريقنا عبر واتساب أو البريد الإلكتروني لتأكيد التفاصيل والسعر النهائي. لم يتم خصم أي مبلغ.' : 'Our team will contact you on WhatsApp or email to confirm the details and final price. Nothing has been charged.'}</p><p>${ar ? 'رقم المرجع' : 'Reference'}: <b>${e.reference}</b></p>`, e.lang)
   };
   const studio = {
-    subject: `New event enquiry ${e.reference} — ${e.event_type}, ${e.guests} guests`,
+    subject: `New event enquiry ${e.reference}: ${e.event_type}, ${e.guests} guests`,
     html: layout('New event enquiry', `<table style="font-size:14px">${Object.entries({
-      Name: e.name, Email: e.email, Phone: e.phone, Event: e.event_type, Package: e.package_id || '—', Date: e.preferred_date,
-      Guests: e.guests, Location: e.location + (e.location_details ? ` (${e.location_details})` : ''), Requirements: e.requirements || '—'
+      Name: e.name, Email: e.email, Phone: e.phone, Event: e.event_type, Package: e.package_id || 'None', Date: e.preferred_date,
+      Guests: e.guests, Location: e.location + (e.location_details ? ` (${e.location_details})` : ''), Requirements: e.requirements || 'None'
     }).map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#5b6378">${k}</td><td>${esc(v)}</td></tr>`).join('')}</table>`, 'en')
   };
   return { customer, studio };

@@ -1,5 +1,5 @@
 {
-  "_note": "Studio opening rules for Book a Table (sample — confirm with Mosaic House). weekday 0 = Sunday. Blocked dates are added in /admin.html.",
+  "_note": "Studio opening rules for Book a Table. The studio is open every day from 10 AM to 10 PM; these are the table start times. weekday 0 = Sunday. Blocked dates are added in /admin.html.",
   "timezone": "Asia/Bahrain",
   "holdMinutes": 20,
   "checkoutHoldMinutes": 30,
@@ -9,13 +9,55 @@
     "bookAheadDays": 45,
     "minNoticeMinutes": 120,
     "openingHours": {
-      "0": ["10:00", "12:30", "15:00", "17:30"],
-      "1": ["15:00", "17:30"],
-      "2": ["15:00", "17:30"],
-      "3": ["15:00", "17:30"],
-      "4": ["12:30", "15:00", "17:30", "20:00"],
-      "5": ["15:00", "17:30", "20:00"],
-      "6": ["10:00", "12:30", "15:00", "17:30"]
+      "0": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "1": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "2": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "3": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "4": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "5": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ],
+      "6": [
+        "10:00",
+        "12:30",
+        "15:00",
+        "17:30",
+        "20:00"
+      ]
     }
   },
   "cancellationPolicy": {

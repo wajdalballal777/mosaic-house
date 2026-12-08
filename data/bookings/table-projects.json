@@ -1,9 +1,61 @@
 {
-  "_note": "Book a Table projects (sample content — replace with the studio's real list and prices). Price is per guest.",
+  "_note": "Book a Table projects (sample content, replace with the studio's real list and prices). Price is per guest.",
   "projects": [
-    { "id": "coaster-pair", "name": { "en": "Pair of Coasters", "ar": "زوج قواعد أكواب" }, "description": { "en": "Two 10 cm coasters — perfect for a first visit.", "ar": "قاعدتان ١٠ سم — مثالية للزيارة الأولى." }, "price": 8.8, "minutes": 60, "image": "table.coasters" },
-    { "id": "animal-tile", "name": { "en": "Animal Tile", "ar": "بلاطة حيوان" }, "description": { "en": "Choose an animal outline and fill it your way. Great for kids.", "ar": "اختر شكل حيوان واملأه على طريقتك. رائعة للأطفال." }, "price": 11.0, "minutes": 75, "image": "table.animal" },
-    { "id": "name-plaque", "name": { "en": "Name Plaque", "ar": "لوحة اسم" }, "description": { "en": "A 30 cm plaque with a name in English or Arabic.", "ar": "لوحة ٣٠ سم باسم بالعربية أو الإنجليزية." }, "price": 16.5, "minutes": 120, "image": "table.plaque" },
-    { "id": "tray", "name": { "en": "Serving Tray", "ar": "صينية تقديم" }, "description": { "en": "A wooden tray with a mosaic centre panel.", "ar": "صينية خشبية بلوحة فسيفساء في الوسط." }, "price": 22.0, "minutes": 150, "image": "table.tray" }
+    {
+      "id": "coaster-pair",
+      "name": {
+        "en": "Pair of Coasters",
+        "ar": "زوج قواعد أكواب"
+      },
+      "description": {
+        "en": "Two 10 cm coasters, perfect for a first visit.",
+        "ar": "قاعدتان ١٠ سم، مثالية للزيارة الأولى."
+      },
+      "price": 8.8,
+      "minutes": 60,
+      "image": "table.coasters"
+    },
+    {
+      "id": "animal-tile",
+      "name": {
+        "en": "Animal Tile",
+        "ar": "بلاطة حيوان"
+      },
+      "description": {
+        "en": "Choose an animal outline and fill it your way. Great for kids.",
+        "ar": "اختر شكل حيوان واملأه على طريقتك. رائعة للأطفال."
+      },
+      "price": 11.0,
+      "minutes": 75,
+      "image": "table.animal"
+    },
+    {
+      "id": "name-plaque",
+      "name": {
+        "en": "Name Plaque",
+        "ar": "لوحة اسم"
+      },
+      "description": {
+        "en": "A 30 cm plaque with a name in English or Arabic.",
+        "ar": "لوحة ٣٠ سم باسم بالعربية أو الإنجليزية."
+      },
+      "price": 16.5,
+      "minutes": 120,
+      "image": "table.plaque"
+    },
+    {
+      "id": "tray",
+      "name": {
+        "en": "Serving Tray",
+        "ar": "صينية تقديم"
+      },
+      "description": {
+        "en": "A wooden tray with a mosaic centre panel.",
+        "ar": "صينية خشبية بلوحة فسيفساء في الوسط."
+      },
+      "price": 22.0,
+      "minutes": 150,
+      "image": "table.tray"
+    }
   ]
 }

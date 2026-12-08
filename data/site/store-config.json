@@ -1,13 +1,48 @@
 {
-  "_note": "Checkout settings (sample values — confirm with Mosaic House). Money in BHD.",
+  "_note": "Checkout settings (sample values, confirm with Mosaic House). Money in BHD.",
   "currency": "BHD",
-  "vat": { "rate": 0.10, "pricesIncludeVat": true, "label": { "en": "VAT (10%, included)", "ar": "ضريبة القيمة المضافة (١٠٪، مشمولة)" } },
-  "delivery": { "fee": 2.0, "freeOver": 40.0, "estimate": { "en": "Delivered within Bahrain in 2–4 working days", "ar": "التوصيل داخل البحرين خلال ٢–٤ أيام عمل" } },
-  "collection": { "en": "Collect from the Mosaic House studio once we confirm your order is ready", "ar": "استلم من استوديو موزاييك هاوس بعد تأكيد جاهزية طلبك" },
-  "giftWrap": { "fee": 1.5 },
+  "vat": {
+    "rate": 0.1,
+    "pricesIncludeVat": true,
+    "label": {
+      "en": "VAT (10%, included)",
+      "ar": "ضريبة القيمة المضافة (١٠٪، مشمولة)"
+    }
+  },
+  "delivery": {
+    "fee": 2.0,
+    "freeOver": 40.0,
+    "estimate": {
+      "en": "Delivered within Bahrain in 2 to 4 working days",
+      "ar": "التوصيل داخل البحرين خلال ٢ إلى ٤ أيام عمل"
+    }
+  },
+  "collection": {
+    "en": "Collect from the Mosaic House studio once we confirm your order is ready",
+    "ar": "استلم من استوديو موزاييك هاوس بعد تأكيد جاهزية طلبك"
+  },
+  "giftWrap": {
+    "fee": 1.5
+  },
   "promoCodes": {
-    "PIECE10": { "type": "percent", "value": 10, "appliesTo": "products", "label": { "en": "10% off shop items", "ar": "خصم ١٠٪ على منتجات المتجر" } },
-    "WEEKDAY2": { "type": "fixed", "value": 2.0, "appliesTo": "bookings", "label": { "en": "BD 2 off studio bookings", "ar": "خصم ٢ د.ب على حجوزات الاستوديو" } }
+    "PIECE10": {
+      "type": "percent",
+      "value": 10,
+      "appliesTo": "products",
+      "label": {
+        "en": "10% off shop items",
+        "ar": "خصم ١٠٪ على منتجات المتجر"
+      }
+    },
+    "WEEKDAY2": {
+      "type": "fixed",
+      "value": 2.0,
+      "appliesTo": "bookings",
+      "label": {
+        "en": "BD 2 off studio bookings",
+        "ar": "خصم ٢ د.ب على حجوزات الاستوديو"
+      }
+    }
   },
   "maxQtyPerLine": 20
 }

@@ -224,7 +224,7 @@ function renderDetail() {
     <div class="container product-more__grid">
       <div>
         <h2 class="h3">${esc(t('product.reviews.title'))}</h2>
-        <div class="reviews">${reviews.length ? reviews.map((r) => `<article class="review">${stars(r.rating)}<p>${esc(r.body)}</p><span class="small muted">— ${esc(r.author)}</span></article>`).join('')
+        <div class="reviews">${reviews.length ? reviews.map((r) => `<article class="review">${stars(r.rating)}<p>${esc(r.body)}</p><span class="small muted">${esc(r.author)}</span></article>`).join('')
           : `<p class="muted">${esc(t('product.reviews.none'))}</p>`}</div>
         <details class="review-form-wrap"><summary class="btn btn--ghost btn--sm">${esc(t('product.reviews.write'))}</summary>
           <form class="review-form form-grid" data-review-form novalidate>
