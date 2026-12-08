@@ -9,7 +9,7 @@ import { productCard, bindProductActions } from '../components/product-card.js?v
 await initLayout();
 
 const SIZES = ['small', 'medium', 'large'];
-const THEMES = ['geometric', 'floral', 'calligraphy', 'animals', 'seascape', 'heritage', 'abstract'];
+const THEMES = ['geometric', 'floral', 'calligraphy', 'animals', 'seascape'];
 const COLOURS = { blue: '#16233F', turquoise: '#1C8C89', gold: '#B8913A', red: '#D4572F', pink: '#E7A0A6', neutral: '#E6DCC8', multicolour: 'conic-gradient(#1C8C89 0 25%, #E9A93A 0 50%, #D4572F 0 75%, #E7A0A6 0)' };
 const PRICES = { u10: [0, 10], '10-30': [10, 30], '30-100': [30, 100], '100+': [100, Infinity] };
 const ACCENT = { all: 'navy', large: 'gold', medium: 'terracotta', small: 'pink', kits: 'saffron', tiles: 'turquoise', tools: 'navy' };
