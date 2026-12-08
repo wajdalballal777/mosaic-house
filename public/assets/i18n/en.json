@@ -407,7 +407,6 @@
     "kits": "DIY kits",
     "newsletterText": "Studio news, new kits and workshop dates, once or twice a month.",
     "policies": "Policies",
-    "prices": "All prices in Bahraini Dinar (BHD)",
     "rights": "Kingdom of Bahrain",
     "subscribe": "Subscribe",
     "subscribed": "Thank you, you’re on the list!",
@@ -599,14 +598,9 @@
     "u10": "Under BD 10"
   },
   "product": {
-    "back": {
-      "sub": "Mosaic House · piece by piece",
-      "title": "Handmade in Bahrain"
-    },
     "deliveryFee": "{fee}, free over {free}",
     "dimensions": "Size",
     "giftWrap": "Gift wrapping available at checkout ({fee})",
-    "image": "Image {n}",
     "inStock": "In stock",
     "kitAge": {
       "adults": "Designed for teens and adults",
@@ -636,19 +630,15 @@
     "room": {
       "button": "View in your room",
       "caption": "Shown to scale: {size} above a 200 cm sofa.",
-      "prototype": "Prototype: a scale preview against a standard 200 cm sofa. Augmented-reality “View in Your Room” is planned as a future enhancement and is not live yet.",
-      "sub": "Size preview (prototype)",
+      "sub": "Size preview",
       "title": "View in your room"
     },
-    "sampleNote": "Sample product: details and price will be replaced with Mosaic House’s real catalogue.",
     "suggest": {
       "cta": "See workshop dates",
       "text": "Join the {name} at the studio, from {price} per person, all materials included.",
       "title": "Prefer to make one yourself?"
     },
-    "turn": "Turn the piece over",
-    "turnAria": "Product image. Drag sideways to turn it over",
-    "zoomHint": "Drag to turn the piece · click to zoom"
+    "zoomHint": "Click to zoom"
   },
   "shop": {
     "addToCart": "Add to Cart",

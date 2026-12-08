@@ -5,7 +5,6 @@ import { cart, wishlist } from '../core/cart.js?v=20261208b';
 import { money, duration } from '../core/format.js?v=20261208b';
 import { esc, icon, media, toast, tileIcon, setLoading, showFieldErrors, errorMessage } from '../core/ui.js?v=20261208b';
 import { productCard, bindProductActions } from '../components/product-card.js?v=20261208b';
-import { bindTurn } from '../components/interactions.js?v=20261208b';
 
 await initLayout();
 
@@ -180,14 +179,7 @@ function renderDetail() {
   <section class="section section--tight product-detail" style="--accent:var(--${accent})">
     <div class="container product-detail__grid">
       <div class="product-gallery">
-        <div class="product-gallery__main turn" data-turn tabindex="0" aria-label="${esc(t('product.turnAria'))}">
-          <div class="turn__inner">
-            <div class="turn__face turn__front" data-zoom>${media(p.image, { ratio: '1 / 1', accent, zoom: true, label: t('ph.product') })}</div>
-            <div class="turn__face turn__back"><div><span class="brand__mark" aria-hidden="true">${'<i></i>'.repeat(16)}</span><p>${esc(t('product.back.title'))}</p><small>${esc(t('product.back.sub'))}</small></div></div>
-          </div>
-          <button class="icon-btn turn__btn" type="button" data-turn-btn aria-label="${esc(t('product.turn'))}">${icon('cube')}</button>
-        </div>
-        <div class="product-gallery__thumbs">${[1, 2, 3].map((i) => `<button type="button" class="thumb ${i === 1 ? 'is-active' : ''}" aria-label="${esc(t('product.image', { n: i }))}">${media(`${p.image}.${i}`, { ratio: '1 / 1', accent, label: String(i) })}</button>`).join('')}</div>
+        <div class="product-gallery__main" data-zoom>${media(p.image, { ratio: '1 / 1', accent, zoom: true, label: t('ph.product') })}</div>
         <p class="small muted product-gallery__hint">${icon('search')} ${esc(t('product.zoomHint'))}</p>
       </div>
       <div class="product-info">
@@ -195,7 +187,6 @@ function renderDetail() {
         <h1>${esc(L(p.name))}</h1>
         <p class="product-info__price"><span class="price">${money(p.priceFils)}</span><span class="badge ${p.available ? 'badge--turquoise' : 'badge--navy'}">${esc(stockText)}</span></p>
         <p class="lede">${esc(L(p.description))}</p>
-        ${p.sample ? `<p class="small muted">${esc(t('product.sampleNote'))}</p>` : ''}
         <form class="product-form" data-product-form>
           ${options}
           <div class="product-form__row">
@@ -276,16 +267,14 @@ function bindDetail() {
   });
   // zoom
   const zoomEl = detailEl.querySelector('[data-zoom] .ph');
-  zoomEl?.addEventListener('click', () => zoomEl.classList.toggle('is-zoomed'));
-  zoomEl?.addEventListener('mousemove', (e) => {
-    const img = zoomEl.querySelector('img'); if (!img || !zoomEl.classList.contains('is-zoomed')) return;
+  const aim = (e) => {
+    const img = zoomEl.querySelector('img'); if (!img) return;
     const r = zoomEl.getBoundingClientRect();
     img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
-  });
-  detailEl.querySelectorAll('.thumb').forEach((b) => b.addEventListener('click', () => {
-    detailEl.querySelectorAll('.thumb').forEach((x) => x.classList.toggle('is-active', x === b));
-  }));
-  bindTurn(detailEl.querySelector('[data-turn]'));
+  };
+  zoomEl?.addEventListener('click', (e) => { aim(e); zoomEl.classList.toggle('is-zoomed'); });
+  zoomEl?.addEventListener('mousemove', (e) => { if (zoomEl.classList.contains('is-zoomed')) aim(e); });
+  zoomEl?.addEventListener('mouseleave', () => zoomEl.classList.remove('is-zoomed'));
   detailEl.querySelector('[data-room]')?.addEventListener('click', openRoom);
   bindProductActions(detailEl.querySelector('[data-related]'), { onAdd: (id) => addToCart(id) });
   const rf = detailEl.querySelector('[data-review-form]');
