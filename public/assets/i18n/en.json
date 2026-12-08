@@ -284,7 +284,7 @@
     "reference": "Order reference",
     "sessions": "Booked sessions",
     "status": "Status",
-    "testMode": "TEST MODE: this order was paid on the test payment page. No money was charged.",
+    "testMode": "Demo payment: no money was charged.",
     "text": "Your payment was verified and your order is confirmed. A confirmation has been sent to {email}.",
     "title": "Thank you, {name}!",
     "totalPaid": "Total paid",
@@ -744,16 +744,18 @@
     "title": "Your table, <em>your pace</em>"
   },
   "testpay": {
-    "already": "This test payment already has a result.",
-    "approve": "Simulate approved payment",
-    "banner": "TEST MODE: this page simulates the payment provider. No card details are requested and no money is charged.",
-    "cancel": "Simulate customer cancelling",
-    "choose": "Choose what should happen, as if you were on the real payment page:",
-    "decline": "Simulate declined payment",
-    "eyebrow": "Simulated payment",
-    "metaTitle": "Test payment",
-    "order": "Order",
-    "pending": "Leave payment pending"
+    "already": "This payment already has a result.",
+    "approve": "Pay {amount}",
+    "cancel": "Cancel and return to cart",
+    "decline": "Payment declined",
+    "metaTitle": "Payment",
+    "more": "Other outcomes (demo)",
+    "note": "Demo payment: no card details are taken and no money is charged.",
+    "order": "Mosaic House order",
+    "payWith": "Paying with",
+    "pending": "Leave payment pending",
+    "title": "Complete your payment",
+    "total": "Amount to pay"
   },
   "themes": {
     "abstract": "Abstract",

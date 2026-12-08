@@ -342,7 +342,7 @@ function renderConfirmation(o) {
         <p class="lede">${esc(t('confirm.text', { email: o.customer.email }))}</p>
       </div>
     </header>
-    ${o.testMode ? `<p class="notice notice--test">${icon('info')}<span>${esc(t('confirm.testMode'))}</span></p>` : ''}
+    
     <div class="receipt__meta">
       <div><span>${esc(t('confirm.reference'))}</span><b class="mono">${esc(o.reference)}</b></div>
       <div><span>${esc(t('confirm.date'))}</span><b>${esc(new Date(o.paidAt ? o.paidAt.replace(' ', 'T') + 'Z' : Date.now()).toLocaleString(getLang() === 'ar' ? 'ar-BH-u-nu-latn' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Bahrain' }))}</b></div>
@@ -362,6 +362,7 @@ function renderConfirmation(o) {
           <p class="small muted">${esc(site ? L(site.cancellationPolicy) : '')}</p>` : ''}
         <h2>${esc(t('confirm.paymentSummary'))}</h2>
         ${totalsRows({ totals: o.totals, promo: o.totals.promo, fulfilment: o.fulfilment }, { compact: true }).replace(esc(t('summary.total')), esc(t('confirm.totalPaid')))}
+        ${o.testMode ? `<p class="small muted testpay__note">${icon('info')}${esc(t('confirm.testMode'))}</p>` : ''}
       </section>
     </div>
     <footer class="receipt__actions no-print">

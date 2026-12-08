@@ -33,7 +33,7 @@ export const IMAGES = {
   "about.gallery.7": { src: "", alt: "", ratio: "4 / 5", labelKey: "ph.gallery" },
   // Bookings
   "bookings.hero": { src: "", alt: "", ratio: "4 / 3", labelKey: "ph.people" },
-  "bookings.events.hero": { src: "", alt: "", ratio: "16 / 9", labelKey: "ph.event" },
+  "bookings.events.hero": { src: "/assets/img/photos/event-birthday-table.jpg", alt: "A birthday table at the studio with blue balloons, a Happy Birthday neon sign, tile trays and two finished mosaics, a heart and a flower", ratio: "4 / 3", labelKey: "ph.event" },
   "bookings.table.hero": { src: "", alt: "", ratio: "4 / 3", labelKey: "ph.studio" },
   "workshop.small-mosaic": { src: "", alt: "", ratio: "4 / 3", labelKey: "ph.project" },
   "workshop.calligraphy": { src: "", alt: "", ratio: "4 / 3", labelKey: "ph.project" },
