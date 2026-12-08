@@ -152,11 +152,11 @@ test('pending payment stays pending', async () => {
 });
 
 test('prices from the browser are ignored; promo codes are validated server-side', async () => {
-  const q = (await j('/api/cart/quote', { method: 'POST', body: { items: [{ type: 'product', productId: 'little-dhow', qty: 1, unitFils: 1 }], promoCode: 'PIECE10', fulfilment: 'delivery' } })).body;
-  assert.equal(q.lines[0].unitFils, 32000);
-  assert.equal(q.totals.discountFils, 3200);
+  const q = (await j('/api/cart/quote', { method: 'POST', body: { items: [{ type: 'product', productId: 'midnight-cat', qty: 1, unitFils: 1 }], promoCode: 'PIECE10', fulfilment: 'delivery' } })).body;
+  assert.equal(q.lines[0].unitFils, 24500);
+  assert.equal(q.totals.discountFils, 2450);
   assert.equal(q.totals.deliveryFils, 2000);
-  const bad = (await j('/api/cart/quote', { method: 'POST', body: { items: [{ type: 'product', productId: 'little-dhow', qty: 1 }], promoCode: 'FREE100' } })).body;
+  const bad = (await j('/api/cart/quote', { method: 'POST', body: { items: [{ type: 'product', productId: 'midnight-cat', qty: 1 }], promoCode: 'FREE100' } })).body;
   assert.equal(bad.issues[0].code, 'invalid_promo');
 });
 

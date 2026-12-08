@@ -3,538 +3,211 @@
   "currency": "BHD",
   "products": [
     {
-      "id": "tide-of-muharraq",
-      "slug": "tide-of-muharraq",
+      "id": "koi-pond",
+      "slug": "koi-pond",
       "category": "large",
       "size": "large",
       "name": {
-        "en": "Tide of Muharraq",
-        "ar": "مدّ المحرق"
+        "en": "Koi Pond",
+        "ar": "بركة الكوي"
       },
       "short": {
-        "en": "Hand-cut glass and stone in the blues of an evening shoreline.",
-        "ar": "زجاج وحجر مقطوع يدوياً بألوان زرقة الشاطئ عند المساء."
+        "en": "Two koi circling through dark water with gold ripples and lotus flowers.",
+        "ar": "سمكتا كوي تدوران في ماء داكن مع تموّجات ذهبية وزهور لوتس."
       },
       "description": {
-        "en": "A large wall piece built tessera by tessera from smalti glass and natural stone. Deep navy fades into turquoise shallows, finished with a hand-polished surface. Ready to hang.",
-        "ar": "قطعة جدارية كبيرة مصنوعة قطعةً قطعة من زجاج السمالتي والحجر الطبيعي. يتدرّج الكحلي العميق إلى فيروزي المياه الضحلة، بسطح مصقول يدوياً. جاهزة للتعليق."
+        "en": "Two koi circling through dark water laid in flowing andamento, with gold ripples, lotus flowers and lily pads. Materials: marble, smalti and gold glass.",
+        "ar": "سمكتا كوي تدوران في ماء داكن مع تموّجات ذهبية وزهور لوتس وأوراق زنبق الماء. الخامات: رخام وسمالتي وزجاج ذهبي."
       },
-      "price": 285.0,
-      "dimensions": "90 × 60 cm",
-      "theme": "seascape",
-      "colours": [
-        "blue",
-        "turquoise"
-      ],
-      "stock": 1,
-      "featured": true,
-      "image": "product.tide-of-muharraq",
-      "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "finish",
-          "values": [
-            {
-              "id": "natural",
-              "label": {
-                "en": "Natural grout",
-                "ar": "ترويب طبيعي"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "charcoal",
-              "label": {
-                "en": "Charcoal grout",
-                "ar": "ترويب فحمي"
-              },
-              "priceDelta": 0
-            }
-          ]
-        },
-        {
-          "key": "frame",
-          "values": [
-            {
-              "id": "unframed",
-              "label": {
-                "en": "Unframed",
-                "ar": "بدون إطار"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "oak",
-              "label": {
-                "en": "Oak frame",
-                "ar": "إطار خشب البلوط"
-              },
-              "priceDelta": 12.0
-            }
-          ]
-        }
-      ],
-      "related": [
-        "kit-arabic-calligraphy",
-        "small-mosaic-workshop"
-      ]
-    },
-    {
-      "id": "date-palm-courtyard",
-      "slug": "date-palm-courtyard",
-      "category": "large",
-      "size": "large",
-      "name": {
-        "en": "Date Palm Courtyard",
-        "ar": "فناء النخيل"
-      },
-      "short": {
-        "en": "Gold-leaf glass palms over a terracotta courtyard floor.",
-        "ar": "نخيل من زجاج بورق الذهب فوق أرضية فناء بلون الطين."
-      },
-      "description": {
-        "en": "Gold-leaf glass palms over a terracotta courtyard floor.",
-        "ar": "نخيل من زجاج بورق الذهب فوق أرضية فناء بلون الطين."
-      },
-      "price": 320.0,
-      "dimensions": "100 × 70 cm",
-      "theme": "heritage",
-      "colours": [
-        "gold",
-        "red"
-      ],
-      "stock": 1,
-      "featured": false,
-      "image": "product.date-palm-courtyard",
-      "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "finish",
-          "values": [
-            {
-              "id": "natural",
-              "label": {
-                "en": "Natural grout",
-                "ar": "ترويب طبيعي"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "charcoal",
-              "label": {
-                "en": "Charcoal grout",
-                "ar": "ترويب فحمي"
-              },
-              "priceDelta": 0
-            }
-          ]
-        },
-        {
-          "key": "frame",
-          "values": [
-            {
-              "id": "unframed",
-              "label": {
-                "en": "Unframed",
-                "ar": "بدون إطار"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "oak",
-              "label": {
-                "en": "Oak frame",
-                "ar": "إطار خشب البلوط"
-              },
-              "priceDelta": 12.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "saffron-geometry",
-      "slug": "saffron-geometry",
-      "category": "large",
-      "size": "large",
-      "name": {
-        "en": "Saffron Geometry",
-        "ar": "هندسة الزعفران"
-      },
-      "short": {
-        "en": "An eight-point star pattern in saffron, cream and deep navy.",
-        "ar": "نقش النجمة الثمانية بالزعفراني والكريمي والكحلي."
-      },
-      "description": {
-        "en": "An eight-point star pattern in saffron, cream and deep navy.",
-        "ar": "نقش النجمة الثمانية بالزعفراني والكريمي والكحلي."
-      },
-      "price": 240.0,
-      "dimensions": "80 × 80 cm",
-      "theme": "geometric",
-      "colours": [
-        "gold",
-        "blue"
-      ],
-      "stock": 2,
-      "featured": true,
-      "image": "product.saffron-geometry",
-      "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "finish",
-          "values": [
-            {
-              "id": "natural",
-              "label": {
-                "en": "Natural grout",
-                "ar": "ترويب طبيعي"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "charcoal",
-              "label": {
-                "en": "Charcoal grout",
-                "ar": "ترويب فحمي"
-              },
-              "priceDelta": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pearl-diver",
-      "slug": "pearl-diver",
-      "category": "medium",
-      "size": "medium",
-      "name": {
-        "en": "Pearl Diver",
-        "ar": "غوّاص اللؤلؤ"
-      },
-      "short": {
-        "en": "A tribute to Bahrain's pearling heritage in mother-of-pearl and glass.",
-        "ar": "تحية لتراث الغوص على اللؤلؤ في البحرين بالصدف والزجاج."
-      },
-      "description": {
-        "en": "A tribute to Bahrain's pearling heritage in mother-of-pearl and glass.",
-        "ar": "تحية لتراث الغوص على اللؤلؤ في البحرين بالصدف والزجاج."
-      },
-      "price": 135.0,
-      "dimensions": "50 × 40 cm",
-      "theme": "heritage",
-      "colours": [
-        "blue",
-        "neutral"
-      ],
-      "stock": 2,
-      "featured": true,
-      "image": "product.pearl-diver",
-      "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "frame",
-          "values": [
-            {
-              "id": "unframed",
-              "label": {
-                "en": "Unframed",
-                "ar": "بدون إطار"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "oak",
-              "label": {
-                "en": "Oak frame",
-                "ar": "إطار خشب البلوط"
-              },
-              "priceDelta": 12.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bougainvillea-wall",
-      "slug": "bougainvillea-wall",
-      "category": "medium",
-      "size": "medium",
-      "name": {
-        "en": "Bougainvillea Wall",
-        "ar": "جدار الجهنمية"
-      },
-      "short": {
-        "en": "Pink blossoms tumbling over a whitewashed wall.",
-        "ar": "أزهار وردية تتدلّى على جدار أبيض."
-      },
-      "description": {
-        "en": "Pink blossoms tumbling over a whitewashed wall.",
-        "ar": "أزهار وردية تتدلّى على جدار أبيض."
-      },
-      "price": 98.0,
-      "dimensions": "45 × 35 cm",
-      "theme": "floral",
-      "colours": [
-        "pink",
-        "neutral"
-      ],
-      "stock": 3,
-      "featured": false,
-      "image": "product.bougainvillea-wall",
-      "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "frame",
-          "values": [
-            {
-              "id": "unframed",
-              "label": {
-                "en": "Unframed",
-                "ar": "بدون إطار"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "oak",
-              "label": {
-                "en": "Oak frame",
-                "ar": "إطار خشب البلوط"
-              },
-              "priceDelta": 12.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "blue-door",
-      "slug": "blue-door",
-      "category": "medium",
-      "size": "medium",
-      "name": {
-        "en": "The Blue Door",
-        "ar": "الباب الأزرق"
-      },
-      "short": {
-        "en": "A carved old-town door rendered in blues and weathered gold.",
-        "ar": "باب قديم منقوش بدرجات الأزرق والذهبي العتيق."
-      },
-      "description": {
-        "en": "A carved old-town door rendered in blues and weathered gold.",
-        "ar": "باب قديم منقوش بدرجات الأزرق والذهبي العتيق."
-      },
-      "price": 115.0,
-      "dimensions": "55 × 35 cm",
-      "theme": "heritage",
+      "price": 55.0,
+      "dimensions": "50 × 75 cm",
+      "theme": "animals",
       "colours": [
         "blue",
         "gold"
       ],
-      "stock": 2,
-      "featured": false,
-      "image": "product.blue-door",
+      "stock": 1,
+      "featured": true,
+      "image": "product.koi-pond",
       "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "frame",
-          "values": [
-            {
-              "id": "unframed",
-              "label": {
-                "en": "Unframed",
-                "ar": "بدون إطار"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "oak",
-              "label": {
-                "en": "Oak frame",
-                "ar": "إطار خشب البلوط"
-              },
-              "priceDelta": 12.0
-            }
-          ]
-        }
-      ]
+      "source": null
     },
     {
-      "id": "terracotta-bloom",
-      "slug": "terracotta-bloom",
+      "id": "pink-lily-table",
+      "slug": "pink-lily-table",
+      "category": "large",
+      "size": "large",
+      "name": {
+        "en": "Pink Lily Table Top",
+        "ar": "سطح طاولة الزنبق الوردي"
+      },
+      "short": {
+        "en": "Three hand cut lilies framed by rings of burgundy, gold and blush tiles.",
+        "ar": "ثلاث زنابق مقصوصة يدوياً تحيط بها حلقات من البلاط العنابي والذهبي والوردي."
+      },
+      "description": {
+        "en": "Three hand cut lilies framed by rings of burgundy diamonds, pale gold squares and iridescent blush tiles. Materials: stained glass and iridescent tiles.",
+        "ar": "ثلاث زنابق مقصوصة يدوياً تحيط بها حلقات من المعيّنات العنابية والبلاط الذهبي الفاتح والوردي المتلألئ. الخامات: زجاج ملوّن وبلاط متلألئ."
+      },
+      "price": 42.0,
+      "dimensions": "Ø 60 cm",
+      "theme": "floral",
+      "colours": [
+        "pink",
+        "gold"
+      ],
+      "stock": 1,
+      "featured": false,
+      "image": "product.pink-lily-table",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "emerald-beetle",
+      "slug": "emerald-beetle",
       "category": "medium",
       "size": "medium",
       "name": {
-        "en": "Terracotta Bloom",
-        "ar": "زهرة الطين"
+        "en": "Emerald Stag Beetle",
+        "ar": "الخنفساء الزمردية"
       },
       "short": {
-        "en": "A single oversized flower in burnt orange and rose.",
-        "ar": "زهرة واحدة كبيرة بالبرتقالي المحروق والوردي."
+        "en": "A botanical study beetle with a glossy green and gold shell.",
+        "ar": "خنفساء بقشرة خضراء ذهبية لامعة."
       },
       "description": {
-        "en": "A single oversized flower in burnt orange and rose.",
-        "ar": "زهرة واحدة كبيرة بالبرتقالي المحروق والوردي."
+        "en": "A botanical study beetle with a glossy green and gold shell, set on pale pearl tiles. Materials: glass tiles on an MDF base.",
+        "ar": "خنفساء بقشرة خضراء ذهبية لامعة على بلاط لؤلؤي فاتح. الخامات: بلاط زجاجي على قاعدة خشبية."
       },
-      "price": 72.0,
-      "dimensions": "40 × 40 cm",
-      "theme": "floral",
+      "price": 32.0,
+      "dimensions": "30 × 65 cm",
+      "theme": "animals",
       "colours": [
-        "red",
-        "pink"
+        "gold",
+        "neutral"
       ],
-      "stock": 4,
+      "stock": 1,
       "featured": false,
-      "image": "product.terracotta-bloom",
+      "image": "product.emerald-beetle",
       "sample": true,
-      "source": null,
-      "options": [
-        {
-          "key": "finish",
-          "values": [
-            {
-              "id": "natural",
-              "label": {
-                "en": "Natural grout",
-                "ar": "ترويب طبيعي"
-              },
-              "priceDelta": 0
-            },
-            {
-              "id": "charcoal",
-              "label": {
-                "en": "Charcoal grout",
-                "ar": "ترويب فحمي"
-              },
-              "priceDelta": 0
-            }
-          ]
-        }
-      ]
+      "source": null
     },
     {
-      "id": "little-dhow",
-      "slug": "little-dhow",
+      "id": "midnight-cat",
+      "slug": "midnight-cat",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "Midnight Cat",
+        "ar": "قطة منتصف الليل"
+      },
+      "short": {
+        "en": "A golden eyed black cat with a spiral tail inside a sunset border.",
+        "ar": "قطة سوداء بعيون ذهبية وذيل حلزوني داخل إطار بألوان الغروب."
+      },
+      "description": {
+        "en": "A golden eyed black cat with a spiral tail, set against silver tiles inside a warm sunset border. Materials: glass tiles on an MDF base.",
+        "ar": "قطة سوداء بعيون ذهبية وذيل حلزوني على خلفية فضية داخل إطار بألوان الغروب. الخامات: بلاط زجاجي على قاعدة خشبية."
+      },
+      "price": 24.5,
+      "dimensions": "40 × 40 cm",
+      "theme": "animals",
+      "colours": [
+        "neutral",
+        "red"
+      ],
+      "stock": 2,
+      "featured": true,
+      "image": "product.midnight-cat",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "nazar-mirror",
+      "slug": "nazar-mirror",
+      "category": "medium",
+      "size": "medium",
+      "name": {
+        "en": "Nazar Mirror",
+        "ar": "مرآة النظرة"
+      },
+      "short": {
+        "en": "An evil eye mirror in rings of cobalt, cream and sky blue.",
+        "ar": "مرآة على شكل عين زرقاء بحلقات من الكوبالت والكريمي والأزرق السماوي."
+      },
+      "description": {
+        "en": "An evil eye mirror in rings of cobalt, cream and sky blue, with a round mirror at its centre. Materials: glass tiles and mirror.",
+        "ar": "مرآة على شكل عين زرقاء بحلقات من الكوبالت والكريمي والأزرق السماوي، تتوسطها مرآة دائرية. الخامات: بلاط زجاجي ومرآة."
+      },
+      "price": 22.0,
+      "dimensions": "Ø 45 cm",
+      "theme": "geometric",
+      "colours": [
+        "blue"
+      ],
+      "stock": 3,
+      "featured": true,
+      "image": "product.nazar-mirror",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "scarlet-macaw",
+      "slug": "scarlet-macaw",
       "category": "small",
       "size": "small",
       "name": {
-        "en": "Little Dhow",
-        "ar": "السفينة الصغيرة"
+        "en": "Scarlet Macaw",
+        "ar": "ببغاء الماكاو"
       },
       "short": {
-        "en": "A small sailing dhow on a turquoise sea, a lovely gift.",
-        "ar": "مركب شراعي صغير على بحر فيروزي، هدية جميلة."
+        "en": "A cut out macaw in red, gold, green and blue glass gems.",
+        "ar": "ببغاء مقصوص من أحجار زجاجية بالأحمر والذهبي والأخضر والأزرق."
       },
       "description": {
-        "en": "A small sailing dhow on a turquoise sea, a lovely gift.",
-        "ar": "مركب شراعي صغير على بحر فيروزي، هدية جميلة."
+        "en": "A cut out macaw in rounded glass gems in red, gold, green and blue, perched on a mirror tiled branch. Materials: glass gems, mirror and MDF.",
+        "ar": "ببغاء مقصوص من أحجار زجاجية بالأحمر والذهبي والأخضر والأزرق على غصن من المرايا. الخامات: أحجار زجاجية ومرايا وخشب."
       },
-      "price": 32.0,
-      "dimensions": "20 × 20 cm",
+      "price": 18.0,
+      "dimensions": "25 × 50 cm",
+      "theme": "animals",
+      "colours": [
+        "red",
+        "multicolour"
+      ],
+      "stock": 4,
+      "featured": true,
+      "image": "product.scarlet-macaw",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "silver-sardine",
+      "slug": "silver-sardine",
+      "category": "small",
+      "size": "small",
+      "name": {
+        "en": "Silver Sardine",
+        "ar": "السردين الفضي"
+      },
+      "short": {
+        "en": "A shimmering sardine on teal waves with a navy and gold border.",
+        "ar": "سمكة سردين لامعة على أمواج فيروزية داخل إطار كحلي وذهبي."
+      },
+      "description": {
+        "en": "A single shimmering sardine on teal waves, framed with a navy and gold wave border. Materials: smalti and glass tiles.",
+        "ar": "سمكة سردين لامعة على أمواج فيروزية داخل إطار من الأمواج الكحلية والذهبية. الخامات: سمالتي وبلاط زجاجي."
+      },
+      "price": 19.5,
+      "dimensions": "25 × 40 cm",
       "theme": "seascape",
       "colours": [
         "turquoise",
         "blue"
       ],
-      "stock": 6,
-      "featured": true,
-      "image": "product.little-dhow",
-      "sample": true,
-      "source": null
-    },
-    {
-      "id": "star-coaster-set",
-      "slug": "star-coaster-set",
-      "category": "small",
-      "size": "small",
-      "name": {
-        "en": "Star Coaster Set (4)",
-        "ar": "طقم قواعد النجمة (٤)"
-      },
-      "short": {
-        "en": "Four mosaic coasters with cork backing.",
-        "ar": "أربع قواعد أكواب من الفسيفساء بظهر من الفلّين."
-      },
-      "description": {
-        "en": "Four mosaic coasters with cork backing.",
-        "ar": "أربع قواعد أكواب من الفسيفساء بظهر من الفلّين."
-      },
-      "price": 24.0,
-      "dimensions": "10 × 10 cm each",
-      "theme": "geometric",
-      "colours": [
-        "multicolour"
-      ],
-      "stock": 10,
+      "stock": 4,
       "featured": false,
-      "image": "product.star-coaster-set",
-      "sample": true,
-      "source": null
-    },
-    {
-      "id": "hamsa-tile",
-      "slug": "hamsa-tile",
-      "category": "small",
-      "size": "small",
-      "name": {
-        "en": "Hamsa Tile",
-        "ar": "بلاطة الخمسة"
-      },
-      "short": {
-        "en": "A hand-shaped wall tile in gold and turquoise.",
-        "ar": "بلاطة جدارية على شكل كفّ بالذهبي والفيروزي."
-      },
-      "description": {
-        "en": "A hand-shaped wall tile in gold and turquoise.",
-        "ar": "بلاطة جدارية على شكل كفّ بالذهبي والفيروزي."
-      },
-      "price": 18.5,
-      "dimensions": "15 × 12 cm",
-      "theme": "heritage",
-      "colours": [
-        "gold",
-        "turquoise"
-      ],
-      "stock": 8,
-      "featured": false,
-      "image": "product.hamsa-tile",
-      "sample": true,
-      "source": null
-    },
-    {
-      "id": "rose-mirror",
-      "slug": "rose-mirror",
-      "category": "small",
-      "size": "small",
-      "name": {
-        "en": "Rose Mirror",
-        "ar": "مرآة الورد"
-      },
-      "short": {
-        "en": "A round mirror framed in pink and cream tesserae.",
-        "ar": "مرآة دائرية بإطار من قطع وردية وكريمية."
-      },
-      "description": {
-        "en": "A round mirror framed in pink and cream tesserae.",
-        "ar": "مرآة دائرية بإطار من قطع وردية وكريمية."
-      },
-      "price": 45.0,
-      "dimensions": "Ø 30 cm",
-      "theme": "floral",
-      "colours": [
-        "pink",
-        "neutral"
-      ],
-      "stock": 3,
-      "featured": false,
-      "image": "product.rose-mirror",
+      "image": "product.silver-sardine",
       "sample": true,
       "source": null
     },
@@ -905,6 +578,35 @@
       "kitAge": "kids"
     },
     {
+      "id": "kit-bloom",
+      "slug": "kit-bloom",
+      "category": "kits",
+      "size": "medium",
+      "name": {
+        "en": "Bloom DIY Mosaic Kit",
+        "ar": "طقم موزاييك الزهرة"
+      },
+      "short": {
+        "en": "Everything to make a 30 cm round mosaic at home.",
+        "ar": "كل ما تحتاجه لصنع موزاييك دائري ٣٠ سم في البيت."
+      },
+      "description": {
+        "en": "Everything to make a 30 cm round mosaic at home: pre drawn base, sorted glass tiles, nipper, adhesive, grout, spreader, sponge and a step by step card. Materials: complete kit.",
+        "ar": "كل ما تحتاجه لصنع موزاييك دائري ٣٠ سم في البيت: قاعدة مرسومة، بلاط مرتّب، قطّاعة، لاصق، روبة، مفرد، إسفنجة وبطاقة خطوات. الخامات: طقم كامل."
+      },
+      "price": 15.5,
+      "dimensions": "Box 40 × 40 cm",
+      "theme": "floral",
+      "colours": [
+        "multicolour"
+      ],
+      "stock": null,
+      "featured": false,
+      "image": "product.kit-bloom",
+      "sample": true,
+      "source": null
+    },
+    {
       "id": "mini-mosaic-tiles",
       "slug": "mini-mosaic-tiles",
       "category": "tiles",
@@ -1153,6 +855,64 @@
       "stock": 40,
       "featured": false,
       "image": "product.tweezers-set",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "mosaic-tool-set",
+      "slug": "mosaic-tool-set",
+      "category": "tools",
+      "size": "medium",
+      "name": {
+        "en": "Mosaic Tool Set",
+        "ar": "مجموعة أدوات الموزاييك"
+      },
+      "short": {
+        "en": "Eight tools for cutting, setting and grouting.",
+        "ar": "ثماني أدوات للقص والتركيب والترويب."
+      },
+      "description": {
+        "en": "Wheeled glass nipper, compound tile nipper, glass cutter, running pliers, tweezers, grout float, palette knife and safety glasses. Materials: steel with rubber grips.",
+        "ar": "قطّاعة زجاج بعجلات، قطّاعة بلاط، قاطع زجاج، كمّاشة، ملقط، مالج روبة، سكين ونظارات حماية. الخامات: فولاذ بمقابض مطاطية."
+      },
+      "price": 12.0,
+      "dimensions": "8 pieces",
+      "theme": null,
+      "colours": [
+        "neutral"
+      ],
+      "stock": 15,
+      "featured": false,
+      "image": "product.mosaic-tool-set",
+      "sample": true,
+      "source": null
+    },
+    {
+      "id": "starter-supplies",
+      "slug": "starter-supplies",
+      "category": "tools",
+      "size": "medium",
+      "name": {
+        "en": "Starter Supplies Bundle",
+        "ar": "حزمة المستلزمات الأساسية"
+      },
+      "short": {
+        "en": "Grout, adhesive, sealer, bases and the small extras you need.",
+        "ar": "روبة ولاصق ومانع تسرب وقواعد وكل الإضافات الصغيرة."
+      },
+      "description": {
+        "en": "White and grey grout, PVA adhesive, sealer, three MDF bases, sponge, cloth, gloves and a mixing bowl. Materials: mixed.",
+        "ar": "روبة بيضاء ورمادية، لاصق، مانع تسرب، ثلاث قواعد خشبية، إسفنجة، قطعة قماش، قفازات ووعاء خلط. الخامات: متنوّعة."
+      },
+      "price": 8.75,
+      "dimensions": "Bases 20 cm",
+      "theme": null,
+      "colours": [
+        "neutral"
+      ],
+      "stock": 20,
+      "featured": false,
+      "image": "product.starter-supplies",
       "sample": true,
       "source": null
     }
