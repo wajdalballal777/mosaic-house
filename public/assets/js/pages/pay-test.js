@@ -29,13 +29,7 @@ try {
       <button class="btn btn--shop btn--lg" data-outcome="approve">${esc(t('testpay.approve', { amount: money(pay.amountFils) }))}</button>
       <button class="btn btn--ghost" data-outcome="cancel">${esc(t('testpay.cancel'))}</button>
     </div>
-    <details class="testpay__more"><summary>${esc(t('testpay.more'))}</summary>
-      <div class="testpay__actions">
-        <button class="btn btn--ghost btn--sm" data-outcome="decline">${esc(t('testpay.decline'))}</button>
-        <button class="btn btn--ghost btn--sm" data-outcome="pending">${esc(t('testpay.pending'))}</button>
-      </div>
-    </details>
-    <p class="testpay__note small muted"><svg width="14" height="14"><use href="#i-info"/></svg>${esc(t('testpay.note'))}</p>`;
+`;
   if (pay.status !== 'INITIATED') card.insertAdjacentHTML('beforeend', `<p class="notice">${esc(t('testpay.already'))}</p>`);
   card.addEventListener('click', async (e) => {
     const b = e.target.closest('[data-outcome]'); if (!b) return;
