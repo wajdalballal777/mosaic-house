@@ -3,27 +3,6 @@
     "skip": "Skip to content"
   },
   "about": {
-    "built": {
-      "eyebrow": "How we built it",
-      "s1": {
-        "text": "Learning the old techniques by hand: reading the glass, cutting clean curves, setting and grouting until the surface sings.",
-        "title": "A love of the craft"
-      },
-      "s2": {
-        "text": "Putting the craft into ready-to-make kits, so children and adults could discover mosaic around their own kitchen tables.",
-        "title": "Sharing it at home"
-      },
-      "s3": {
-        "text": "Creating a space to relax, create, socialise or learn a new art form — a calm room full of colour in the middle of a busy week.",
-        "title": "Opening the studio"
-      },
-      "s4": {
-        "text": "Growing a community of makers across Bahrain, one table, one family and one finished piece at a time.",
-        "title": "Piece by piece, together"
-      },
-      "text": "Like every mosaic, the studio was built slowly — each step set carefully beside the last.",
-      "title": "One tile, <em>then the next</em>"
-    },
     "colours": {
       "c1": {
         "name": "Gulf turquoise",
@@ -82,7 +61,6 @@
       "eyebrow": "Gallery",
       "title": "Inside the <em>studio</em>"
     },
-    "heroCard": "“Creative, educational, relaxing!” — the three words we keep coming back to.",
     "lede": "Mosaic House is a mosaic art studio in the Kingdom of Bahrain — a home for people who love colour, patience and the quiet joy of making something by hand.",
     "metaTitle": "About",
     "mission": {
@@ -110,7 +88,6 @@
       },
       "title": "To buy, to <em>make</em>, to give"
     },
-    "quote": "A mosaic is many small pieces brought together to make something meaningful. So is a community.",
     "story": {
       "eyebrow": "Who we are",
       "note": "[Sample copy — replace with Mosaic House’s own story, founding year and founder details.]",
@@ -136,34 +113,15 @@
         "title": "Made to remember"
       }
     },
-    "values": {
-      "eyebrow": "What we believe",
-      "title": "Four things we <em>hold on to</em>",
-      "v1": {
-        "text": "Mosaic can't be rushed. We slow down, and we invite you to slow down with us.",
-        "title": "Patience"
-      },
-      "v2": {
-        "text": "Real glass, stone and gold, cut and set by hand with care for every edge.",
-        "title": "Craft"
-      },
-      "v3": {
-        "text": "The best pieces are made side by side, with good conversation and a cup of tea.",
-        "title": "Togetherness"
-      },
-      "v4": {
-        "text": "Our colours and motifs come from Bahrain: its sea, its palms, its pearls and its old carved doors.",
-        "title": "Heritage"
-      }
-    },
     "vision": {
       "eyebrow": "Our vision",
       "text": "A Bahrain where every home holds something handmade, and every child has once felt the pride of setting their very first tile."
     },
     "visit": {
+      "directions": "Open in Google Maps",
       "eyebrow": "Find us in Bahrain",
       "instagram": "Follow the studio on Instagram",
-      "map": "Map will appear here once the studio address is added",
+      "mapTitle": "Map showing Mosaic House in Al Maqsha, Bahrain",
       "title": "Come and <em>say hello</em>"
     }
   },

@@ -59,6 +59,7 @@ async function setupBusiness() {
         if (kind === 'whatsapp') el.href = `https://wa.me/${business.whatsapp.replace(/\D/g, '')}`;
         if (kind === 'phone') el.href = `tel:${business.phone.replace(/\s/g, '')}`;
         if (kind === 'instagram') el.href = business.instagram;
+        if (kind === 'map' && business.mapUrl) el.href = business.mapUrl;
       });
     };
     paint();

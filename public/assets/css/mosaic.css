@@ -331,3 +331,23 @@ html[dir="rtl"] .studio-slider__next:hover { transform: translateX(-2px); }
 .studio-slider__dots { position: absolute; inset-inline-start: 16px; bottom: 28px; display: flex; gap: 6px; }
 .studio-slider__dots i { width: 8px; height: 8px; transform: rotate(45deg); background: rgba(251,247,239,.6); box-shadow: 0 0 0 1px rgba(22,35,63,.2); transition: background .25s ease; }
 .studio-slider__dots i.is-on { background: var(--saffron); }
+
+/* About: text beside a small square photo, then straight into "Who we are" */
+.page-hero--about { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.about-hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.about-hero__photo { width: 100%; max-width: 380px; justify-self: end; border-radius: 12px; }
+.about-hero__photo .ph { --ratio: 1 / 1 !important; aspect-ratio: 1; border-radius: 12px; }
+.about-story { padding-top: clamp(2rem, 4vw, 3.5rem) !important; }
+@media (max-width: 820px) { .about-hero { grid-template-columns: 1fr; } .about-hero__photo { max-width: 320px; justify-self: start; } }
+
+/* Mission / vision: glass-tile texture back, with a soft wash so text reads clearly */
+.mv__card--mission::before, .mv__card--vision::before { display: block !important; opacity: 1; background-size: 150px; }
+.mv__card--mission::before { background-image: linear-gradient(180deg, rgba(22,35,63,.6) 0%, rgba(22,35,63,.84) 50%, rgba(22,35,63,.93) 100%), url('/assets/img/tiles-navy.svg'); background-size: auto, 150px; }
+.mv__card--vision::before { background-image: linear-gradient(180deg, rgba(18,78,80,.55) 0%, rgba(18,78,80,.82) 50%, rgba(18,78,80,.92) 100%), url('/assets/img/tiles-turq.svg'); background-size: auto, 150px; }
+.mv__card > * { z-index: 1; }
+.mv__card p { text-shadow: 0 1px 12px rgba(0,0,0,.25); }
+
+/* Studio map */
+.map-embed { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 60px -34px rgba(22,35,63,.5); aspect-ratio: 4 / 3; background: var(--cream-light); }
+.map-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-embed__btn { position: absolute; inset-inline-start: 14px; bottom: 14px; display: inline-flex; gap: .5rem; align-items: center; }
