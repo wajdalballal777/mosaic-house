@@ -41,7 +41,7 @@ test('pages render with shared header and footer', async () => {
 test('catalogue lists products in every category', async () => {
   const { body } = await j('/api/products');
   const cats = new Set(body.products.map((p) => p.category));
-  for (const c of ['large', 'medium', 'small', 'tiles', 'tools', 'kits']) assert.ok(cats.has(c), c);
+  for (const c of ['large', 'medium', 'small', 'tools', 'kits']) assert.ok(cats.has(c), c);
   const kits = body.products.filter((p) => p.category === 'kits').map((p) => p.priceFils);
   assert.equal(Math.min(...kits), 15500);
   assert.equal(Math.max(...kits), 49500);

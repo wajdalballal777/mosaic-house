@@ -150,7 +150,7 @@ html[lang="ar"] .ph__label { letter-spacing: 0; font-size: .75rem; }
 @media (max-width: 900px) { .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .product-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem .8rem; } }
 .product-card { position: relative; display: flex; flex-direction: column; }
-.product-card .ph { --ratio: 4 / 5; transition: transform .35s var(--ease), box-shadow .35s var(--ease); }
+.product-card .ph { --ratio: 1 / 1; transition: transform .35s var(--ease), box-shadow .35s var(--ease); }
 .product-card:hover .ph { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
 .product-card__media { position: relative; text-decoration: none; display: block; }
 .product-card__wish { position: absolute; top: 10px; inset-inline-end: 10px; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,253,248,.92); display: grid; place-items: center; }

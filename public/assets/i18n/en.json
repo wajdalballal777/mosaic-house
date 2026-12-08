@@ -81,7 +81,7 @@
         "text": "Workshops, tables for one or a group, and private events.",
         "title": "Studio experiences"
       },
-      "text": "Five shop categories plus DIY kits for adults and children, and a studio that is open for you to create in.",
+      "text": "Finished mosaics, DIY kits and tools in the shop, plus a studio that is open for you to create in.",
       "tiles": {
         "text": "Glass, ceramic and smalti, nippers, grout and adhesive.",
         "title": "Tiles, tools & supplies"
@@ -462,7 +462,7 @@
       "eyebrow": "More than a shop",
       "shop": {
         "cta": "Browse the shop",
-        "text": "Finished mosaics, DIY kits, tiles and tools.",
+        "text": "Finished mosaics, DIY kits and tools.",
         "title": "Shop"
       },
       "table": {
@@ -529,11 +529,10 @@
     "cta": "Like your design? Make it in glass at the studio.",
     "ctaLink": "Book a table →",
     "eyebrow": "Try it here",
-    "mirror": "Mirror mode",
     "palette": "Glass colours",
     "save": "Save image",
     "surprise": "Surprise me",
-    "text": "Pick a glass colour and tap or drag across the board. Mirror mode repeats every piece eight ways, so anything you draw becomes a rosette.",
+    "text": "Pick a glass colour and tap or drag across the board to set your tiles, one piece at a time.",
     "title": "Design your own <em>tile</em>"
   },
   "nav": {

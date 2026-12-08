@@ -34,14 +34,6 @@
       }
     },
     {
-      "id": "tiles",
-      "accent": "turquoise",
-      "name": {
-        "en": "Tiles",
-        "ar": "بلاطات"
-      }
-    },
-    {
       "id": "tools",
       "accent": "navy",
       "name": {

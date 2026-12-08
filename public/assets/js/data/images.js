@@ -62,5 +62,4 @@ export const IMAGES = {
   "product.kit-cake-stand": { src: "/assets/img/products/blue-bloom-cake-stand.jpg", alt: "A white cake stand topped with a pearl flower mosaic set in cobalt blue", ratio: "1 / 1", labelKey: "ph.product" },
   "product.kit-dutch-houses": { src: "/assets/img/products/delft-canal-houses.jpg", alt: "A row of Delft blue mosaic canal houses and a windmill", ratio: "1 / 1", labelKey: "ph.product" },
   "product.kit-cats-large": { src: "/assets/img/products/moonlit-cats.jpg", alt: "Two black mosaic cats side by side under a glass moon, over pastel tiles", ratio: "1 / 1", labelKey: "ph.product" },
-  "product.mini-mosaic-tiles": { src: "/assets/img/products/tiles.jpg", alt: "Trays of glass mosaic tiles sorted by colour, with mirror pieces", ratio: "1 / 1", labelKey: "ph.product" },
 };

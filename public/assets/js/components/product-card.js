@@ -14,7 +14,7 @@ export function productCard(p, { compact = false } = {}) {
   if (p.category === 'kits') tags.push(`<span class="badge badge--turquoise">${esc(t('shop.kitTag'))}</span>`);
   return `
   <article class="product-card" data-product-id="${esc(p.id)}">
-    <a class="product-card__media" data-tilt="8" href="${href}" tabindex="-1" aria-hidden="true">${media(p.image, { accent: ACCENT[p.category], label: t(`categories.${p.category}`) })}</a>
+    <a class="product-card__media" href="${href}" tabindex="-1" aria-hidden="true">${media(p.image, { accent: ACCENT[p.category], label: t(`categories.${p.category}`) })}</a>
     <div class="product-card__tags">${tags.join('')}</div>
     <button class="product-card__wish" type="button" data-wish="${esc(p.id)}" aria-pressed="${wished}" aria-label="${esc(t('shop.addToWishlist'))}">${icon('heart')}</button>
     <div class="product-card__body">

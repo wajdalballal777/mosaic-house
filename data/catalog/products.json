@@ -393,35 +393,6 @@
       "source": null
     },
     {
-      "id": "mini-mosaic-tiles",
-      "slug": "mini-mosaic-tiles",
-      "category": "tiles",
-      "size": null,
-      "name": {
-        "en": "Mini Mosaic Tiles",
-        "ar": "بلاطات فسيفساء صغيرة"
-      },
-      "short": {
-        "en": "A bag of small vitreous glass tiles in assorted colours.",
-        "ar": "كيس من بلاطات الزجاج الصغيرة بألوان متنوعة."
-      },
-      "description": {
-        "en": "A bag of small vitreous glass tiles in assorted colours.",
-        "ar": "كيس من بلاطات الزجاج الصغيرة بألوان متنوعة."
-      },
-      "price": 1.65,
-      "dimensions": "approx. 1 × 1 cm",
-      "theme": "abstract",
-      "colours": [
-        "multicolour"
-      ],
-      "stock": 120,
-      "featured": false,
-      "image": "product.mini-mosaic-tiles",
-      "sample": false,
-      "source": "mosaichousebahrain.com (reviewed Dec 2026), confirm before launch"
-    },
-    {
       "id": "mosaic-tool-set",
       "slug": "mosaic-tool-set",
       "category": "tools",

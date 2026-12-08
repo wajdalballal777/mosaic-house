@@ -12,7 +12,7 @@ export function initMosaicMaker(root) {
   const palette = root.querySelector('[data-palette]');
   const grid = Array.from({ length: N * N }, () => 'pearl');
   let color = 'turquoise';
-  let mirror = true;
+  const mirror = false;
   let painting = false;
   let ctx; let size = 0; let cell = 0;
   const lightMap = Array.from({ length: N * N }, (_, i) => (rng(i + 11)() * 2 - 1));
@@ -66,7 +66,6 @@ export function initMosaicMaker(root) {
     const b = e.target.closest('[data-color]'); if (!b) return;
     color = b.dataset.color; renderPalette();
   });
-  root.querySelector('[data-mirror]').addEventListener('change', (e) => { mirror = e.target.checked; });
   root.querySelector('[data-clear]').addEventListener('click', () => { grid.fill('pearl'); waveDraw(); });
   root.querySelector('[data-surprise]').addEventListener('click', () => { surprise(); waveDraw(); });
   root.querySelector('[data-save]').addEventListener('click', () => {
