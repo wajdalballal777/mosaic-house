@@ -239,7 +239,7 @@ async function startCheckout() {
   if (!cart.get().items.length) { show('cart'); loadCart(); return; }
   show('checkout');
   coSum.innerHTML = '<div class="skeleton" style="height:240px"></div>';
-  $('[data-test-notice]').hidden = !site?.payments.testMode;
+  /* checkout test-mode banner removed; the test payment page itself stays labelled */
   // restore any details typed earlier in this tab
   try { const saved = JSON.parse(sessionStorage.getItem('mh.checkout') || '{}'); for (const [k, v] of Object.entries(saved)) { const el = form.elements[k]; if (el && !el.value && typeof v === 'string' && el.type !== 'password' && el.type !== 'radio') el.value = v; }
     if (saved.paymentMethod) form.querySelectorAll('input[name=paymentMethod]').forEach((r) => { r.checked = r.value === saved.paymentMethod; }); } catch { /* ignore */ }
