@@ -43,9 +43,9 @@ export const IMAGES = {
   "table.animal": { src: "/assets/img/photos/project-animal-tile.jpg", alt: "A round mosaic of two black cats sitting side by side on a wall of pastel tiles", ratio: "4 / 3", labelKey: "ph.project" },
   "table.plaque": { src: "/assets/img/photos/project-name-plaque.jpg", alt: "A round mosaic plaque with flowing calligraphy in navy and sky blue on a pearl white ground", ratio: "4 / 3", labelKey: "ph.project" },
   "table.tray": { src: "/assets/img/photos/project-serving-tray.jpg", alt: "A white cake stand serving tray topped with a blue and pearl flower mosaic", ratio: "4 / 3", labelKey: "ph.project" },
-  "event.little-pieces": { src: "", alt: "", ratio: "16 / 10", labelKey: "ph.event" },
-  "event.piece-by-piece": { src: "", alt: "", ratio: "16 / 10", labelKey: "ph.event" },
-  "event.grand-mosaic": { src: "", alt: "", ratio: "16 / 10", labelKey: "ph.event" },
+  "event.little-pieces": { src: "/assets/img/photos/event-little-pieces.jpg", alt: "Four finished mosaics, a flower, a bird, a butterfly and a horse head, held up in the studio garden", ratio: "4 / 3", labelKey: "ph.event" },
+  "event.piece-by-piece": { src: "/assets/img/photos/event-piece-by-piece.jpg", alt: "A finished spiral shell mosaic held over a garden table set with tile trays", ratio: "4 / 3", labelKey: "ph.event" },
+  "event.grand-mosaic": { src: "/assets/img/photos/event-grand-mosaic.jpg", alt: "A large mosaic of domed towers on an easel in the studio, beside trays of glass tiles", ratio: "4 / 3", labelKey: "ph.event" },
   // Shop products (key = product.<id>)
   "product.starter-supplies": { src: "/assets/img/products/supplies.jpg", alt: "Grout, adhesive, MDF bases, a sponge, cloth, gloves and a mixing bowl", ratio: "1 / 1", labelKey: "ph.product" },
   "product.mosaic-tool-set": { src: "/assets/img/products/tools.jpg", alt: "A set of mosaic nippers, cutters, tweezers, a grout float and safety glasses", ratio: "1 / 1", labelKey: "ph.product" },

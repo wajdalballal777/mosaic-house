@@ -346,7 +346,7 @@ function initEvents() {
     $('[data-packages]').innerHTML = ev.packages.map((p, i) => `
       <article class="package ${p.popular ? 'package--popular' : ''}" style="--accent:var(--${['turquoise', 'saffron', 'terracotta'][i]})">
         ${p.popular ? `<span class="package__flag">${esc(t('events.popular'))}</span>` : ''}
-        ${media(`event.${p.id}`, { ratio: '16 / 10', accent: ['turquoise', 'saffron', 'terracotta'][i], label: t('ph.event') })}
+        ${media(`event.${p.id}`, { ratio: '4 / 3', accent: ['turquoise', 'saffron', 'terracotta'][i], label: t('ph.event') })}
         <div class="package__body">
           <h3>${esc(L(p.name))}</h3>
           <p class="package__price"><small>${esc(t('events.from'))}</small> ${money(Math.round(p.fromPrice * 1000))}</p>
