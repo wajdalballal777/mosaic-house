@@ -524,6 +524,11 @@
     "studio": {
       "cta": "Our story",
       "eyebrow": "The studio",
+      "gallery": "Photos of the studio",
+      "next": "Next photo",
+      "photo1": "Wooden shelves at the studio lined with mosaic butterflies, hamsas and kit shapes",
+      "photo2": "A work table set with trays of glass tiles, glue and tile nippers, with animal kit shapes behind",
+      "photo3": "Trays of coloured glass tiles beside finished mosaic coasters: a starfish, a cat and a horse",
       "point1": "Suitable for beginners, families and experienced makers",
       "point2": "Make it at the studio or take a kit home",
       "point3": "A thoughtful gift, made by hand",
@@ -552,6 +557,7 @@
     "intermediate": "Intermediate"
   },
   "maker": {
+    "board": "Mosaic design board",
     "clear": "Clear",
     "colors": {
       "gold": "Palm gold",
@@ -567,12 +573,11 @@
     "ctaLink": "Book a table →",
     "eyebrow": "Try it here",
     "mirror": "Mirror mode",
+    "palette": "Glass colours",
     "save": "Save image",
     "surprise": "Surprise me",
     "text": "Pick a glass colour and tap or drag across the board. Mirror mode repeats every piece eight ways, so anything you draw becomes a rosette.",
-    "title": "Design your own <em>tile</em>",
-    "palette": "Glass colours",
-    "board": "Mosaic design board"
+    "title": "Design your own <em>tile</em>"
   },
   "nav": {
     "about": "About",

@@ -141,8 +141,16 @@
   <section class="section section--paper studio-intro" aria-labelledby="studio-title" style="--accent:var(--gold)">
     <div class="mosaic-rule" aria-hidden="true"></div>
     <div class="container studio-intro__grid">
-      <div class="studio-intro__media reveal" data-tilt="5">
-        <div data-media="home.studio" data-accent="gold" data-label-key="ph.studio"></div>
+      <div class="studio-intro__media reveal">
+        <div class="studio-slider" data-slider>
+          <div class="studio-slider__track" data-slider-track tabindex="0" data-i18n-attr="aria-label:home.studio.gallery" aria-label="Photos of the studio">
+            <figure class="studio-slider__slide"><img src="/assets/img/photos/studio-shelves.jpg" width="880" height="1100" loading="lazy" decoding="async" data-i18n-attr="alt:home.studio.photo1" alt="Wooden shelves at the studio lined with mosaic butterflies, hamsas and kit shapes"></figure>
+            <figure class="studio-slider__slide"><img src="/assets/img/photos/studio-table.jpg" width="880" height="1100" loading="lazy" decoding="async" data-i18n-attr="alt:home.studio.photo2" alt="A work table set with trays of glass tiles, glue and tile nippers, with animal kit shapes behind"></figure>
+            <figure class="studio-slider__slide"><img src="/assets/img/photos/studio-trays.jpg" width="880" height="1100" loading="lazy" decoding="async" data-i18n-attr="alt:home.studio.photo3" alt="Trays of coloured glass tiles beside finished mosaic coasters: a starfish, a cat and a horse"></figure>
+          </div>
+          <div class="studio-slider__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <button class="studio-slider__next" type="button" data-slider-next data-i18n-attr="aria-label:home.studio.next" aria-label="Next photo"><svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+        </div>
       </div>
       <div class="reveal">
         <span class="eyebrow" data-i18n="home.studio.eyebrow">The studio</span>

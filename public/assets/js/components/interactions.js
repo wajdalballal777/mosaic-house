@@ -142,4 +142,32 @@ export function initInteractions() {
   initMedallions();
   initTileWalls();
   initTrail();
+  initSliders();
+}
+
+/* Studio photo slider: arrow goes to the next photo (loops), swipe/scroll also works. */
+function initSliders() {
+  document.querySelectorAll('[data-slider]').forEach((root) => {
+    const track = root.querySelector('[data-slider-track]');
+    const slides = [...track.children];
+    const dots = [...root.querySelectorAll('.studio-slider__dots i')];
+    let current = 0;
+    const mark = (i) => { current = i; dots.forEach((d, k) => d.classList.toggle('is-on', k === i)); };
+    mark(0);
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting && e.intersectionRatio > 0.6) mark(slides.indexOf(e.target)); });
+    }, { root: track, threshold: [0.6] });
+    slides.forEach((s) => io.observe(s));
+    const go = (i) => {
+      const s = slides[(i + slides.length) % slides.length];
+      track.scrollTo({ left: s.offsetLeft - slides[0].offsetLeft, behavior: 'smooth' });
+    };
+    root.querySelector('[data-slider-next]').addEventListener('click', () => go(current + 1));
+    track.addEventListener('keydown', (e) => {
+      const fwd = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+      const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+      if (e.key === fwd) { e.preventDefault(); go(current + 1); }
+      if (e.key === back) { e.preventDefault(); go(current - 1); }
+    });
+  });
 }
