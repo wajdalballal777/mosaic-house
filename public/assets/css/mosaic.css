@@ -386,3 +386,11 @@ html[dir="rtl"] .studio-slider__next:hover { transform: translateX(-2px); }
 .testpay__more .testpay__actions { grid-template-columns: 1fr 1fr; margin-top: .7rem; }
 .testpay__note { display: flex; gap: .4rem; align-items: center; margin: 0; }
 .testpay__note svg { width: 14px; height: 14px; flex: none; }
+
+/* About: small nudge to the shop */
+.shop-nudge-wrap { padding-block: clamp(1.5rem, 3vw, 2.5rem) 0; }
+.shop-nudge { position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; padding: clamp(1.3rem, 3vw, 1.8rem) clamp(1.4rem, 3vw, 2.2rem); border-radius: 14px; background: var(--navy); color: var(--cream); }
+.shop-nudge::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(90deg, rgba(22,35,63,.94) 0%, rgba(22,35,63,.85) 55%, rgba(22,35,63,.6) 100%), url('/assets/img/tiles-navy.svg'); background-size: auto, 150px; }
+.shop-nudge__title { font-size: clamp(1.4rem, 2.4vw, 1.9rem); margin: .3rem 0 .25rem; color: var(--cream); }
+.shop-nudge__title em { color: var(--saffron); }
+.shop-nudge p { margin: 0; color: #D8D1C2; }

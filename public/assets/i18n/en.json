@@ -88,6 +88,12 @@
       },
       "title": "To buy, to <em>make</em>, to give"
     },
+    "shopNudge": {
+      "cta": "Visit the shop",
+      "eyebrow": "The shop",
+      "text": "Handmade mosaics and DIY kits, made here in Bahrain.",
+      "title": "Take a piece of the studio <em>home</em>"
+    },
     "story": {
       "eyebrow": "Who we are",
       "note": "[Sample copy: replace with Mosaic House’s own story, founding year and founder details.]",
