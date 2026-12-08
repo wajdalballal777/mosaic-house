@@ -393,35 +393,6 @@
       "source": null
     },
     {
-      "id": "mosaic-tool-set",
-      "slug": "mosaic-tool-set",
-      "category": "tools",
-      "size": "medium",
-      "name": {
-        "en": "Mosaic Tool Set",
-        "ar": "مجموعة أدوات الموزاييك"
-      },
-      "short": {
-        "en": "Eight tools for cutting, setting and grouting.",
-        "ar": "ثماني أدوات للقص والتركيب والترويب."
-      },
-      "description": {
-        "en": "Wheeled glass nipper, compound tile nipper, glass cutter, running pliers, tweezers, grout float, palette knife and safety glasses. Materials: steel with rubber grips.",
-        "ar": "قطّاعة زجاج بعجلات، قطّاعة بلاط، قاطع زجاج، كمّاشة، ملقط، مالج روبة، سكين ونظارات حماية. الخامات: فولاذ بمقابض مطاطية."
-      },
-      "price": 12.0,
-      "dimensions": "8 pieces",
-      "theme": null,
-      "colours": [
-        "neutral"
-      ],
-      "stock": 15,
-      "featured": false,
-      "image": "product.mosaic-tool-set",
-      "sample": true,
-      "source": null
-    },
-    {
       "id": "starter-supplies",
       "slug": "starter-supplies",
       "category": "tools",

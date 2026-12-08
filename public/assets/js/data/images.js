@@ -48,7 +48,6 @@ export const IMAGES = {
   "event.grand-mosaic": { src: "/assets/img/photos/event-grand-mosaic.jpg", alt: "A large mosaic of domed towers on an easel in the studio, beside trays of glass tiles", ratio: "4 / 3", labelKey: "ph.event" },
   // Shop products (key = product.<id>)
   "product.starter-supplies": { src: "/assets/img/products/supplies.jpg", alt: "Grout, adhesive, MDF bases, a sponge, cloth, gloves and a mixing bowl", ratio: "1 / 1", labelKey: "ph.product" },
-  "product.mosaic-tool-set": { src: "/assets/img/products/tools.jpg", alt: "A set of mosaic nippers, cutters, tweezers, a grout float and safety glasses", ratio: "1 / 1", labelKey: "ph.product" },
   "product.kit-bloom": { src: "/assets/img/products/diy-kit.jpg", alt: "An open mosaic kit box with a round base, sorted tiles, nippers, adhesive and sponge", ratio: "1 / 1", labelKey: "ph.product" },
   "product.silver-sardine": { src: "/assets/img/products/silver-sardine.jpg", alt: "A silver sardine mosaic on teal waves with a navy and gold border", ratio: "1 / 1", labelKey: "ph.product" },
   "product.scarlet-macaw": { src: "/assets/img/products/scarlet-macaw.jpg", alt: "A cut out scarlet macaw mosaic in red, gold, green and blue glass gems", ratio: "1 / 1", labelKey: "ph.product" },
