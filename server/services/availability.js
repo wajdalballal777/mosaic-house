@@ -27,6 +27,9 @@ export function ensureSessions(force = false) {
         }
       }
     }
+    // Keep upcoming scheduled sessions in step with the current workshop price.
+    const reprice = db.prepare(`UPDATE workshop_sessions SET price_fils = ? WHERE workshop_id = ? AND created_by = 'schedule' AND date >= ?`);
+    for (const w of workshops) reprice.run(toFils(w.price), w.id, today);
   });
   ensuredFor = key;
 }

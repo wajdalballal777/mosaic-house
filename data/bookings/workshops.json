@@ -122,30 +122,30 @@
     },
     {
       "id": "mosaic-mirror",
-      "category": "intermediate",
+      "category": "beginner",
       "name": {
-        "en": "Mosaic Mirror Masterclass",
-        "ar": "ورشة مرآة الفسيفساء المتقدمة"
+        "en": "Mosaic Coaster Workshop",
+        "ar": "ورشة قواعد الأكواب بالفسيفساء"
       },
       "description": {
-        "en": "Plan a colour story, cut curves and grout a round mirror frame with a professional finish.",
-        "ar": "خطّط لتدرّج الألوان، واقطع المنحنيات، وروّب إطار مرآة دائرية بلمسة احترافية."
+        "en": "Design a geometric pattern and set it in glass tiles to make a matching pair of coasters.",
+        "ar": "صمّم نقشة هندسية ونفّذها ببلاط الزجاج لتصنع زوجاً متطابقاً من قواعد الأكواب."
       },
       "makes": {
-        "en": "A 40 cm round mirror",
-        "ar": "مرآة دائرية ٤٠ سم"
+        "en": "Two 10 cm coasters",
+        "ar": "قاعدتان بقياس ١٠ سم"
       },
       "includes": {
-        "en": "Mirror base, glass and ceramic tiles, grout, refreshments",
-        "ar": "قاعدة المرآة وبلاطات زجاج وسيراميك وترويب ومرطبات"
+        "en": "Coaster bases, glass tiles, grout, refreshments",
+        "ar": "قواعد الأكواب وبلاط الزجاج والترويب والمرطبات"
       },
-      "price": 38.5,
-      "durationMinutes": 210,
+      "price": 16.5,
+      "durationMinutes": 120,
       "capacity": 6,
-      "difficulty": "advanced",
-      "experienceRequired": true,
-      "minAge": 16,
-      "image": "workshop.mirror",
+      "difficulty": "beginner",
+      "experienceRequired": false,
+      "minAge": 10,
+      "image": "workshop.coasters",
       "schedule": [
         {
           "weekday": 0,
